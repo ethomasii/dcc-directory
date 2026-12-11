@@ -55,7 +55,7 @@ a.card:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 3
 .card .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.card h3{font-size:18px;line-height:1.3}
 .rank{font-weight:800;color:var(--accent);margin-right:6px}.badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--surface);border:1px solid var(--border);white-space:nowrap}
 .score{font-weight:800;font-size:15px;color:var(--accent);white-space:nowrap}
-.fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin-top:auto;padding-top:6px}
+.fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin-top:auto;padding-top:6px}.fields .f.wide{grid-column:1/-1}.fields .v{overflow-wrap:anywhere}
 .f .l{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}.f .v{font-weight:650;font-size:14.5px}
 .empty{display:none;color:var(--muted);padding:30px 0 70px}
 .detail{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;padding:44px 0 70px}.detail img{border-radius:16px}
@@ -121,7 +121,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
     <p class="lede">array_exploder</p>
     <p><span class="badge">transformation</span></p>
     <div class="tags"><span class="tag">transformation</span><span class="tag">documents</span><span class="tag">array</span><span class="tag">explode</span><span class="tag">unnest</span></div>
-    <div class="fields" style="margin-top:20px"><div class="f"><div class="l">Install Command</div><div class="v">dagster-component add array_exploder</div></div></div>
+    <div class="fields" style="margin-top:20px"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add array_exploder</div></div></div>
     <p style="margin-top:24px"><a class="btn" href="https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/transforms/array_exploder/README.md" rel="noopener">Visit &rarr;</a></p>
   </div>
 </div></div>
