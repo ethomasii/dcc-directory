@@ -1,6 +1,6 @@
 {
   "site_type": "directory",
-  "generated_at": "2026-12-12T06:00:45.741681+00:00",
+  "generated_at": "2026-12-13T06:00:45.996076+00:00",
   "items": [
     {
       "title": "AWS API MCP Server",
@@ -2330,6 +2330,24 @@
         "extraction",
         "logistics",
         "shipping"
+      ]
+    },
+    {
+      "title": "Skill Run",
+      "slug": "skill-run",
+      "subtitle": "skill_run",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/ai/skill_run/README.md",
+      "badge": "ai",
+      "score": null,
+      "tags": [
+        "skill",
+        "agent skills",
+        "tool",
+        "upload",
+        "migration",
+        "uv",
+        "vercel blob",
+        "long running"
       ]
     },
     {
@@ -5407,6 +5425,21 @@
       ]
     },
     {
+      "title": "Dataproc Job",
+      "slug": "dataproc-job-asset",
+      "subtitle": "dataproc_job_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/dataproc_job_asset/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "infrastructure",
+        "gcp",
+        "dataproc",
+        "spark",
+        "hive"
+      ]
+    },
+    {
       "title": "Deferred External Job",
       "slug": "deferred-external-job",
       "subtitle": "deferred_external_job",
@@ -5428,6 +5461,22 @@
         "async",
         "deferred",
         "sensor"
+      ]
+    },
+    {
+      "title": "Delete Files (fsspec)",
+      "slug": "fsspec-delete-asset",
+      "subtitle": "fsspec_delete_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/fsspec_delete_asset/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "infrastructure",
+        "fsspec",
+        "delete",
+        "adls",
+        "sftp",
+        "cleanup"
       ]
     },
     {
@@ -5551,6 +5600,20 @@
         "infrastructure",
         "helm",
         "deploy"
+      ]
+    },
+    {
+      "title": "Hive Query",
+      "slug": "hive-query-asset",
+      "subtitle": "hive_query_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/hive_query_asset/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "infrastructure",
+        "hive",
+        "hadoop",
+        "sql"
       ]
     },
     {
@@ -5903,6 +5966,20 @@
       ]
     },
     {
+      "title": "Spark Submit",
+      "slug": "spark-submit-asset",
+      "subtitle": "spark_submit_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/spark_submit_asset/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "infrastructure",
+        "spark",
+        "yarn",
+        "cli"
+      ]
+    },
+    {
       "title": "Supabase Edge Function Trigger",
       "slug": "supabase-edge-function-trigger",
       "subtitle": "supabase_edge_function_trigger",
@@ -6019,6 +6096,20 @@
         "long-running",
         "precision-timing",
         "multi-job"
+      ]
+    },
+    {
+      "title": "dbt Command",
+      "slug": "dbt-command-asset",
+      "subtitle": "dbt_command_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/dbt_command_asset/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "infrastructure",
+        "dbt",
+        "transformation",
+        "cli"
       ]
     },
     {
@@ -14059,6 +14150,21 @@
       "tags": []
     },
     {
+      "title": "Teradata Resource",
+      "slug": "teradata-resource",
+      "subtitle": "teradata_resource",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/resources/teradata_resource/README.md",
+      "badge": "resource",
+      "score": null,
+      "tags": [
+        "resource",
+        "teradata",
+        "database",
+        "bteq",
+        "fastload"
+      ]
+    },
+    {
       "title": "TikTok Ads Resource",
       "slug": "tiktok-ads-resource",
       "subtitle": "tiktok_ads_resource",
@@ -15906,6 +16012,21 @@
         "trigger",
         "job",
         "selection"
+      ]
+    },
+    {
+      "title": "Azure Event Grid Sensor",
+      "slug": "event-grid-sensor",
+      "subtitle": "event_grid_sensor",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/sensors/event_grid_sensor/README.md",
+      "badge": "sensor",
+      "score": null,
+      "tags": [
+        "sensor",
+        "azure",
+        "event grid",
+        "storage queue",
+        "servicebus"
       ]
     },
     {
@@ -17849,6 +17970,43 @@
         "publish",
         "marketing",
         "sink"
+      ]
+    },
+    {
+      "title": "Asset Check Monitor Site",
+      "slug": "asset-check-monitor-site",
+      "subtitle": "asset_check_monitor_site",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sinks/asset_check_monitor_site/README.md",
+      "badge": "sinks",
+      "score": null,
+      "tags": [
+        "monitoring",
+        "data quality",
+        "asset checks",
+        "observability",
+        "dagster+",
+        "website",
+        "vercel",
+        "run now"
+      ]
+    },
+    {
+      "title": "Ingestion Monitor Site",
+      "slug": "ingestion-monitor-site",
+      "subtitle": "ingestion_monitor_site",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sinks/ingestion_monitor_site/README.md",
+      "badge": "sinks",
+      "score": null,
+      "tags": [
+        "monitoring",
+        "observability",
+        "ingestion",
+        "dagster+",
+        "website",
+        "vercel",
+        "run now",
+        "pull request",
+        "agent"
       ]
     },
     {
