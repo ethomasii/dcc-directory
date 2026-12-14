@@ -4627,12 +4627,12 @@ example:
       </div>
     </a>
   
-    <a class="card" href="items/fsspec-delete-asset.html" data-text="delete files (fsspec) fsspec_delete_asset delete files from any fsspec filesystem (adls gen2/blob, s3, gcs, sftp, ftp, local) as a dagster asset: one file or a folder, with wildcard, recursive and modified-time filters, fail_if_missing and dry_run. azure credentials from env vars (account key, connection string, sas token, service principal). adf&#39;s delete activity. infrastructure fsspec delete adls sftp cleanup dagster-component add fsspec_delete_asset" data-category="infrastructure" data-sort-name="Delete Files (fsspec)" data-sort-category="infrastructure">
+    <a class="card" href="items/fsspec-delete-asset.html" data-text="delete files (fsspec) fsspec_delete_asset delete files from any fsspec filesystem (adls gen2/blob, s3, gcs, sftp, ftp, local) as a dagster asset: one file or a folder, with wildcard, recursive and modified-time filters, fail_if_missing and dry_run. optionally removes the folders the delete left empty. azure (account key, connection string, sas token, service principal) and s3 (key, secret, session token) credentials from env vars. adf&#39;s delete activity. infrastructure fsspec delete adls sftp cleanup dagster-component add fsspec_delete_asset" data-category="infrastructure" data-sort-name="Delete Files (fsspec)" data-sort-category="infrastructure">
       
       <div class="body">
         <div class="top"><h3>Delete Files (fsspec)</h3><span class="badge">infrastructure</span></div>
         <div class="muted small">fsspec_delete_asset</div>
-        <div>Delete files from any fsspec filesystem (ADLS Gen2/Blob, S3, GCS, SFTP, FTP, local) as a Dagster asset: one file or a folder, with wildcard, recursive and modified-time filters, fail_if_missing and dry_run. Azure credentials from env vars (account key, connection string, SAS token, service principal). ADF&#x27;s Delete activity.</div>
+        <div>Delete files from any fsspec filesystem (ADLS Gen2/Blob, S3, GCS, SFTP, FTP, local) as a Dagster asset: one file or a folder, with wildcard, recursive and modified-time filters, fail_if_missing and dry_run. Optionally removes the folders the delete left empty. Azure (account key, connection string, SAS token, service principal) and S3 (key, secret, session token) credentials from env vars. ADF&#x27;s Delete activity.</div>
         <div class="tags"><span class="tag">infrastructure</span><span class="tag">fsspec</span><span class="tag">delete</span><span class="tag">adls</span><span class="tag">sftp</span><span class="tag">cleanup</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add fsspec_delete_asset</div></div></div>
       </div>
@@ -5601,12 +5601,12 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
       </div>
     </a>
   
-    <a class="card" href="items/cloud-storage-copy-asset.html" data-text="cloud storage copy asset cloud_storage_copy_asset a generic copy-activity stand-in: moves data from one cloud-storage (or local) path to another (single file, or every file matching a wildcard / wildcard_folder, preserved, flattened or merged, filtered by modified time, optionally deleting the source), or into a warehouse table. copy_mode=binary does a raw byte-stream copy; copy_mode=dataframe reads (csv options) and writes csv/json/parquet/avro/orc or loads a warehouse table. sas token, service principal and s3 key credentials.  dagster-component add cloud_storage_copy_asset" data-category="ingestion" data-sort-name="Cloud Storage Copy Asset" data-sort-category="ingestion">
+    <a class="card" href="items/cloud-storage-copy-asset.html" data-text="cloud storage copy asset cloud_storage_copy_asset a generic copy-activity stand-in: moves data from one cloud-storage (or local) path to another (single file, or every file matching a wildcard / wildcard_folder, preserved, flattened or merged, filtered by modified time, optionally deleting the source), or into a warehouse table. copy_mode=binary does a raw byte-stream copy; copy_mode=dataframe reads (csv options, adf prop_n names for headerless files) and writes csv/json/parquet/avro/orc (csv/json writer options; wildcard sources one output per input, merged, or into a table) or loads a warehouse table. flatten can rename duplicate names adf-style; adf &#39;?&#39; wildcard option. sas token, service principal and s3 key credentials.  dagster-component add cloud_storage_copy_asset" data-category="ingestion" data-sort-name="Cloud Storage Copy Asset" data-sort-category="ingestion">
       
       <div class="body">
         <div class="top"><h3>Cloud Storage Copy Asset</h3><span class="badge">ingestion</span></div>
         <div class="muted small">cloud_storage_copy_asset</div>
-        <div>A generic Copy-activity stand-in: moves data from one cloud-storage (or local) path to another (single file, or every file matching a wildcard / wildcard_folder, preserved, flattened or merged, filtered by modified time, optionally deleting the source), or into a warehouse table. copy_mode=binary does a raw byte-stream copy; copy_mode=dataframe reads (CSV options) and writes csv/json/parquet/avro/orc or loads a warehouse table. SAS token, service principal and S3 key credentials.</div>
+        <div>A generic Copy-activity stand-in: moves data from one cloud-storage (or local) path to another (single file, or every file matching a wildcard / wildcard_folder, preserved, flattened or merged, filtered by modified time, optionally deleting the source), or into a warehouse table. copy_mode=binary does a raw byte-stream copy; copy_mode=dataframe reads (CSV options, ADF Prop_N names for headerless files) and writes csv/json/parquet/avro/orc (CSV/JSON writer options; wildcard sources one output per input, merged, or into a table) or loads a warehouse table. Flatten can rename duplicate names ADF-style; ADF &#x27;?&#x27; wildcard option. SAS token, service principal and S3 key credentials.</div>
         
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add cloud_storage_copy_asset</div></div></div>
       </div>
@@ -18221,7 +18221,7 @@ example:
 </div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 13, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 14, 2026</div></div></footer>
 
 
 <script>
