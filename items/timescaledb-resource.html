@@ -26,6 +26,10 @@ Use the resource&#39;s helpers from a regular @asset:
         ctx.resources.timescaledb_resource.create_hypertable(&#34;events&#34;, &#34;ts&#34;)
         ctx.resources.timescaledb_resource.add_compression_policy(&#34;events&#34;, &#34;7 days&#34;)
         ctx.resources.timescaledb_resource.add_retention_policy(&#34;events&#34;, &#34;90 days&#34;)
+        ctx.resources.timescaledb_resource.add_continuous_aggregate(
+            &#34;events_hourly&#34;,
+            &#34;SELECT time_bucket(&#39;1 hour&#39;, ts) AS bucket, avg(value) FROM events GROUP BY bucket&#34;,
+        )
     ```">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
@@ -150,7 +154,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 14, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 15, 2026</div></div></footer>
 
 
 <script>

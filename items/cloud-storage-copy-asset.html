@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cloud Storage Copy Asset · Dagster Community Components</title>
-<meta name="description" content="A generic Copy-activity stand-in: moves data from one cloud-storage (or local) path to another (single file, or every file matching a wildcard / wildcard_folder, preserved, flattened or merged, filtered by modified time, optionally deleting the source), or into a warehouse table. copy_mode=binary does a raw byte-stream copy; copy_mode=dataframe reads (CSV options, ADF Prop_N names for headerless files) and writes csv/json/parquet/avro/orc (CSV/JSON writer options; wildcard sources one output per input, merged, or into a table) or loads a warehouse table. Flatten can rename duplicate names ADF-style; ADF &#39;?&#39; wildcard option. SAS token, service principal and S3 key credentials.">
+<meta name="description" content="A generic Copy-activity stand-in: moves data from one cloud-storage (or local) path to another (single file, or every file matching a wildcard pattern), or into a warehouse table. copy_mode=binary does a raw byte-stream copy; copy_mode=dataframe reads/writes with format conversion or loads a warehouse table.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -127,7 +127,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 14, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 15, 2026</div></div></footer>
 
 
 <script>

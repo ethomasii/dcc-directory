@@ -116,7 +116,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 <div class="wrap">
   <div class="page-head"><div class="eyebrow">Component registry directory</div><h1>Every Dagster community component</h1><div class="lede">Search the registry, filter by category and copy the <code>dagster-component add</code> command.</div></div>
   <div class="toolbar">
-    <input class="search" id="q" type="search" placeholder="Search 1604 components…" aria-label="Search">
+    <input class="search" id="q" type="search" placeholder="Search 1621 components…" aria-label="Search">
     <select class="sort" id="sort" aria-label="Sort"><option value="name">Name</option><option value="category">Category</option></select>
   </div>
   <div class="toolbar" data-filter="category"><span class="muted small">Category:</span><button class="chip on" type="button" data-value="">All</button><button class="chip" type="button" data-value="ai">ai</button><button class="chip" type="button" data-value="analytics">analytics</button><button class="chip" type="button" data-value="check">check</button><button class="chip" type="button" data-value="decorator">decorator</button><button class="chip" type="button" data-value="external">external</button><button class="chip" type="button" data-value="infrastructure">infrastructure</button><button class="chip" type="button" data-value="ingestion">ingestion</button><button class="chip" type="button" data-value="integration">integration</button><button class="chip" type="button" data-value="io_manager">io_manager</button><button class="chip" type="button" data-value="jobs">jobs</button><button class="chip" type="button" data-value="observation">observation</button><button class="chip" type="button" data-value="resource">resource</button><button class="chip" type="button" data-value="reverse_etl">reverse_etl</button><button class="chip" type="button" data-value="security">security</button><button class="chip" type="button" data-value="sensor">sensor</button><button class="chip" type="button" data-value="sink">sink</button><button class="chip" type="button" data-value="sinks">sinks</button><button class="chip" type="button" data-value="source">source</button><button class="chip" type="button" data-value="transform">transform</button><button class="chip" type="button" data-value="transformation">transformation</button><button class="chip" type="button" data-value="transforms">transforms</button></div>
@@ -364,12 +364,12 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
       </div>
     </a>
   
-    <a class="card" href="items/checkpoint.html" data-text="checkpoint checkpoint the answer-artifact / checkpoint gate for a data-answering agent: before a data-backed answer can be treated as accepted, the agent submits an answer artifact (question/answer/metric/definition/numbers cited/context commit) through a submit_artifact mcp tool, which is re-verified by 5 deterministic checks plus any pluggable llm-judge verifiers. an artifact asset + accepted asset share one dynamicpartitionsdefinition, a sensor turns each new ledger entry into a partition and run, and a blocking asset check on the agent&#39;s own asset refuses to call a run &#39;accepted&#39; unless an artifact for that run actually passed -- re-verified against the live current context every time, not trusted from submission time. ai agent checkpoint artifact verification mcp dagster-component add checkpoint" data-category="ai" data-sort-name="Checkpoint" data-sort-category="ai">
+    <a class="card" href="items/checkpoint.html" data-text="checkpoint checkpoint the answer-artifact / checkpoint gate for a data-answering agent: a submit_artifact mcp tool takes an artifact (question/answer/metric/definition/numbers cited/context commit), re-verified by 5 deterministic checks plus pluggable llm-judge verifiers. an artifact asset + accepted asset share one dynamicpartitionsdefinition, a sensor turns each new ledger entry into a run, and a blocking asset check on the agent&#39;s own asset refuses to call a run &#39;accepted&#39; unless an artifact for that run actually passed. ai agent checkpoint artifact verification mcp dagster-component add checkpoint" data-category="ai" data-sort-name="Checkpoint" data-sort-category="ai">
       
       <div class="body">
         <div class="top"><h3>Checkpoint</h3><span class="badge">ai</span></div>
         <div class="muted small">checkpoint</div>
-        <div>The answer-artifact / checkpoint gate for a data-answering agent: before a data-backed answer can be treated as accepted, the agent submits an answer artifact (question/answer/metric/definition/numbers cited/context commit) through a submit_artifact MCP tool, which is re-verified by 5 deterministic checks plus any pluggable LLM-judge verifiers. An artifact asset + accepted asset share one DynamicPartitionsDefinition, a sensor turns each new ledger entry into a partition and run, and a blocking asset check on the agent&#x27;s own asset refuses to call a run &#x27;accepted&#x27; unless an artifact for that run actually passed -- re-verified against the live current context every time, not trusted from submission time.</div>
+        <div>The answer-artifact / checkpoint gate for a data-answering agent: a submit_artifact MCP tool takes an artifact (question/answer/metric/definition/numbers cited/context commit), re-verified by 5 deterministic checks plus pluggable LLM-judge verifiers. An artifact asset + accepted asset share one DynamicPartitionsDefinition, a sensor turns each new ledger entry into a run, and a blocking asset check on the agent&#x27;s own asset refuses to call a run &#x27;accepted&#x27; unless an artifact for that run actually passed.</div>
         <div class="tags"><span class="tag">ai</span><span class="tag">agent</span><span class="tag">checkpoint</span><span class="tag">artifact</span><span class="tag">verification</span><span class="tag">mcp</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add checkpoint</div></div></div>
       </div>
@@ -463,12 +463,12 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
       </div>
     </a>
   
-    <a class="card" href="items/context-correction-tracker.html" data-text="context correction tracker context_correction_tracker tracks chat corrections and surfaces one as a promotion candidate -- a reviewed github pr against the context repo -- only once it&#39;s corroborated across multiple distinct threads or people. thread-scoped trust needs nothing new; permanent trust needs corroboration + human review, never one person&#39;s unverified claim. agentic dagster-component add context_correction_tracker" data-category="ai" data-sort-name="Context Correction Tracker" data-sort-category="ai">
+    <a class="card" href="items/context-correction-tracker.html" data-text="context correction tracker context_correction_tracker tracks chat corrections and surfaces one as a promotion candidate -- a reviewed github pr against the context repo -- only once it&#39;s corroborated across multiple distinct threads or people. agentic dagster-component add context_correction_tracker" data-category="ai" data-sort-name="Context Correction Tracker" data-sort-category="ai">
       
       <div class="body">
         <div class="top"><h3>Context Correction Tracker</h3><span class="badge">ai</span></div>
         <div class="muted small">context_correction_tracker</div>
-        <div>Tracks chat corrections and surfaces one as a promotion candidate -- a reviewed GitHub PR against the context repo -- only once it&#x27;s corroborated across multiple distinct threads or people. Thread-scoped trust needs nothing new; permanent trust needs corroboration + human review, never one person&#x27;s unverified claim.</div>
+        <div>Tracks chat corrections and surfaces one as a promotion candidate -- a reviewed GitHub PR against the context repo -- only once it&#x27;s corroborated across multiple distinct threads or people.</div>
         <div class="tags"><span class="tag">agentic</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add context_correction_tracker</div></div></div>
       </div>
@@ -485,12 +485,12 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
       </div>
     </a>
   
-    <a class="card" href="items/context-receipt-sync.html" data-text="context receipt sync context_receipt_sync ships context receipts (retrievals, items, exclusions, and outcome/evidence/output events) from the local sqlite contextreceiptstore into a warehouse -- bigquery (default) or any sqlalchemy-reachable sql backend (snowflake, postgres, mysql, databricks, duckdb) via backend: &#39;sql&#39;. incremental with cursors stored in the destination, idempotent on replay, so receipts can be joined with warehouse data and item feedback computed in sql.  dagster-component add context_receipt_sync" data-category="ai" data-sort-name="Context Receipt Sync" data-sort-category="ai">
+    <a class="card" href="items/context-receipt-sync.html" data-text="context receipt sync context_receipt_sync ships context receipts (retrievals, items, exclusions, and outcome/evidence/output events) from the local sqlite contextreceiptstore into a warehouse -- bigquery (backend: bigquery) or any sqlalchemy-reachable sql database (backend: sql; snowflake, postgres, mysql, databricks, duckdb). incremental with cursors stored in the destination, idempotent on replay, so receipts can be joined with warehouse data and item feedback computed in sql.  dagster-component add context_receipt_sync" data-category="ai" data-sort-name="Context Receipt Sync" data-sort-category="ai">
       
       <div class="body">
         <div class="top"><h3>Context Receipt Sync</h3><span class="badge">ai</span></div>
         <div class="muted small">context_receipt_sync</div>
-        <div>Ships context receipts (retrievals, items, exclusions, and outcome/evidence/output events) from the local SQLite ContextReceiptStore into a warehouse -- BigQuery (default) or any SQLAlchemy-reachable SQL backend (Snowflake, Postgres, MySQL, Databricks, DuckDB) via backend: &#x27;sql&#x27;. Incremental with cursors stored in the destination, idempotent on replay, so receipts can be joined with warehouse data and item feedback computed in SQL.</div>
+        <div>Ships context receipts (retrievals, items, exclusions, and outcome/evidence/output events) from the local SQLite ContextReceiptStore into a warehouse -- BigQuery (backend: bigquery) or any SQLAlchemy-reachable SQL database (backend: sql; Snowflake, Postgres, MySQL, Databricks, DuckDB). Incremental with cursors stored in the destination, idempotent on replay, so receipts can be joined with warehouse data and item feedback computed in SQL.</div>
         
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add context_receipt_sync</div></div></div>
       </div>
@@ -922,6 +922,17 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
         <div>Reads a human-labeled copy of rag_grounding_check&#x27;s review log (review_margin/review_output_path output) and reports precision/recall/F1 for the per_row_grounded_threshold decision, plus a threshold-sweep recommendation over the same rows&#x27; own grounding_score.</div>
         
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add grounding_calibration_check</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/hitl-site-gate.html" data-text="hitl site gate hitl_site_gate human-in-the-loop requests answered on a review web site (static_site site_type: hitl, signed in with vercel_signin). files each request (question, context, choices, deadline, who may answer) into a postgres table the site reads; reviewers approve, reject, answer or edit it there, with an audit trail; a watcher sensor writes the decision as the same approval token humanapprovalgatecomponent and agentic_pipeline read -- the token slack, teams and file drops write -- so a pipeline does not care which channel answered. ai human-in-the-loop approval gate quorum agentic review-site audit-trail dagster-component add hitl_site_gate" data-category="ai" data-sort-name="HITL Site Gate" data-sort-category="ai">
+      
+      <div class="body">
+        <div class="top"><h3>HITL Site Gate</h3><span class="badge">ai</span></div>
+        <div class="muted small">hitl_site_gate</div>
+        <div>Human-in-the-loop requests answered on a review web site (static_site site_type: hitl, signed in with vercel_signin). Files each request (question, context, choices, deadline, who may answer) into a Postgres table the site reads; reviewers approve, reject, answer or edit it there, with an audit trail; a watcher sensor writes the decision as the same approval token HumanApprovalGateComponent and agentic_pipeline read -- the token Slack, Teams and file drops write -- so a pipeline does not care which channel answered.</div>
+        <div class="tags"><span class="tag">ai</span><span class="tag">human-in-the-loop</span><span class="tag">approval</span><span class="tag">gate</span><span class="tag">quorum</span><span class="tag">agentic</span><span class="tag">review-site</span><span class="tag">audit-trail</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add hitl_site_gate</div></div></div>
       </div>
     </a>
   
@@ -1497,10 +1508,10 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
       </div>
     </a>
   
-    <a class="card" href="items/llamaparse-document-extractor.html" data-text="llamaparse document extractor llamaparse_document_extractor parse documents via llamaparse (llamaindex&#39;s hosted document-parsing api) into a dataframe batch -- a drop-in alternative to document_text_extractor/structured_document_extractor specifically for scanned/complex documents those pdfplumber-based extractors return nothing useful on.  dagster-component add llamaparse_document_extractor" data-category="ai" data-sort-name="Llamaparse Document Extractor" data-sort-category="ai">
+    <a class="card" href="items/llamaparse-document-extractor.html" data-text="llamaparse document extractor llamaparse_document_extractor parse documents via llamaparse (llamaindex&#39;s hosted document-parsing api) into a dataframe batch -- a drop-in alternative to document_text_extractor/structured_document_extractor specifically for scanned/complex documents those pdfplumber-based extractors return nothing useful on.  dagster-component add llamaparse_document_extractor" data-category="ai" data-sort-name="LlamaParse Document Extractor" data-sort-category="ai">
       
       <div class="body">
-        <div class="top"><h3>Llamaparse Document Extractor</h3><span class="badge">ai</span></div>
+        <div class="top"><h3>LlamaParse Document Extractor</h3><span class="badge">ai</span></div>
         <div class="muted small">llamaparse_document_extractor</div>
         <div>Parse documents via LlamaParse (LlamaIndex&#x27;s hosted document-parsing API) into a DataFrame batch -- a drop-in alternative to document_text_extractor/structured_document_extractor specifically for scanned/complex documents those pdfplumber-based extractors return nothing useful on.</div>
         
@@ -2036,13 +2047,13 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
       </div>
     </a>
   
-    <a class="card" href="items/skill-run.html" data-text="skill run skill_run run a skill&#39;s own script -- or any script or cli (a converter, an analyzer, a downloader) -- (a folder with skill.md and scripts, fetched from github at its latest commit) on what a person hands over -- an upload, a url such as a github repo, form fields and encrypted credentials -- as one dagster run per request: a fresh uv virtualenv, a scrubbed environment, progress relayed to the run log, the report recorded as metadata and the result put in a private vercel blob store. pairs with static_site&#39;s site_type: tool page. skill agent skills tool upload migration uv vercel blob long running dagster-component add skill_run" data-category="ai" data-sort-name="Skill Run" data-sort-category="ai">
+    <a class="card" href="items/skill-run.html" data-text="skill run skill_run run a skill on what a person hands over -- an upload, a url such as a github repo, form fields and encrypted credentials -- as one dagster run per request. three modes: script (the skill&#39;s own script or any cli, no model), agent (claude follows the skill&#39;s skill.md itself with a shell and a file editor confined to the run&#39;s folder, so any agent skill works, scripted or not) and script_then_agent (the script runs first, then claude finishes what it flagged). a fresh uv virtualenv and a scrubbed environment per run (the anthropic key stays in the dagster process), progress relayed to the run log, the report recorded as metadata and the result file put in a private vercel blob store. pairs with static_site&#39;s site_type: tool page, which launches the run and hands the result back. skill agent skills tool upload migration uv vercel blob long running claude agent llm dagster-component add skill_run" data-category="ai" data-sort-name="Skill Run" data-sort-category="ai">
       
       <div class="body">
         <div class="top"><h3>Skill Run</h3><span class="badge">ai</span></div>
         <div class="muted small">skill_run</div>
-        <div>Run a skill&#x27;s own script -- or any script or CLI (a converter, an analyzer, a downloader) -- (a folder with SKILL.md and scripts, fetched from GitHub at its latest commit) on what a person hands over -- an upload, a URL such as a GitHub repo, form fields and encrypted credentials -- as one Dagster run per request: a fresh uv virtualenv, a scrubbed environment, progress relayed to the run log, the report recorded as metadata and the result put in a private Vercel Blob store. Pairs with static_site&#x27;s site_type: tool page.</div>
-        <div class="tags"><span class="tag">skill</span><span class="tag">agent skills</span><span class="tag">tool</span><span class="tag">upload</span><span class="tag">migration</span><span class="tag">uv</span><span class="tag">vercel blob</span><span class="tag">long running</span></div>
+        <div>Run a skill on what a person hands over -- an upload, a URL such as a GitHub repo, form fields and encrypted credentials -- as one Dagster run per request. Three modes: script (the skill&#x27;s own script or any CLI, no model), agent (Claude follows the skill&#x27;s SKILL.md itself with a shell and a file editor confined to the run&#x27;s folder, so any Agent Skill works, scripted or not) and script_then_agent (the script runs first, then Claude finishes what it flagged). A fresh uv virtualenv and a scrubbed environment per run (the Anthropic key stays in the Dagster process), progress relayed to the run log, the report recorded as metadata and the result file put in a private Vercel Blob store. Pairs with static_site&#x27;s site_type: tool page, which launches the run and hands the result back.</div>
+        <div class="tags"><span class="tag">skill</span><span class="tag">agent skills</span><span class="tag">tool</span><span class="tag">upload</span><span class="tag">migration</span><span class="tag">uv</span><span class="tag">vercel blob</span><span class="tag">long running</span><span class="tag">claude</span><span class="tag">agent</span><span class="tag">llm</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add skill_run</div></div></div>
       </div>
     </a>
@@ -3598,12 +3609,12 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
       </div>
     </a>
   
-    <a class="card" href="items/llm-confidence-gate.html" data-text="llmconfidencegate llm_confidence_gate attach a confidence/quality threshold to any existing asset and gate it when the asset&#39;s score falls below the threshold -- metadata_field, python_callable, llm_judge, and moderation_scorer scorer kinds. check ai llm confidence quality-gate dagster-component add llm_confidence_gate" data-category="check" data-sort-name="LlmConfidenceGate" data-sort-category="check">
+    <a class="card" href="items/llm-confidence-gate.html" data-text="llm confidence gate llm_confidence_gate attach a confidence/quality threshold to any existing asset and gate it when the asset&#39;s score falls below the threshold -- see module docstring for the full design (the 4 pluggable scorer kinds, and why there is no synthetic retry action). check ai llm confidence quality-gate dagster-component add llm_confidence_gate" data-category="check" data-sort-name="LLM Confidence Gate" data-sort-category="check">
       
       <div class="body">
-        <div class="top"><h3>LlmConfidenceGate</h3><span class="badge">check</span></div>
+        <div class="top"><h3>LLM Confidence Gate</h3><span class="badge">check</span></div>
         <div class="muted small">llm_confidence_gate</div>
-        <div>Attach a confidence/quality threshold to any existing asset and gate it when the asset&#x27;s score falls below the threshold -- metadata_field, python_callable, llm_judge, and moderation_scorer scorer kinds.</div>
+        <div>Attach a confidence/quality threshold to any existing asset and gate it when the asset&#x27;s score falls below the threshold -- see module docstring for the full design (the 4 pluggable scorer kinds, and why there is no synthetic retry action).</div>
         <div class="tags"><span class="tag">check</span><span class="tag">ai</span><span class="tag">llm</span><span class="tag">confidence</span><span class="tag">quality-gate</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add llm_confidence_gate</div></div></div>
       </div>
@@ -3723,12 +3734,12 @@ dagster asset check named ``dis_dq__{rule_id}`` on the target asset.  dagster-co
       </div>
     </a>
   
-    <a class="card" href="items/sql-check.html" data-text="sql check sql_check run a sql query; fail if the first row&#39;s values aren&#39;t all truthy (airflow sqlcheckoperator parity). check sql dagster-component add sql_check" data-category="check" data-sort-name="SQL Check" data-sort-category="check">
+    <a class="card" href="items/sql-check.html" data-text="sql check sql_check run a sql query; fail if the first row&#39;s values aren&#39;t all truthy (airflow `sqlcheckoperator` parity). check sql dagster-component add sql_check" data-category="check" data-sort-name="SQL Check" data-sort-category="check">
       
       <div class="body">
         <div class="top"><h3>SQL Check</h3><span class="badge">check</span></div>
         <div class="muted small">sql_check</div>
-        <div>Run a SQL query; fail if the first row&#x27;s values aren&#x27;t all truthy (Airflow SQLCheckOperator parity).</div>
+        <div>Run a SQL query; fail if the first row&#x27;s values aren&#x27;t all truthy (Airflow <code>SQLCheckOperator</code> parity).</div>
         <div class="tags"><span class="tag">check</span><span class="tag">sql</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add sql_check</div></div></div>
       </div>
@@ -4605,14 +4616,25 @@ example:
       </div>
     </a>
   
-    <a class="card" href="items/dataproc-job-asset.html" data-text="dataproc job dataproc_job_asset submit a google cloud dataproc job (pyspark, spark, spark sql, hive, pig) to an existing cluster or an ephemeral one (created and always deleted), or run a dataproc serverless batch, and wait for it, as a dagster asset. uses the dataprocresource registered under resource_key. airflow dataprocsubmitjoboperator / dataproccreatebatchoperator. infrastructure gcp dataproc spark hive dagster-component add dataproc_job_asset" data-category="infrastructure" data-sort-name="Dataproc Job" data-sort-category="infrastructure">
+    <a class="card" href="items/dataproc-job-asset.html" data-text="dataproc job asset dataproc_job_asset submit a dataproc job (pyspark, spark, spark sql, hive, pig) to an existing or ephemeral cluster, or run a dataproc serverless batch, and wait, as a dagster asset; uses the dataprocresource at resource_key. infrastructure gcp dataproc spark hive dagster-component add dataproc_job_asset" data-category="infrastructure" data-sort-name="Dataproc Job Asset" data-sort-category="infrastructure">
       
       <div class="body">
-        <div class="top"><h3>Dataproc Job</h3><span class="badge">infrastructure</span></div>
+        <div class="top"><h3>Dataproc Job Asset</h3><span class="badge">infrastructure</span></div>
         <div class="muted small">dataproc_job_asset</div>
-        <div>Submit a Google Cloud Dataproc job (PySpark, Spark, Spark SQL, Hive, Pig) to an existing cluster or an ephemeral one (created and always deleted), or run a Dataproc Serverless batch, and wait for it, as a Dagster asset. Uses the DataprocResource registered under resource_key. Airflow DataprocSubmitJobOperator / DataprocCreateBatchOperator.</div>
+        <div>Submit a Dataproc job (PySpark, Spark, Spark SQL, Hive, Pig) to an existing or ephemeral cluster, or run a Dataproc Serverless batch, and wait, as a Dagster asset; uses the DataprocResource at resource_key.</div>
         <div class="tags"><span class="tag">infrastructure</span><span class="tag">gcp</span><span class="tag">dataproc</span><span class="tag">spark</span><span class="tag">hive</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add dataproc_job_asset</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/dbt-command-asset.html" data-text="dbt command asset dbt_command_asset run one dbt command (build, run, test, seed, snapshot, run-operation, source freshness, ...) with select/exclude/vars/target/full_refresh as a single dagster asset; non-zero exit fails it; run_results.json summarised into metadata. infrastructure dbt transformation cli dagster-component add dbt_command_asset" data-category="infrastructure" data-sort-name="Dbt Command Asset" data-sort-category="infrastructure">
+      
+      <div class="body">
+        <div class="top"><h3>Dbt Command Asset</h3><span class="badge">infrastructure</span></div>
+        <div class="muted small">dbt_command_asset</div>
+        <div>Run one dbt command (build, run, test, seed, snapshot, run-operation, source freshness, ...) with select/exclude/vars/target/full_refresh as a single Dagster asset; non-zero exit fails it; run_results.json summarised into metadata.</div>
+        <div class="tags"><span class="tag">infrastructure</span><span class="tag">dbt</span><span class="tag">transformation</span><span class="tag">cli</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add dbt_command_asset</div></div></div>
       </div>
     </a>
   
@@ -4624,17 +4646,6 @@ example:
         <div>Run a Databricks job, dbt Cloud job, Snowflake statement, Kubernetes Job, AWS Step Functions execution, AWS Glue job, AWS Batch job, BigQuery query or Redshift Data API statement as an asset without a Dagster run waiting on it — the run starts the job and ends in seconds, a sensor polls it from the code server, and a short collect run materializes it. No custom agent image or run launcher.</div>
         <div class="tags"><span class="tag">infrastructure</span><span class="tag">databricks</span><span class="tag">dbt-cloud</span><span class="tag">snowflake</span><span class="tag">kubernetes</span><span class="tag">step-functions</span><span class="tag">aws-glue</span><span class="tag">aws-batch</span><span class="tag">bigquery</span><span class="tag">redshift</span><span class="tag">pipes</span><span class="tag">async</span><span class="tag">deferred</span><span class="tag">sensor</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add deferred_external_job</div></div></div>
-      </div>
-    </a>
-  
-    <a class="card" href="items/fsspec-delete-asset.html" data-text="delete files (fsspec) fsspec_delete_asset delete files from any fsspec filesystem (adls gen2/blob, s3, gcs, sftp, ftp, local) as a dagster asset: one file or a folder, with wildcard, recursive and modified-time filters, fail_if_missing and dry_run. optionally removes the folders the delete left empty. azure (account key, connection string, sas token, service principal) and s3 (key, secret, session token) credentials from env vars. adf&#39;s delete activity. infrastructure fsspec delete adls sftp cleanup dagster-component add fsspec_delete_asset" data-category="infrastructure" data-sort-name="Delete Files (fsspec)" data-sort-category="infrastructure">
-      
-      <div class="body">
-        <div class="top"><h3>Delete Files (fsspec)</h3><span class="badge">infrastructure</span></div>
-        <div class="muted small">fsspec_delete_asset</div>
-        <div>Delete files from any fsspec filesystem (ADLS Gen2/Blob, S3, GCS, SFTP, FTP, local) as a Dagster asset: one file or a folder, with wildcard, recursive and modified-time filters, fail_if_missing and dry_run. Optionally removes the folders the delete left empty. Azure (account key, connection string, SAS token, service principal) and S3 (key, secret, session token) credentials from env vars. ADF&#x27;s Delete activity.</div>
-        <div class="tags"><span class="tag">infrastructure</span><span class="tag">fsspec</span><span class="tag">delete</span><span class="tag">adls</span><span class="tag">sftp</span><span class="tag">cleanup</span></div>
-        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add fsspec_delete_asset</div></div></div>
       </div>
     </a>
   
@@ -4671,6 +4682,17 @@ example:
       </div>
     </a>
   
+    <a class="card" href="items/ftp-transfer-asset.html" data-text="ftp transfer asset ftp_transfer_asset send, receive or delete files over ftp / ftps as a dagster asset, through ftp_resource (the ssis ftp task, airflow&#39;s ftpfiletransmitoperator): wildcards for mget / mput / mdelete, overwrite control, binary or ascii transfer mode, dry_run. infrastructure ftp ftps file-transfer dagster-component add ftp_transfer_asset" data-category="infrastructure" data-sort-name="FTP Transfer Asset" data-sort-category="infrastructure">
+      
+      <div class="body">
+        <div class="top"><h3>FTP Transfer Asset</h3><span class="badge">infrastructure</span></div>
+        <div class="muted small">ftp_transfer_asset</div>
+        <div>Send, receive or delete files over FTP / FTPS as a Dagster asset, through ftp_resource (the SSIS FTP Task, Airflow&#x27;s FTPFileTransmitOperator): wildcards for mget / mput / mdelete, overwrite control, binary or ASCII transfer mode, dry_run.</div>
+        <div class="tags"><span class="tag">infrastructure</span><span class="tag">ftp</span><span class="tag">ftps</span><span class="tag">file-transfer</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add ftp_transfer_asset</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/flink-job-run-asset.html" data-text="flink job run flink_job_run_asset submit (and optionally wait on) a job on a self-hosted apache flink cluster via its real jobmanager rest api -- standalone, kubernetes, or yarn-session, as distinct from aws&#39;s managed runtime. flink streaming infrastructure self-hosted dagster-component add flink_job_run_asset" data-category="infrastructure" data-sort-name="Flink Job Run" data-sort-category="infrastructure">
       
       <div class="body">
@@ -4679,6 +4701,17 @@ example:
         <div>Submit (and optionally wait on) a job on a self-hosted Apache Flink cluster via its real JobManager REST API -- standalone, Kubernetes, or YARN-session, as distinct from AWS&#x27;s managed runtime.</div>
         <div class="tags"><span class="tag">flink</span><span class="tag">streaming</span><span class="tag">infrastructure</span><span class="tag">self-hosted</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add flink_job_run_asset</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/fsspec-delete-asset.html" data-text="fsspec delete asset fsspec_delete_asset delete files from any fsspec filesystem (adls/blob, s3, gcs, sftp, ftp, local) by path, wildcard, recursion and modified-time window, as a dagster asset; dry_run lists without deleting. infrastructure fsspec delete adls sftp cleanup dagster-component add fsspec_delete_asset" data-category="infrastructure" data-sort-name="Fsspec Delete Asset" data-sort-category="infrastructure">
+      
+      <div class="body">
+        <div class="top"><h3>Fsspec Delete Asset</h3><span class="badge">infrastructure</span></div>
+        <div class="muted small">fsspec_delete_asset</div>
+        <div>Delete files from any fsspec filesystem (ADLS/Blob, S3, GCS, SFTP, FTP, local) by path, wildcard, recursion and modified-time window, as a Dagster asset; dry_run lists without deleting.</div>
+        <div class="tags"><span class="tag">infrastructure</span><span class="tag">fsspec</span><span class="tag">delete</span><span class="tag">adls</span><span class="tag">sftp</span><span class="tag">cleanup</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add fsspec_delete_asset</div></div></div>
       </div>
     </a>
   
@@ -4715,6 +4748,17 @@ example:
       </div>
     </a>
   
+    <a class="card" href="items/http-file-download-asset.html" data-text="http file download asset http_file_download_asset download a url over http(s) (method, headers, query, body, timeout, server certificate check, optional http_resource auth) and stream the response bytes to any fsspec path -- local, s3://, gs://, az://, sftp:// -- as a dagster asset (adf httpserver copy, airflow httptos3operator); template_vars and dry_run. infrastructure http download fsspec dagster-component add http_file_download_asset" data-category="infrastructure" data-sort-name="HTTP File Download Asset" data-sort-category="infrastructure">
+      
+      <div class="body">
+        <div class="top"><h3>HTTP File Download Asset</h3><span class="badge">infrastructure</span></div>
+        <div class="muted small">http_file_download_asset</div>
+        <div>Download a URL over HTTP(S) (method, headers, query, body, timeout, server certificate check, optional http_resource auth) and stream the response bytes to any fsspec path -- local, s3://, gs://, az://, sftp:// -- as a Dagster asset (ADF HttpServer copy, Airflow HttpToS3Operator); template_vars and dry_run.</div>
+        <div class="tags"><span class="tag">infrastructure</span><span class="tag">http</span><span class="tag">download</span><span class="tag">fsspec</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add http_file_download_asset</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/hashicorp-vault.html" data-text="hashicorp vault hashicorp_vault dagster resource for reading secrets from a hashicorp vault cluster. infrastructure hashicorp vault dagster-component add hashicorp_vault" data-category="infrastructure" data-sort-name="HashiCorp Vault" data-sort-category="infrastructure">
       
       <div class="body">
@@ -4737,14 +4781,25 @@ example:
       </div>
     </a>
   
-    <a class="card" href="items/hive-query-asset.html" data-text="hive query hive_query_asset run hiveql on hiveserver2 (pyhive or impyla) as a dagster asset: hql or hql_file, ${param} / ${hivevar:} / ${hiveconf:} substitution, hiveconf session properties, none/nosasl/ldap/kerberos/custom auth with password_env_var, statements run in order; optional fetch of the last statement into a dataframe. airflow hiveoperator. infrastructure hive hadoop sql dagster-component add hive_query_asset" data-category="infrastructure" data-sort-name="Hive Query" data-sort-category="infrastructure">
+    <a class="card" href="items/hive-query-asset.html" data-text="hive query asset hive_query_asset run hiveql (inline or file, ${param} substitution, hiveconf) on hiveserver2 via pyhive or impyla as a dagster asset, optionally returning the last statement&#39;s rows as a dataframe. airflow hiveoperator. infrastructure hive hadoop sql dagster-component add hive_query_asset" data-category="infrastructure" data-sort-name="Hive Query Asset" data-sort-category="infrastructure">
       
       <div class="body">
-        <div class="top"><h3>Hive Query</h3><span class="badge">infrastructure</span></div>
+        <div class="top"><h3>Hive Query Asset</h3><span class="badge">infrastructure</span></div>
         <div class="muted small">hive_query_asset</div>
-        <div>Run HiveQL on HiveServer2 (PyHive or impyla) as a Dagster asset: hql or hql_file, ${param} / ${hivevar:} / ${hiveconf:} substitution, hiveconf session properties, NONE/NOSASL/LDAP/KERBEROS/CUSTOM auth with password_env_var, statements run in order; optional fetch of the last statement into a DataFrame. Airflow HiveOperator.</div>
+        <div>Run HiveQL (inline or file, ${param} substitution, hiveconf) on HiveServer2 via PyHive or impyla as a Dagster asset, optionally returning the last statement&#x27;s rows as a DataFrame. Airflow HiveOperator.</div>
         <div class="tags"><span class="tag">infrastructure</span><span class="tag">hive</span><span class="tag">hadoop</span><span class="tag">sql</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add hive_query_asset</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/hive-table-sync.html" data-text="hive table sync hive_table_sync keeps a hive external table in step with an upstream dataframe, as streamsets&#39; hive metadata processor + hive metastore destination do: create external table when missing (partition columns, storage format, location), describe vs the frame -&gt; alter table add columns (types mapped from the dtypes), alter table add if not exists partition ... location for each new partition value. dry_run logs the hql. connects to hiveserver2 like hive_query_asset (pyhive or impyla). returns the dataframe unchanged. hive hadoop hdfs metastore schema-drift partitions streamsets-migration dagster-component add hive_table_sync" data-category="infrastructure" data-sort-name="Hive Table Sync" data-sort-category="infrastructure">
+      
+      <div class="body">
+        <div class="top"><h3>Hive Table Sync</h3><span class="badge">infrastructure</span></div>
+        <div class="muted small">hive_table_sync</div>
+        <div>Keeps a Hive external table in step with an upstream DataFrame, as StreamSets&#x27; Hive Metadata processor + Hive Metastore destination do: CREATE EXTERNAL TABLE when missing (partition columns, storage format, location), DESCRIBE vs the frame -&gt; ALTER TABLE ADD COLUMNS (types mapped from the dtypes), ALTER TABLE ADD IF NOT EXISTS PARTITION ... LOCATION for each new partition value. dry_run logs the HQL. Connects to HiveServer2 like hive_query_asset (PyHive or impyla). Returns the DataFrame unchanged.</div>
+        <div class="tags"><span class="tag">hive</span><span class="tag">hadoop</span><span class="tag">hdfs</span><span class="tag">metastore</span><span class="tag">schema-drift</span><span class="tag">partitions</span><span class="tag">streamsets-migration</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add hive_table_sync</div></div></div>
       </div>
     </a>
   
@@ -4767,6 +4822,17 @@ example:
         <div>Run a Kubernetes Job as a Dagster asset via dagster-k8s.</div>
         <div class="tags"><span class="tag">infrastructure</span><span class="tag">kubernetes</span><span class="tag">k8s</span><span class="tag">compute</span><span class="tag">official</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add k8s_job_asset</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/kusto-command-asset.html" data-text="kusto command kusto_command_asset run one kusto control command (.set-or-append, .append, .drop table, .create-merge table, .alter policy, ...) against an azure data explorer cluster or a fabric eventhouse kql database as a pipeline step, with azure-kusto-data&#39;s execute_mgmt and an optional server timeout (the fabric kustoquerylanguage activity&#39;s command / commandtimeout). azure kusto adx fabric eventhouse kql control-command dagster-component add kusto_command_asset" data-category="infrastructure" data-sort-name="Kusto Command" data-sort-category="infrastructure">
+      
+      <div class="body">
+        <div class="top"><h3>Kusto Command</h3><span class="badge">infrastructure</span></div>
+        <div class="muted small">kusto_command_asset</div>
+        <div>Run one Kusto control command (.set-or-append, .append, .drop table, .create-merge table, .alter policy, ...) against an Azure Data Explorer cluster or a Fabric Eventhouse KQL database as a pipeline step, with azure-kusto-data&#x27;s execute_mgmt and an optional server timeout (the Fabric KustoQueryLanguage activity&#x27;s command / commandTimeout).</div>
+        <div class="tags"><span class="tag">azure</span><span class="tag">kusto</span><span class="tag">adx</span><span class="tag">fabric</span><span class="tag">eventhouse</span><span class="tag">kql</span><span class="tag">control-command</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add kusto_command_asset</div></div></div>
       </div>
     </a>
   
@@ -4836,12 +4902,12 @@ example:
       </div>
     </a>
   
-    <a class="card" href="items/object-store-copy-asset.html" data-text="objectstorecopyasset object_store_copy_asset copy a file/object from one object store to a possibly different one (any two fsspec urls, including sftp:// and ftp://) as a dagster asset; wildcard mget/mput, after_transfer delete/rename/archive, dry_run. infrastructure fsspec object-storage copy dagster-component add object_store_copy_asset" data-category="infrastructure" data-sort-name="ObjectStoreCopyAsset" data-sort-category="infrastructure">
+    <a class="card" href="items/object-store-copy-asset.html" data-text="objectstorecopyasset object_store_copy_asset copy a file/object from one object store to a possibly different one (any two fsspec urls) as a dagster asset. infrastructure fsspec object-storage copy dagster-component add object_store_copy_asset" data-category="infrastructure" data-sort-name="ObjectStoreCopyAsset" data-sort-category="infrastructure">
       
       <div class="body">
         <div class="top"><h3>ObjectStoreCopyAsset</h3><span class="badge">infrastructure</span></div>
         <div class="muted small">object_store_copy_asset</div>
-        <div>Copy a file/object from one object store to a possibly DIFFERENT one (any two fsspec URLs, including sftp:// and ftp://) as a Dagster asset; wildcard mget/mput, after_transfer delete/rename/archive, dry_run.</div>
+        <div>Copy a file/object from one object store to a possibly DIFFERENT one (any two fsspec URLs) as a Dagster asset.</div>
         <div class="tags"><span class="tag">infrastructure</span><span class="tag">fsspec</span><span class="tag">object-storage</span><span class="tag">copy</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add object_store_copy_asset</div></div></div>
       </div>
@@ -4930,10 +4996,10 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
       </div>
     </a>
   
-    <a class="card" href="items/python-asset.html" data-text="pythonasset python_asset run ui-authored, inline python source as a dagster asset -- the plain &#39;write python here&#39; case, no callable_path module needed. infrastructure python inline official dagster-component add python_asset" data-category="infrastructure" data-sort-name="PythonAsset" data-sort-category="infrastructure">
+    <a class="card" href="items/python-asset.html" data-text="python asset python_asset run ui-authored, inline python source as a dagster asset -- the plain &#39;write python here&#39; case, no callable_path module needed. infrastructure python inline official dagster-component add python_asset" data-category="infrastructure" data-sort-name="Python Asset" data-sort-category="infrastructure">
       
       <div class="body">
-        <div class="top"><h3>PythonAsset</h3><span class="badge">infrastructure</span></div>
+        <div class="top"><h3>Python Asset</h3><span class="badge">infrastructure</span></div>
         <div class="muted small">python_asset</div>
         <div>Run UI-authored, inline Python source as a Dagster asset -- the plain &#x27;write Python here&#x27; case, no callable_path module needed.</div>
         <div class="tags"><span class="tag">infrastructure</span><span class="tag">python</span><span class="tag">inline</span><span class="tag">official</span></div>
@@ -5062,12 +5128,12 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
       </div>
     </a>
   
-    <a class="card" href="items/spark-submit-asset.html" data-text="spark submit spark_submit_asset run spark-submit as a dagster asset: application, class, master (or master_env_var), deploy_mode, conf, packages, jars, py_files, files, archives, executor sizing, queue, kerberos, application_args, env, spark_home; output streamed to the log; non-zero exit fails it. airflow sparksubmitoperator. infrastructure spark yarn cli dagster-component add spark_submit_asset" data-category="infrastructure" data-sort-name="Spark Submit" data-sort-category="infrastructure">
+    <a class="card" href="items/spark-submit-asset.html" data-text="spark submit asset spark_submit_asset run spark-submit (application, class, master, deploy mode, conf, packages, jars, py files, application args) as a dagster asset; non-zero exit fails it. airflow sparksubmitoperator. infrastructure spark yarn cli dagster-component add spark_submit_asset" data-category="infrastructure" data-sort-name="Spark Submit Asset" data-sort-category="infrastructure">
       
       <div class="body">
-        <div class="top"><h3>Spark Submit</h3><span class="badge">infrastructure</span></div>
+        <div class="top"><h3>Spark Submit Asset</h3><span class="badge">infrastructure</span></div>
         <div class="muted small">spark_submit_asset</div>
-        <div>Run spark-submit as a Dagster asset: application, class, master (or master_env_var), deploy_mode, conf, packages, jars, py_files, files, archives, executor sizing, queue, Kerberos, application_args, env, spark_home; output streamed to the log; non-zero exit fails it. Airflow SparkSubmitOperator.</div>
+        <div>Run spark-submit (application, class, master, deploy mode, conf, packages, jars, py files, application args) as a Dagster asset; non-zero exit fails it. Airflow SparkSubmitOperator.</div>
         <div class="tags"><span class="tag">infrastructure</span><span class="tag">spark</span><span class="tag">yarn</span><span class="tag">cli</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add spark_submit_asset</div></div></div>
       </div>
@@ -5161,6 +5227,17 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
       </div>
     </a>
   
+    <a class="card" href="items/uv-script-asset.html" data-text="uv script asset uv_script_asset run a python script through dagster pipes in an environment uv builds at run time (uv run --no-project --isolated --with dagster-pipes --with &lt;requirements&gt;): the airflow @task.virtualenv / pythonvirtualenvoperator equivalent with no venv to manage. extras and upstream asset values reach the script as pipes extras; its reported metadata and last custom message become the asset&#39;s metadata and value. python pipes uv virtualenv script infrastructure dagster-component add uv_script_asset" data-category="infrastructure" data-sort-name="Uv Script Asset" data-sort-category="infrastructure">
+      
+      <div class="body">
+        <div class="top"><h3>Uv Script Asset</h3><span class="badge">infrastructure</span></div>
+        <div class="muted small">uv_script_asset</div>
+        <div>Run a Python script through Dagster Pipes in an environment uv builds at run time (uv run --no-project --isolated --with dagster-pipes --with &lt;requirements&gt;): the Airflow @task.virtualenv / PythonVirtualenvOperator equivalent with no venv to manage. extras and upstream asset values reach the script as Pipes extras; its reported metadata and last custom message become the asset&#x27;s metadata and value.</div>
+        <div class="tags"><span class="tag">python</span><span class="tag">pipes</span><span class="tag">uv</span><span class="tag">virtualenv</span><span class="tag">script</span><span class="tag">infrastructure</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add uv_script_asset</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/wait-until-asset.html" data-text="wait until asset wait_until_asset hold a single dagster step open until a condition becomes true -- airflow&#39;s sensor-mode operators (pythonsensor, bashsensor, filesensor, timesensor, timedeltasensor).  dagster-component add wait_until_asset" data-category="infrastructure" data-sort-name="Wait Until Asset" data-sort-category="infrastructure">
       
       <div class="body">
@@ -5180,17 +5257,6 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
         <div>Isolated, always-warm job that manages one or more cron schedules in-process, bypassing Dagster&#x27;s SchedulerDaemon entirely (its minute-granular tick evaluation is architectural, not a load artifact -- confirmed against the Dagster OSS scheduler source, which Dagster+&#x27;s control plane subclasses unchanged). Warms up once per bounded run (load a model, open connections), then fires each job&#x27;s tick_fn as a direct in-process function call at each precise scheduled instant -- never through Dagster&#x27;s run-launching APIs, which is what makes each tick instant and keeps the process genuinely isolated (dedicated resources, not the shared code-location server). Supports a single job (flat asset_name/schedule/tick_fn fields) or several independently-scheduled jobs sharing ONE warm process and ONE warmup pass (the <code>jobs</code> list) -- each job still gets its own AssetKey/materialization history. By default, each job&#x27;s real cadence is also documented as a default-STOPPED, non-firing Dagster ScheduleDefinition (targeting a harmless no-op marker asset, never the real automation) so it&#x27;s visible in the Schedules tab. Pair with StreamingRunHealthSensorComponent, unmodified, for auto-restart.</div>
         <div class="tags"><span class="tag">infrastructure</span><span class="tag">orchestration</span><span class="tag">scheduling</span><span class="tag">cron</span><span class="tag">warm-compute</span><span class="tag">isolated</span><span class="tag">long-running</span><span class="tag">precision-timing</span><span class="tag">multi-job</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add warm_scheduled_job</div></div></div>
-      </div>
-    </a>
-  
-    <a class="card" href="items/dbt-command-asset.html" data-text="dbt command dbt_command_asset run one dbt command (build, run, test, seed, snapshot, run-operation, source freshness, ...) as a single dagster asset: select, exclude, selector, vars, target, profiles_dir, project_dir, full_refresh, threads, extra args; dbt cli subprocess or in-process dbtrunner; non-zero exit fails it; run_results.json / sources.json summarised into metadata. airflow bashoperator running dbt. infrastructure dbt transformation cli dagster-component add dbt_command_asset" data-category="infrastructure" data-sort-name="dbt Command" data-sort-category="infrastructure">
-      
-      <div class="body">
-        <div class="top"><h3>dbt Command</h3><span class="badge">infrastructure</span></div>
-        <div class="muted small">dbt_command_asset</div>
-        <div>Run one dbt command (build, run, test, seed, snapshot, run-operation, source freshness, ...) as a single Dagster asset: select, exclude, selector, vars, target, profiles_dir, project_dir, full_refresh, threads, extra args; dbt CLI subprocess or in-process dbtRunner; non-zero exit fails it; run_results.json / sources.json summarised into metadata. Airflow BashOperator running dbt.</div>
-        <div class="tags"><span class="tag">infrastructure</span><span class="tag">dbt</span><span class="tag">transformation</span><span class="tag">cli</span></div>
-        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add dbt_command_asset</div></div></div>
       </div>
     </a>
   
@@ -5315,12 +5381,12 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
       </div>
     </a>
   
-    <a class="card" href="items/anthropic-usage-ingestion.html" data-text="anthropic usage ingestion anthropic_usage_ingestion ingest anthropic&#39;s claude api organization-level usage and cost analytics (token usage, spend by workspace/api key/model, claude code activity) using dlt&#39;s generic rest api source. ingestion anthropic claude usage cost billing analytics dlt rest_api dagster-component add anthropic_usage_ingestion" data-category="ingestion" data-sort-name="Anthropic Usage Ingestion" data-sort-category="ingestion">
+    <a class="card" href="items/anthropic-usage-ingestion.html" data-text="anthropic usage ingestion anthropic_usage_ingestion ingest anthropic&#39;s claude api organization-level usage and cost analytics using dlt&#39;s generic rest api source. ingestion anthropic claude usage cost billing analytics dlt rest_api dagster-component add anthropic_usage_ingestion" data-category="ingestion" data-sort-name="Anthropic Usage Ingestion" data-sort-category="ingestion">
       
       <div class="body">
         <div class="top"><h3>Anthropic Usage Ingestion</h3><span class="badge">ingestion</span></div>
         <div class="muted small">anthropic_usage_ingestion</div>
-        <div>Ingest Anthropic&#x27;s Claude API organization-level usage and cost analytics (token usage, spend by workspace/API key/model, Claude Code activity) using dlt&#x27;s generic REST API source.</div>
+        <div>Ingest Anthropic&#x27;s Claude API organization-level usage and cost analytics using dlt&#x27;s generic REST API source.</div>
         <div class="tags"><span class="tag">ingestion</span><span class="tag">anthropic</span><span class="tag">claude</span><span class="tag">usage</span><span class="tag">cost</span><span class="tag">billing</span><span class="tag">analytics</span><span class="tag">dlt</span><span class="tag">rest_api</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add anthropic_usage_ingestion</div></div></div>
       </div>
@@ -5480,6 +5546,17 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
       </div>
     </a>
   
+    <a class="card" href="items/cdc-events-to-dataframe.html" data-text="cdc events to dataframe cdc_events_to_dataframe turns the change batch a cdc monitor sensor (mysql_cdc_monitor, postgres_cdc_monitor, oracle_cdc_monitor, sqlserver_cdc_monitor) hands its run into a dataframe: one row per change with the row image (after, or before for a delete), then _cdc_op (insert / update / delete), then optional table / database / log_file / log_pos / lsn / scn columns. reads the inline run_config batch or mysql_cdc_monitor&#39;s typed parquet batch (batch_transport: parquet). feed it to a cdc-apply sink such as dataframe_to_table with operation_column: _cdc_op. cdc change-data-capture binlog replication streamsets-migration dagster-component add cdc_events_to_dataframe" data-category="ingestion" data-sort-name="CDC Events to DataFrame" data-sort-category="ingestion">
+      
+      <div class="body">
+        <div class="top"><h3>CDC Events to DataFrame</h3><span class="badge">ingestion</span></div>
+        <div class="muted small">cdc_events_to_dataframe</div>
+        <div>Turns the change batch a CDC monitor sensor (mysql_cdc_monitor, postgres_cdc_monitor, oracle_cdc_monitor, sqlserver_cdc_monitor) hands its run into a DataFrame: one row per change with the row image (after, or before for a delete), then _cdc_op (insert / update / delete), then optional table / database / log_file / log_pos / lsn / scn columns. Reads the inline run_config batch or mysql_cdc_monitor&#x27;s typed parquet batch (batch_transport: parquet). Feed it to a CDC-apply sink such as dataframe_to_table with operation_column: _cdc_op.</div>
+        <div class="tags"><span class="tag">cdc</span><span class="tag">change-data-capture</span><span class="tag">binlog</span><span class="tag">replication</span><span class="tag">streamsets-migration</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add cdc_events_to_dataframe</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/calendly-ingestion.html" data-text="calendly ingestion calendly_ingestion ingest calendly scheduling data using dlt&#39;s generic rest api source. ingestion calendly dlt rest_api dagster-component add calendly_ingestion" data-category="ingestion" data-sort-name="Calendly Ingestion" data-sort-category="ingestion">
       
       <div class="body">
@@ -5601,12 +5678,12 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
       </div>
     </a>
   
-    <a class="card" href="items/cloud-storage-copy-asset.html" data-text="cloud storage copy asset cloud_storage_copy_asset a generic copy-activity stand-in: moves data from one cloud-storage (or local) path to another (single file, or every file matching a wildcard / wildcard_folder, preserved, flattened or merged, filtered by modified time, optionally deleting the source), or into a warehouse table. copy_mode=binary does a raw byte-stream copy; copy_mode=dataframe reads (csv options, adf prop_n names for headerless files) and writes csv/json/parquet/avro/orc (csv/json writer options; wildcard sources one output per input, merged, or into a table) or loads a warehouse table. flatten can rename duplicate names adf-style; adf &#39;?&#39; wildcard option. sas token, service principal and s3 key credentials.  dagster-component add cloud_storage_copy_asset" data-category="ingestion" data-sort-name="Cloud Storage Copy Asset" data-sort-category="ingestion">
+    <a class="card" href="items/cloud-storage-copy-asset.html" data-text="cloud storage copy asset cloud_storage_copy_asset a generic copy-activity stand-in: moves data from one cloud-storage (or local) path to another (single file, or every file matching a wildcard pattern), or into a warehouse table. copy_mode=binary does a raw byte-stream copy; copy_mode=dataframe reads/writes with format conversion or loads a warehouse table.  dagster-component add cloud_storage_copy_asset" data-category="ingestion" data-sort-name="Cloud Storage Copy Asset" data-sort-category="ingestion">
       
       <div class="body">
         <div class="top"><h3>Cloud Storage Copy Asset</h3><span class="badge">ingestion</span></div>
         <div class="muted small">cloud_storage_copy_asset</div>
-        <div>A generic Copy-activity stand-in: moves data from one cloud-storage (or local) path to another (single file, or every file matching a wildcard / wildcard_folder, preserved, flattened or merged, filtered by modified time, optionally deleting the source), or into a warehouse table. copy_mode=binary does a raw byte-stream copy; copy_mode=dataframe reads (CSV options, ADF Prop_N names for headerless files) and writes csv/json/parquet/avro/orc (CSV/JSON writer options; wildcard sources one output per input, merged, or into a table) or loads a warehouse table. Flatten can rename duplicate names ADF-style; ADF &#x27;?&#x27; wildcard option. SAS token, service principal and S3 key credentials.</div>
+        <div>A generic Copy-activity stand-in: moves data from one cloud-storage (or local) path to another (single file, or every file matching a wildcard pattern), or into a warehouse table. copy_mode=binary does a raw byte-stream copy; copy_mode=dataframe reads/writes with format conversion or loads a warehouse table.</div>
         
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add cloud_storage_copy_asset</div></div></div>
       </div>
@@ -5898,6 +5975,17 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
       </div>
     </a>
   
+    <a class="card" href="items/fabric-lakehouse-warehouse-copy.html" data-text="fabric lakehouse &lt;-&gt; warehouse copy fabric_lakehouse_warehouse_copy copy a fabric lakehouse table (delta on onelake, via deltalake) to a sql / fabric warehouse table (sqlalchemy url from an env var), or a sql table / query into a lakehouse table, as one asset: the fabric copy activity&#39;s lakehousetablesource -&gt; datawarehousesink and back, with tableoption autocreate, append / overwrite, a pre-copy script and dry_run. fabric lakehouse onelake delta warehouse sql copy azure dagster-component add fabric_lakehouse_warehouse_copy" data-category="ingestion" data-sort-name="Fabric Lakehouse &lt;-&gt; Warehouse Copy" data-sort-category="ingestion">
+      
+      <div class="body">
+        <div class="top"><h3>Fabric Lakehouse &lt;-&gt; Warehouse Copy</h3><span class="badge">ingestion</span></div>
+        <div class="muted small">fabric_lakehouse_warehouse_copy</div>
+        <div>Copy a Fabric Lakehouse table (Delta on OneLake, via deltalake) to a SQL / Fabric Warehouse table (SQLAlchemy URL from an env var), or a SQL table / query into a Lakehouse table, as one asset: the Fabric Copy activity&#x27;s LakehouseTableSource -&gt; DataWarehouseSink and back, with tableOption autoCreate, append / overwrite, a pre-copy script and dry_run.</div>
+        <div class="tags"><span class="tag">fabric</span><span class="tag">lakehouse</span><span class="tag">onelake</span><span class="tag">delta</span><span class="tag">warehouse</span><span class="tag">sql</span><span class="tag">copy</span><span class="tag">azure</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add fabric_lakehouse_warehouse_copy</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/facebook-ads-ingestion.html" data-text="facebook ads ingestion facebook_ads_ingestion ingest facebook ads campaign data and insights using dlt&#39;s verified `facebook_ads` source. ingestion facebook ads dagster-component add facebook_ads_ingestion" data-category="ingestion" data-sort-name="Facebook Ads Ingestion" data-sort-category="ingestion">
       
       <div class="body">
@@ -5906,6 +5994,17 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
         <div>Ingest Facebook Ads campaign data and insights using dlt&#x27;s verified <code>facebook_ads</code> source.</div>
         <div class="tags"><span class="tag">ingestion</span><span class="tag">facebook</span><span class="tag">ads</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add facebook_ads_ingestion</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/file-to-database-asset.html" data-text="file to database file_to_database_asset read a flat file (or every file a glob matches) and write the rows to a database table in one step. ingestion file csv flat-file database asset dagster-component add file_to_database_asset" data-category="ingestion" data-sort-name="File to Database" data-sort-category="ingestion">
+      
+      <div class="body">
+        <div class="top"><h3>File to Database</h3><span class="badge">ingestion</span></div>
+        <div class="muted small">file_to_database_asset</div>
+        <div>Read a flat file (or every file a glob matches) and write the rows to a database table in one step.</div>
+        <div class="tags"><span class="tag">ingestion</span><span class="tag">file</span><span class="tag">csv</span><span class="tag">flat-file</span><span class="tag">database</span><span class="tag">asset</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add file_to_database_asset</div></div></div>
       </div>
     </a>
   
@@ -6591,12 +6690,12 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
       </div>
     </a>
   
-    <a class="card" href="items/openai-usage-ingestion.html" data-text="openai usage ingestion openai_usage_ingestion ingest openai organization-level usage and cost analytics (token usage and spend, bucketed by day, groupable by project/api key/model) using dlt&#39;s generic rest api source. ingestion openai usage cost billing analytics dlt rest_api dagster-component add openai_usage_ingestion" data-category="ingestion" data-sort-name="OpenAI Usage Ingestion" data-sort-category="ingestion">
+    <a class="card" href="items/openai-usage-ingestion.html" data-text="openai usage ingestion openai_usage_ingestion ingest openai organization usage and cost analytics using dlt&#39;s generic rest api source. ingestion openai usage cost billing analytics dlt rest_api dagster-component add openai_usage_ingestion" data-category="ingestion" data-sort-name="OpenAI Usage Ingestion" data-sort-category="ingestion">
       
       <div class="body">
         <div class="top"><h3>OpenAI Usage Ingestion</h3><span class="badge">ingestion</span></div>
         <div class="muted small">openai_usage_ingestion</div>
-        <div>Ingest OpenAI organization-level usage and cost analytics (token usage and spend, bucketed by day, groupable by project/API key/model) using dlt&#x27;s generic REST API source.</div>
+        <div>Ingest OpenAI organization usage and cost analytics using dlt&#x27;s generic REST API source.</div>
         <div class="tags"><span class="tag">ingestion</span><span class="tag">openai</span><span class="tag">usage</span><span class="tag">cost</span><span class="tag">billing</span><span class="tag">analytics</span><span class="tag">dlt</span><span class="tag">rest_api</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add openai_usage_ingestion</div></div></div>
       </div>
@@ -7823,6 +7922,28 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
       </div>
     </a>
   
+    <a class="card" href="items/dbt-artifacts-store.html" data-text="dbt artifacts store dbt_artifacts_store keep a dbt project&#39;s production state (target/manifest.json, run_results.json) in object storage: an upload asset runs after the dbt assets you name and copies the artifacts to an fsspec url (s3, gcs, adls, local), and download_at_load puts them back at the project&#39;s state_path when definitions load, for dbt --state / --defer and state:modified selection -- what dbt cloud kept for you. dbt state defer slim-ci manifest object-storage dagster-component add dbt_artifacts_store" data-category="integration" data-sort-name="Dbt Artifacts Store" data-sort-category="integration">
+      
+      <div class="body">
+        <div class="top"><h3>Dbt Artifacts Store</h3><span class="badge">integration</span></div>
+        <div class="muted small">dbt_artifacts_store</div>
+        <div>Keep a dbt project&#x27;s production state (target/manifest.json, run_results.json) in object storage: an upload asset runs after the dbt assets you name and copies the artifacts to an fsspec URL (S3, GCS, ADLS, local), and download_at_load puts them back at the project&#x27;s state_path when definitions load, for dbt --state / --defer and state:modified selection -- what dbt Cloud kept for you.</div>
+        <div class="tags"><span class="tag">dbt</span><span class="tag">state</span><span class="tag">defer</span><span class="tag">slim-ci</span><span class="tag">manifest</span><span class="tag">object-storage</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add dbt_artifacts_store</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/dbt-docs-site.html" data-text="dbt docs site dbt_docs_site build a dbt project&#39;s docs site (dbt docs generate, with profiles_dir / profile / target) and publish index.html, manifest.json and catalog.json -- or one static_index.html -- to object storage or a folder (any fsspec url): the hosted dbt cloud docs as an asset, with the docs url as metadata. dbt docs static-site documentation object-storage dagster-component add dbt_docs_site" data-category="integration" data-sort-name="Dbt Docs Site" data-sort-category="integration">
+      
+      <div class="body">
+        <div class="top"><h3>Dbt Docs Site</h3><span class="badge">integration</span></div>
+        <div class="muted small">dbt_docs_site</div>
+        <div>Build a dbt project&#x27;s docs site (dbt docs generate, with profiles_dir / profile / target) and publish index.html, manifest.json and catalog.json -- or one static_index.html -- to object storage or a folder (any fsspec URL): the hosted dbt Cloud docs as an asset, with the docs URL as metadata.</div>
+        <div class="tags"><span class="tag">dbt</span><span class="tag">docs</span><span class="tag">static-site</span><span class="tag">documentation</span><span class="tag">object-storage</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add dbt_docs_site</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/dbt-state-reuse-patch.html" data-text="dbt state reuse patch dbt_state_reuse_patch bridge patch — monkey-patches dagster-dbt to treat `no-op` (dbt cloud state-reuse) and `partial success` (incremental microbatch) statuses as materialization-yielding. remove once dagster-io/dagster#34010 merges + releases.  dagster-component add dbt_state_reuse_patch" data-category="integration" data-sort-name="Dbt State Reuse Patch" data-sort-category="integration">
       
       <div class="body">
@@ -7878,12 +7999,12 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
       </div>
     </a>
   
-    <a class="card" href="items/enriched-databricks-workspace.html" data-text="enriched databricks workspace enriched_databricks_workspace a true python subclass of the native dagster_databricks.databricksworkspacecomponent (0.29.31, verified against its installed source) adding per-task execution (the native component builds one step per job, not per task), partition-aware job_parameters (never passed to run_now by the native component), and sql-warehouse checks (no check surface at all natively).  dagster-component add enriched_databricks_workspace" data-category="integration" data-sort-name="Enriched Databricks Workspace" data-sort-category="integration">
+    <a class="card" href="items/enriched-databricks-workspace.html" data-text="enriched databricks workspace enriched_databricks_workspace a true python subclass of the native dagster_databricks.databricksworkspacecomponent (0.29.31, verified against its installed source) adding per-task execution (the native component builds one step per job, not per task), partition-aware job_parameters (the native component never passes them to run_now), and sql-warehouse checks (the native component has no check surface at all).  dagster-component add enriched_databricks_workspace" data-category="integration" data-sort-name="Enriched Databricks Workspace" data-sort-category="integration">
       
       <div class="body">
         <div class="top"><h3>Enriched Databricks Workspace</h3><span class="badge">integration</span></div>
         <div class="muted small">enriched_databricks_workspace</div>
-        <div>A true Python subclass of the native dagster_databricks.DatabricksWorkspaceComponent (0.29.31, verified against its installed source) adding per-task execution (the native component builds one step per JOB, not per task), partition-aware job_parameters (never passed to run_now by the native component), and SQL-warehouse checks (no check surface at all natively).</div>
+        <div>A true Python subclass of the native dagster_databricks.DatabricksWorkspaceComponent (0.29.31, verified against its installed source) adding per-task execution (the native component builds one step per JOB, not per task), partition-aware job_parameters (the native component never passes them to run_now), and SQL-warehouse checks (the native component has no check surface at all).</div>
         
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add enriched_databricks_workspace</div></div></div>
       </div>
@@ -9957,12 +10078,12 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
       </div>
     </a>
   
-    <a class="card" href="items/redshift-resource.html" data-text="amazon redshift resource redshift_resource register a dagster-aws redshiftclientresource for use by other components resource aws redshift dagster-component add redshift_resource" data-category="resource" data-sort-name="Amazon Redshift Resource" data-sort-category="resource">
+    <a class="card" href="items/redshift-resource.html" data-text="amazon redshift resource redshift_resource register a redshift client resource (built on dagster-aws) for use by other components. dagster-aws/psycopg2 are imported lazily, only on first real use, so a project that declares this resource without those packages installed doesn&#39;t crash its whole definitions build. exposes a parameterized execute_query(query, params) and get_connection() alongside the plain get_client(). resource aws redshift dagster-component add redshift_resource" data-category="resource" data-sort-name="Amazon Redshift Resource" data-sort-category="resource">
       
       <div class="body">
         <div class="top"><h3>Amazon Redshift Resource</h3><span class="badge">resource</span></div>
         <div class="muted small">redshift_resource</div>
-        <div>Register a dagster-aws RedshiftClientResource for use by other components</div>
+        <div>Register a Redshift client resource (built on dagster-aws) for use by other components. dagster-aws/psycopg2 are imported lazily, only on first real use, so a project that declares this resource without those packages installed doesn&#x27;t crash its whole Definitions build. Exposes a parameterized execute_query(query, params) and get_connection() alongside the plain get_client().</div>
         <div class="tags"><span class="tag">resource</span><span class="tag">aws</span><span class="tag">redshift</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add redshift_resource</div></div></div>
       </div>
@@ -10874,12 +10995,12 @@ example:
       </div>
     </a>
   
-    <a class="card" href="items/http-resource.html" data-text="http resource http_resource register an http resource (base url + auth: raw header, basic, bearer, or oauth2 client-credentials) with retry-with-backoff and a one-shot request() helper, for use by other components resource http api dagster-component add http_resource" data-category="resource" data-sort-name="HTTP Resource" data-sort-category="resource">
+    <a class="card" href="items/http-resource.html" data-text="http resource http_resource register an http resource (base url + auth: raw header, basic, bearer, oauth2 client-credentials, oauth2 refresh-token, azure managed identity, custom api-key header, client certificate), 202/location async polling, multipart/form bodies with retry-with-backoff, a one-shot request() helper, and a paginate() helper for hasnext/nexturl-style apis, for use by other components resource http api dagster-component add http_resource" data-category="resource" data-sort-name="HTTP Resource" data-sort-category="resource">
       
       <div class="body">
         <div class="top"><h3>HTTP Resource</h3><span class="badge">resource</span></div>
         <div class="muted small">http_resource</div>
-        <div>Register an HTTP resource (base URL + auth: raw header, basic, bearer, or OAuth2 client-credentials) with retry-with-backoff and a one-shot request() helper, for use by other components</div>
+        <div>Register an HTTP resource (base URL + auth: raw header, basic, bearer, OAuth2 client-credentials, OAuth2 refresh-token, Azure managed identity, custom API-key header, client certificate), 202/Location async polling, multipart/form bodies with retry-with-backoff, a one-shot request() helper, and a paginate() helper for hasNext/nextUrl-style APIs, for use by other components</div>
         <div class="tags"><span class="tag">resource</span><span class="tag">http</span><span class="tag">api</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add http_resource</div></div></div>
       </div>
@@ -12110,12 +12231,16 @@ use the resource&#39;s helpers from a regular @asset:
         ctx.resources.timescaledb_resource.create_hypertable(&#34;events&#34;, &#34;ts&#34;)
         ctx.resources.timescaledb_resource.add_compression_policy(&#34;events&#34;, &#34;7 days&#34;)
         ctx.resources.timescaledb_resource.add_retention_policy(&#34;events&#34;, &#34;90 days&#34;)
+        ctx.resources.timescaledb_resource.add_continuous_aggregate(
+            &#34;events_hourly&#34;,
+            &#34;select time_bucket(&#39;1 hour&#39;, ts) as bucket, avg(value) from events group by bucket&#34;,
+        )
     ```  dagster-component add timescaledb_resource" data-category="resource" data-sort-name="TimescaleDB Resource" data-sort-category="resource">
       
       <div class="body">
         <div class="top"><h3>TimescaleDB Resource</h3><span class="badge">resource</span></div>
         <div class="muted small">timescaledb_resource</div>
-        <div>Register a TimescaleDB resource.<br><br>Example:<br><br>    ``<code>yaml<br>    type: dagster_community_components.TimescaleDBResourceComponent<br>    attributes:<br>      resource_key: timescaledb_resource<br>      host: localhost<br>      port: 5432<br>      database: metrics<br>      username: postgres<br>      password_env_var: TIMESCALEDB_PASSWORD<br>    </code>`<code><br><br>Use the resource&#x27;s helpers from a regular @asset:<br><br>    </code>`<code>python<br>    @asset(required_resource_keys={&quot;timescaledb_resource&quot;})<br>    def setup_metrics_hypertable(context):<br>        ctx.resources.timescaledb_resource.create_hypertable(&quot;events&quot;, &quot;ts&quot;)<br>        ctx.resources.timescaledb_resource.add_compression_policy(&quot;events&quot;, &quot;7 days&quot;)<br>        ctx.resources.timescaledb_resource.add_retention_policy(&quot;events&quot;, &quot;90 days&quot;)<br>    </code>``</div>
+        <div>Register a TimescaleDB resource.<br><br>Example:<br><br>    ``<code>yaml<br>    type: dagster_community_components.TimescaleDBResourceComponent<br>    attributes:<br>      resource_key: timescaledb_resource<br>      host: localhost<br>      port: 5432<br>      database: metrics<br>      username: postgres<br>      password_env_var: TIMESCALEDB_PASSWORD<br>    </code>`<code><br><br>Use the resource&#x27;s helpers from a regular @asset:<br><br>    </code>`<code>python<br>    @asset(required_resource_keys={&quot;timescaledb_resource&quot;})<br>    def setup_metrics_hypertable(context):<br>        ctx.resources.timescaledb_resource.create_hypertable(&quot;events&quot;, &quot;ts&quot;)<br>        ctx.resources.timescaledb_resource.add_compression_policy(&quot;events&quot;, &quot;7 days&quot;)<br>        ctx.resources.timescaledb_resource.add_retention_policy(&quot;events&quot;, &quot;90 days&quot;)<br>        ctx.resources.timescaledb_resource.add_continuous_aggregate(<br>            &quot;events_hourly&quot;,<br>            &quot;SELECT time_bucket(&#x27;1 hour&#x27;, ts) AS bucket, avg(value) FROM events GROUP BY bucket&quot;,<br>        )<br>    </code>``</div>
         
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add timescaledb_resource</div></div></div>
       </div>
@@ -13809,6 +13934,17 @@ example:
       </div>
     </a>
   
+    <a class="card" href="items/failure-alert-sensor.html" data-text="failure alert sensor failure_alert_sensor a sensor that notifies slack, microsoft teams or email when watched assets fail to materialize or watched asset checks fail (warn only if asked), once per failure streak, and optionally when they recover. reads finished runs instance-wide, so it watches assets in any code location; state is kept in the sensor cursor. what the ingestion and asset check monitor sites&#39; notify me button opens as a pull request. secrets are env var names; dry_run writes payloads without sending. sensor alert notification failure asset-check slack teams email monitoring dagster-component add failure_alert_sensor" data-category="sensor" data-sort-name="Failure Alert Sensor" data-sort-category="sensor">
+      
+      <div class="body">
+        <div class="top"><h3>Failure Alert Sensor</h3><span class="badge">sensor</span></div>
+        <div class="muted small">failure_alert_sensor</div>
+        <div>A sensor that notifies Slack, Microsoft Teams or email when watched assets fail to materialize or watched asset checks fail (WARN only if asked), once per failure streak, and optionally when they recover. Reads finished runs instance-wide, so it watches assets in any code location; state is kept in the sensor cursor. What the ingestion and asset check monitor sites&#x27; Notify me button opens as a pull request. Secrets are env var names; dry_run writes payloads without sending.</div>
+        <div class="tags"><span class="tag">sensor</span><span class="tag">alert</span><span class="tag">notification</span><span class="tag">failure</span><span class="tag">asset-check</span><span class="tag">slack</span><span class="tag">teams</span><span class="tag">email</span><span class="tag">monitoring</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add failure_alert_sensor</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/filesystem-monitor.html" data-text="filesystem monitor filesystem_monitor monitor a local filesystem directory for new files matching a pattern and trigger jobs with file metadata passed via run_config. sensor filesystem monitor dagster-component add filesystem_monitor" data-category="sensor" data-sort-name="Filesystem Monitor" data-sort-category="sensor">
       
       <div class="body">
@@ -15050,12 +15186,23 @@ example:
       </div>
     </a>
   
-    <a class="card" href="items/dataframe-to-timescaledb.html" data-text="dataframe to timescaledb dataframe_to_timescaledb write a pandas dataframe into a timescaledb table, auto-converting it to a hypertable. sink timescaledb dataframe hypertable dagster-component add dataframe_to_timescaledb" data-category="sink" data-sort-name="DataFrame to TimescaleDB" data-sort-category="sink">
+    <a class="card" href="items/dataframe-to-timescaledb.html" data-text="dataframe to timescaledb dataframe_to_timescaledb write a pandas dataframe into a timescaledb table, auto-converting it to a hypertable.
+
+example:
+    ```yaml
+    type: dagster_community_components.dataframetotimescaledbcomponent
+    attributes:
+      asset_name: timescaledb_events_load
+      upstream_asset_key: events_clean
+      resource_key: timescaledb_resource
+      table: events
+      time_column: ts
+    ``` sink timescaledb dataframe hypertable dagster-component add dataframe_to_timescaledb" data-category="sink" data-sort-name="DataFrame to TimescaleDB" data-sort-category="sink">
       
       <div class="body">
         <div class="top"><h3>DataFrame to TimescaleDB</h3><span class="badge">sink</span></div>
         <div class="muted small">dataframe_to_timescaledb</div>
-        <div>Write a Pandas DataFrame into a TimescaleDB table, auto-converting it to a hypertable.</div>
+        <div>Write a Pandas DataFrame into a TimescaleDB table, auto-converting it to a hypertable.<br><br>Example:<br>    ``<code>yaml<br>    type: dagster_community_components.DataframeToTimescaleDBComponent<br>    attributes:<br>      asset_name: timescaledb_events_load<br>      upstream_asset_key: events_clean<br>      resource_key: timescaledb_resource<br>      table: events<br>      time_column: ts<br>    </code>``</div>
         <div class="tags"><span class="tag">sink</span><span class="tag">timescaledb</span><span class="tag">dataframe</span><span class="tag">hypertable</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add dataframe_to_timescaledb</div></div></div>
       </div>
@@ -15196,13 +15343,13 @@ example:
       </div>
     </a>
   
-    <a class="card" href="items/hazelcast-writer.html" data-text="hazelcast writer hazelcast_writer write a dataframe into a hazelcast distributed map, one entry per row, with optional per-entry ttl. sink hazelcast cache key-value dagster-component add hazelcast_writer" data-category="sink" data-sort-name="Hazelcast Writer" data-sort-category="sink">
+    <a class="card" href="items/hazelcast-writer.html" data-text="hazelcast writer hazelcast_writer component for writing a dataframe into a hazelcast distributed map. sink hazelcast database cache dagster-component add hazelcast_writer" data-category="sink" data-sort-name="Hazelcast Writer" data-sort-category="sink">
       
       <div class="body">
         <div class="top"><h3>Hazelcast Writer</h3><span class="badge">sink</span></div>
         <div class="muted small">hazelcast_writer</div>
-        <div>Write a DataFrame into a Hazelcast distributed map, one entry per row, with optional per-entry TTL.</div>
-        <div class="tags"><span class="tag">sink</span><span class="tag">hazelcast</span><span class="tag">cache</span><span class="tag">key-value</span></div>
+        <div>Component for writing a DataFrame into a Hazelcast distributed map.</div>
+        <div class="tags"><span class="tag">sink</span><span class="tag">hazelcast</span><span class="tag">database</span><span class="tag">cache</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add hazelcast_writer</div></div></div>
       </div>
     </a>
@@ -15343,6 +15490,17 @@ the upstream — it produces the canonical lineage payload every
       </div>
     </a>
   
+    <a class="card" href="items/metric-threshold-alert.html" data-text="metric threshold alert metric_threshold_alert an asset check over the rows a dashboard is built from: computes one metric (an aggregate of a column with filters, or a duckdb sql expression), optionally over the last day / week / month against the period before, and notifies slack, microsoft teams or email when it goes above or below a threshold, changes too much, or has no data. a cooldown stops repeats and an optional recovery notice is sent when it clears; state is read back from the check&#39;s own history. runs with the asset&#39;s materializations and optionally on a cron. secrets are env var names; dry_run writes payloads without sending. alert threshold asset-check metric slack teams email dashboard monitoring dagster-component add metric_threshold_alert" data-category="sink" data-sort-name="Metric Threshold Alert" data-sort-category="sink">
+      
+      <div class="body">
+        <div class="top"><h3>Metric Threshold Alert</h3><span class="badge">sink</span></div>
+        <div class="muted small">metric_threshold_alert</div>
+        <div>An asset check over the rows a dashboard is built from: computes one metric (an aggregate of a column with filters, or a DuckDB SQL expression), optionally over the last day / week / month against the period before, and notifies Slack, Microsoft Teams or email when it goes above or below a threshold, changes too much, or has no data. A cooldown stops repeats and an optional recovery notice is sent when it clears; state is read back from the check&#x27;s own history. Runs with the asset&#x27;s materializations and optionally on a cron. Secrets are env var names; dry_run writes payloads without sending.</div>
+        <div class="tags"><span class="tag">alert</span><span class="tag">threshold</span><span class="tag">asset-check</span><span class="tag">metric</span><span class="tag">slack</span><span class="tag">teams</span><span class="tag">email</span><span class="tag">dashboard</span><span class="tag">monitoring</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add metric_threshold_alert</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/mongodb-writer.html" data-text="mongodb writer mongodb_writer write a dataframe to a mongodb collection, supporting replace, append, or upsert-by-key write modes. sink mongodb writer dagster-component add mongodb_writer" data-category="sink" data-sort-name="MongoDB Writer" data-sort-category="sink">
       
       <div class="body">
@@ -15420,6 +15578,17 @@ the upstream — it produces the canonical lineage payload every
       </div>
     </a>
   
+    <a class="card" href="items/scheduled-report-delivery.html" data-text="scheduled report delivery scheduled_report_delivery on a cron schedule, send a snapshot (png or pdf, rendered in headless chromium) of a site page -- a static_site dashboard, workbook or summary, or any web page -- with its headline numbers inline and a link to the live page, by email (smtp, resend or sendgrid) and / or to slack and microsoft teams. the page&#39;s filters (values, contains, ranges, dates, tab) are encoded in the rendered url and the link and applied to the headline rows, so a delivery can be one dashboard filtered to one team. secrets are env var names; dry_run builds every payload without sending. report delivery schedule email slack teams snapshot pdf playwright dashboard dagster-component add scheduled_report_delivery" data-category="sink" data-sort-name="Scheduled Report Delivery" data-sort-category="sink">
+      
+      <div class="body">
+        <div class="top"><h3>Scheduled Report Delivery</h3><span class="badge">sink</span></div>
+        <div class="muted small">scheduled_report_delivery</div>
+        <div>On a cron schedule, send a snapshot (PNG or PDF, rendered in headless Chromium) of a site page -- a static_site dashboard, workbook or summary, or any web page -- with its headline numbers inline and a link to the live page, by email (SMTP, Resend or SendGrid) and / or to Slack and Microsoft Teams. The page&#x27;s filters (values, contains, ranges, dates, tab) are encoded in the rendered URL and the link and applied to the headline rows, so a delivery can be one dashboard filtered to one team. Secrets are env var names; dry_run builds every payload without sending.</div>
+        <div class="tags"><span class="tag">report</span><span class="tag">delivery</span><span class="tag">schedule</span><span class="tag">email</span><span class="tag">slack</span><span class="tag">teams</span><span class="tag">snapshot</span><span class="tag">pdf</span><span class="tag">playwright</span><span class="tag">dashboard</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add scheduled_report_delivery</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/slack-message-send.html" data-text="slack message send slack_message_send slackmessagesendcomponent — post business-data-driven alerts to slack. slack-message-send sink slack notification dagster-component add slack_message_send" data-category="sink" data-sort-name="Slack Message Send" data-sort-category="sink">
       
       <div class="body">
@@ -15453,24 +15622,24 @@ the upstream — it produces the canonical lineage payload every
       </div>
     </a>
   
-    <a class="card" href="items/static-site.html" data-text="static site static_site build a small, good-looking static website from data with the same design every run: a blog / newsletter (index, post pages, rss, archive that grows run to run), a searchable and filterable directory or leaderboard (cards, chips, sort, ranks, optional detail pages), a landing page (hero, stats, features, testimonials, faq, call to action, and a sign-up / registration form posting to a form endpoint you own), a changelog (typed changes, rss), a map (leaflet + openstreetmap with a side list) an interactive dashboard (40 chart types, pivot tables, maps, tabs, filters and cross-filtering) a sigma-style workbook (spreadsheet grid over millions of rows with formula columns, grouping and subtotals, filters and a chart; duckdb-wasm over data.parquet in the browser), a summary page (headline numbers vs the last period, what changed, ranked lists) or several of them as one linked site (site_type: pages). content comes from dataframe rows (map columns) and/or an agent-written document; styled with theme/auto/toggle, accent, colors, font and css, or your own template via template_url. writes index.html, pages, feed.xml, sitemap.xml and data.json; pair with static_site_publish to host it. website static site blog directory landing page changelog map html workbook dagster-component add static_site" data-category="sink" data-sort-name="Static Site" data-sort-category="sink">
+    <a class="card" href="items/static-site.html" data-text="static site static_site build a small, good-looking static website from data with the same design every run: a blog / newsletter (index, post pages, rss, archive that grows run to run), a searchable and filterable directory or leaderboard (cards, chips, sort, ranks, optional detail pages), a landing page (hero, stats, features, testimonials, faq, call to action, and a sign-up / registration form posting to a form endpoint you own), a changelog (typed changes, rss), a map (leaflet + openstreetmap with a side list) or an interactive dashboard (40 chart types, pivot tables, maps, tabs, filters and cross-filtering). content comes from dataframe rows (map columns) and/or an agent-written document; styled with theme/auto/toggle, accent, colors, font and css, or your own template via template_url. writes index.html, pages, feed.xml, sitemap.xml and data.json; pair with static_site_publish to host it. website static site blog directory landing page changelog map html dagster-component add static_site" data-category="sink" data-sort-name="Static Site" data-sort-category="sink">
       
       <div class="body">
         <div class="top"><h3>Static Site</h3><span class="badge">sink</span></div>
         <div class="muted small">static_site</div>
-        <div>Build a small, good-looking static WEBSITE from data with the same design every run: a blog / newsletter (index, post pages, RSS, archive that grows run to run), a searchable and filterable directory or leaderboard (cards, chips, sort, ranks, optional detail pages), a landing page (hero, stats, features, testimonials, FAQ, call to action, and a sign-up / registration form posting to a form endpoint you own), a changelog (typed changes, RSS), a map (Leaflet + OpenStreetMap with a side list) an interactive dashboard (40 chart types, pivot tables, maps, tabs, filters and cross-filtering) a Sigma-style workbook (spreadsheet grid over millions of rows with formula columns, grouping and subtotals, filters and a chart; DuckDB-WASM over data.parquet in the browser), a summary page (headline numbers vs the last period, what changed, ranked lists) or several of them as one linked site (site_type: pages). Content comes from DataFrame rows (map columns) and/or an agent-written document; styled with theme/auto/toggle, accent, colors, font and CSS, or your own template via template_url. Writes index.html, pages, feed.xml, sitemap.xml and data.json; pair with static_site_publish to host it.</div>
-        <div class="tags"><span class="tag">website</span><span class="tag">static site</span><span class="tag">blog</span><span class="tag">directory</span><span class="tag">landing page</span><span class="tag">changelog</span><span class="tag">map</span><span class="tag">html</span><span class="tag">workbook</span></div>
+        <div>Build a small, good-looking static WEBSITE from data with the same design every run: a blog / newsletter (index, post pages, RSS, archive that grows run to run), a searchable and filterable directory or leaderboard (cards, chips, sort, ranks, optional detail pages), a landing page (hero, stats, features, testimonials, FAQ, call to action, and a sign-up / registration form posting to a form endpoint you own), a changelog (typed changes, RSS), a map (Leaflet + OpenStreetMap with a side list) or an interactive dashboard (40 chart types, pivot tables, maps, tabs, filters and cross-filtering). Content comes from DataFrame rows (map columns) and/or an agent-written document; styled with theme/auto/toggle, accent, colors, font and CSS, or your own template via template_url. Writes index.html, pages, feed.xml, sitemap.xml and data.json; pair with static_site_publish to host it.</div>
+        <div class="tags"><span class="tag">website</span><span class="tag">static site</span><span class="tag">blog</span><span class="tag">directory</span><span class="tag">landing page</span><span class="tag">changelog</span><span class="tag">map</span><span class="tag">html</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add static_site</div></div></div>
       </div>
     </a>
   
-    <a class="card" href="items/static-site-publish.html" data-text="static site publish static_site_publish publish a folder of static files -- usually html_dashboard&#39;s output -- so people can open it: an s3 static website (optionally invalidating cloudfront), a gcs bucket, azure storage&#39;s $web container, github pages, netlify, vercel, or a local/mounted folder. uploads only the files changed this run (netlify deploys the whole folder); credentials from env vars or the cloud sdk&#39;s default chain. static site hosting s3 github pages netlify publish dagster-component add static_site_publish" data-category="sink" data-sort-name="Static Site Publish" data-sort-category="sink">
+    <a class="card" href="items/static-site-publish.html" data-text="static site publish static_site_publish publish a folder of static files -- usually html_dashboard&#39;s output, or a site with functions such as the monitor sites or a static_site chat page -- so people can open it: an s3 static website (optionally invalidating cloudfront), a gcs bucket, azure storage&#39;s $web container, github pages, netlify, vercel, cloudflare pages, aws lambda (one function url serves the site), azure static web apps, google cloud run (one container serves the site), a notion page (the html converted to notion pages, updated in place), or a local/mounted folder. functions written for vercel (api/*.js) also run on netlify, cloudflare pages, aws lambda, azure static web apps and cloud run through one shared adapter, optionally behind a login (a password on any plan, cloudflare access, entra sign-in, iap, or protection you manage). uploads only the files changed this run (the function hosts deploy the whole folder); credentials from env vars or the cloud sdk&#39;s default chain. static site hosting s3 github pages netlify publish notion cloudflare aws lambda azure static web apps cloud run dagster-component add static_site_publish" data-category="sink" data-sort-name="Static Site Publish" data-sort-category="sink">
       
       <div class="body">
         <div class="top"><h3>Static Site Publish</h3><span class="badge">sink</span></div>
         <div class="muted small">static_site_publish</div>
-        <div>Publish a folder of static files -- usually html_dashboard&#x27;s output -- so people can open it: an S3 static website (optionally invalidating CloudFront), a GCS bucket, Azure Storage&#x27;s $web container, GitHub Pages, Netlify, Vercel, or a local/mounted folder. Uploads only the files changed this run (Netlify deploys the whole folder); credentials from env vars or the cloud SDK&#x27;s default chain.</div>
-        <div class="tags"><span class="tag">static site</span><span class="tag">hosting</span><span class="tag">s3</span><span class="tag">github pages</span><span class="tag">netlify</span><span class="tag">publish</span></div>
+        <div>Publish a folder of static files -- usually html_dashboard&#x27;s output, or a site with functions such as the monitor sites or a static_site chat page -- so people can open it: an S3 static website (optionally invalidating CloudFront), a GCS bucket, Azure Storage&#x27;s $web container, GitHub Pages, Netlify, Vercel, Cloudflare Pages, AWS Lambda (one function URL serves the site), Azure Static Web Apps, Google Cloud Run (one container serves the site), a Notion page (the HTML converted to Notion pages, updated in place), or a local/mounted folder. Functions written for Vercel (api/*.js) also run on Netlify, Cloudflare Pages, AWS Lambda, Azure Static Web Apps and Cloud Run through one shared adapter, optionally behind a login (a password on any plan, Cloudflare Access, Entra sign-in, IAP, or protection you manage). Uploads only the files changed this run (the function hosts deploy the whole folder); credentials from env vars or the cloud SDK&#x27;s default chain.</div>
+        <div class="tags"><span class="tag">static site</span><span class="tag">hosting</span><span class="tag">s3</span><span class="tag">github pages</span><span class="tag">netlify</span><span class="tag">publish</span><span class="tag">notion</span><span class="tag">cloudflare</span><span class="tag">aws lambda</span><span class="tag">azure static web apps</span><span class="tag">cloud run</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add static_site_publish</div></div></div>
       </div>
     </a>
@@ -15497,24 +15666,24 @@ the upstream — it produces the canonical lineage payload every
       </div>
     </a>
   
-    <a class="card" href="items/asset-check-monitor-site.html" data-text="asset check monitor site asset_check_monitor_site a live data-quality monitoring site for the asset checks in a dagster+ deployment, built around enhanced_data_quality_checks. the overview shows passing, failing (and blocking), warning and errored checks, pass rate and evaluations per day. a listing shows each check&#39;s type, blocking flag, severity, observed value and thresholds. each check gets a detail page with the observed value charted against its thresholds, the full evaluation history and metadata. run now executes one check through the graphql api. vercel functions read the api with a token from a host env var. returns the shape static_site_publish takes (target: vercel). monitoring data quality asset checks observability dagster+ website vercel run now dagster-component add asset_check_monitor_site" data-category="sinks" data-sort-name="Asset Check Monitor Site" data-sort-category="sinks">
+    <a class="card" href="items/asset-check-monitor-site.html" data-text="asset check monitor site asset_check_monitor_site a monitoring site for the asset checks of a dagster+ deployment, built around what enhanced_data_quality_checks records: an overview (passing, failing, warnings, errored checks, blocking failures, pass rate, evaluations per day, checks by type), every check with its asset, type, severity, blocking flag, observed value, thresholds, history and pass rate, and a page per check with the observed value charted against its thresholds, every evaluation in its history and all recorded metadata. run now executes just that check through the dagster+ graphql api. live data through its own vercel functions; the dagster+ token stays in the host env var and never reaches the browser. publish with static_site_publish target: vercel and either vercel_protection: all (your vercel team only) or vercel_signin with allowed_email_domains (anyone at your company, on any vercel plan; then vercel_protection: off). monitoring data quality asset checks observability dagster plus dashboard vercel run now dagster-component add asset_check_monitor_site" data-category="sinks" data-sort-name="Asset Check Monitor Site" data-sort-category="sinks">
       
       <div class="body">
         <div class="top"><h3>Asset Check Monitor Site</h3><span class="badge">sinks</span></div>
         <div class="muted small">asset_check_monitor_site</div>
-        <div>A live data-quality monitoring site for the asset checks in a Dagster+ deployment, built around enhanced_data_quality_checks. The overview shows passing, failing (and blocking), warning and errored checks, pass rate and evaluations per day. A listing shows each check&#x27;s type, BLOCKING flag, severity, observed value and thresholds. Each check gets a detail page with the observed value charted against its thresholds, the full evaluation history and metadata. Run now executes one check through the GraphQL API. Vercel functions read the API with a token from a host env var. Returns the shape static_site_publish takes (target: vercel).</div>
-        <div class="tags"><span class="tag">monitoring</span><span class="tag">data quality</span><span class="tag">asset checks</span><span class="tag">observability</span><span class="tag">dagster+</span><span class="tag">website</span><span class="tag">vercel</span><span class="tag">run now</span></div>
+        <div>A monitoring site for the asset checks of a Dagster+ deployment, built around what enhanced_data_quality_checks records: an overview (passing, failing, warnings, errored checks, blocking failures, pass rate, evaluations per day, checks by type), every check with its asset, type, severity, blocking flag, observed value, thresholds, history and pass rate, and a page per check with the observed value charted against its thresholds, every evaluation in its history and all recorded metadata. Run now executes just that check through the Dagster+ GraphQL API. Live data through its own Vercel functions; the Dagster+ token stays in the host env var and never reaches the browser. Publish with static_site_publish target: vercel and either vercel_protection: all (your Vercel team only) or vercel_signin with allowed_email_domains (anyone at your company, on any Vercel plan; then vercel_protection: off).</div>
+        <div class="tags"><span class="tag">monitoring</span><span class="tag">data quality</span><span class="tag">asset checks</span><span class="tag">observability</span><span class="tag">dagster plus</span><span class="tag">dashboard</span><span class="tag">vercel</span><span class="tag">run now</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add asset_check_monitor_site</div></div></div>
       </div>
     </a>
   
-    <a class="card" href="items/ingestion-monitor-site.html" data-text="ingestion monitor site ingestion_monitor_site a live, connector-style monitoring site for the ingestion assets in a dagster+ deployment. the overview shows healthy and failing assets, last sync, rows and run success rate. a listing shows every asset with its schedule or sensor and next tick. each asset gets a detail page with runs, durations, failures with their root-cause error, metadata and lineage. run now launches an asset through the graphql api. a new pipeline wizard or agent, scoped to the registry&#39;s assets/ingestion components, writes defs.yaml and opens a pull request. vercel functions read the api with a token from a host env var, so no secret is in the yaml or the page. returns the shape static_site_publish takes (target: vercel). monitoring observability ingestion dagster+ website vercel run now pull request agent dagster-component add ingestion_monitor_site" data-category="sinks" data-sort-name="Ingestion Monitor Site" data-sort-category="sinks">
+    <a class="card" href="items/ingestion-monitor-site.html" data-text="ingestion monitor site ingestion_monitor_site a fivetran-style monitoring site for the ingestion assets of a dagster+ deployment: an overview (healthy vs failing, last sync, rows, run success rate, runs per day), every ingestion asset with its schedule or sensor, last sync, status, sync history and next tick, and a page per asset with its recent runs and durations, failures with their error, metadata and upstream/downstream lineage. run now launches an asset through the dagster+ graphql api, and the new pipeline tab builds a defs.yaml for any ingestion component in this registry (a schema-driven form, or a small agent scoped to those components that fills it in) and opens a pull request. the page reads live data through its own vercel functions; the dagster+, github and anthropic keys stay in the host env vars and never reach the browser. publish with static_site_publish target: vercel and either vercel_protection: all (your vercel team only) or vercel_signin with allowed_email_domains (anyone at your company, on any vercel plan; then vercel_protection: off). monitoring ingestion observability dagster plus fivetran dashboard vercel run now pull request dagster-component add ingestion_monitor_site" data-category="sinks" data-sort-name="Ingestion Monitor Site" data-sort-category="sinks">
       
       <div class="body">
         <div class="top"><h3>Ingestion Monitor Site</h3><span class="badge">sinks</span></div>
         <div class="muted small">ingestion_monitor_site</div>
-        <div>A live, connector-style monitoring site for the ingestion assets in a Dagster+ deployment. The overview shows healthy and failing assets, last sync, rows and run success rate. A listing shows every asset with its schedule or sensor and next tick. Each asset gets a detail page with runs, durations, failures with their root-cause error, metadata and lineage. Run now launches an asset through the GraphQL API. A New pipeline wizard or agent, scoped to the registry&#x27;s assets/ingestion components, writes defs.yaml and opens a pull request. Vercel functions read the API with a token from a host env var, so no secret is in the YAML or the page. Returns the shape static_site_publish takes (target: vercel).</div>
-        <div class="tags"><span class="tag">monitoring</span><span class="tag">observability</span><span class="tag">ingestion</span><span class="tag">dagster+</span><span class="tag">website</span><span class="tag">vercel</span><span class="tag">run now</span><span class="tag">pull request</span><span class="tag">agent</span></div>
+        <div>A Fivetran-style monitoring site for the ingestion assets of a Dagster+ deployment: an overview (healthy vs failing, last sync, rows, run success rate, runs per day), every ingestion asset with its schedule or sensor, last sync, status, sync history and next tick, and a page per asset with its recent runs and durations, failures with their error, metadata and upstream/downstream lineage. Run now launches an asset through the Dagster+ GraphQL API, and the New pipeline tab builds a defs.yaml for any ingestion component in this registry (a schema-driven form, or a small agent scoped to those components that fills it in) and opens a pull request. The page reads live data through its own Vercel functions; the Dagster+, GitHub and Anthropic keys stay in the host env vars and never reach the browser. Publish with static_site_publish target: vercel and either vercel_protection: all (your Vercel team only) or vercel_signin with allowed_email_domains (anyone at your company, on any Vercel plan; then vercel_protection: off).</div>
+        <div class="tags"><span class="tag">monitoring</span><span class="tag">ingestion</span><span class="tag">observability</span><span class="tag">dagster plus</span><span class="tag">fivetran</span><span class="tag">dashboard</span><span class="tag">vercel</span><span class="tag">run now</span><span class="tag">pull request</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add ingestion_monitor_site</div></div></div>
       </div>
     </a>
@@ -16123,13 +16292,13 @@ single asset, the env-var fields below are enough.  dagster-component add doris_
       </div>
     </a>
   
-    <a class="card" href="items/hazelcast-reader.html" data-text="hazelcast reader hazelcast_reader read entries from a hazelcast distributed map by key glob pattern into a dataframe, filtering server-side via a hazelcast like predicate. source hazelcast reader dagster-component add hazelcast_reader" data-category="source" data-sort-name="Hazelcast Reader" data-sort-category="source">
+    <a class="card" href="items/hazelcast-reader.html" data-text="hazelcast reader hazelcast_reader component for reading entries from a hazelcast distributed map. source hazelcast database cache dagster-component add hazelcast_reader" data-category="source" data-sort-name="Hazelcast Reader" data-sort-category="source">
       
       <div class="body">
         <div class="top"><h3>Hazelcast Reader</h3><span class="badge">source</span></div>
         <div class="muted small">hazelcast_reader</div>
-        <div>Read entries from a Hazelcast distributed map by key glob pattern into a DataFrame, filtering server-side via a Hazelcast like predicate.</div>
-        <div class="tags"><span class="tag">source</span><span class="tag">hazelcast</span><span class="tag">reader</span></div>
+        <div>Component for reading entries from a Hazelcast distributed map.</div>
+        <div class="tags"><span class="tag">source</span><span class="tag">hazelcast</span><span class="tag">database</span><span class="tag">cache</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add hazelcast_reader</div></div></div>
       </div>
     </a>
@@ -16971,6 +17140,17 @@ example:
       </div>
     </a>
   
+    <a class="card" href="items/dataframe-transform-chain.html" data-text="dataframe transform chain dataframe_transform_chain run an ordered list of transform steps (derived column, filter, conditional split, multicast, convert, row count, sort, lookup, union, aggregate, select) on one upstream dataframe inside one asset; split and multicast outputs can be emitted as extra assets. transformation pipeline chain ssis data-flow multi-asset dagster-component add dataframe_transform_chain" data-category="transformation" data-sort-name="DataFrame Transform Chain" data-sort-category="transformation">
+      
+      <div class="body">
+        <div class="top"><h3>DataFrame Transform Chain</h3><span class="badge">transformation</span></div>
+        <div class="muted small">dataframe_transform_chain</div>
+        <div>Run an ordered list of transform steps (derived column, filter, conditional split, multicast, convert, row count, sort, lookup, union, aggregate, select) on one upstream DataFrame inside one asset; split and multicast outputs can be emitted as extra assets.</div>
+        <div class="tags"><span class="tag">transformation</span><span class="tag">pipeline</span><span class="tag">chain</span><span class="tag">ssis</span><span class="tag">data-flow</span><span class="tag">multi-asset</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add dataframe_transform_chain</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/dataframe-transformer.html" data-text="dataframe transformer dataframe_transformer transform a dataframe passed in automatically from an upstream asset via dagster&#39;s io manager pattern, with no extra dependency wiring needed. transformation dataframe transformer dagster-component add dataframe_transformer" data-category="transformation" data-sort-name="DataFrame Transformer" data-sort-category="transformation">
       
       <div class="body">
@@ -17353,6 +17533,28 @@ example:
         <div>Iso20022PaymentParserComponent — parse ISO 20022 payment XML messages to a DataFrame.</div>
         <div class="tags"><span class="tag">iso20022-payment-parser</span><span class="tag">transforms</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add iso20022_payment_parser</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/json-parse-long.html" data-text="json parse (long format) json_parse_long parse a json string column into one row per leaf value: json_name (dotted path) and json_valuestring, or typed value columns (alteryx json parse). transformation dataframe json alteryx dagster-component add json_parse_long" data-category="transformation" data-sort-name="JSON Parse (Long Format)" data-sort-category="transformation">
+      
+      <div class="body">
+        <div class="top"><h3>JSON Parse (Long Format)</h3><span class="badge">transformation</span></div>
+        <div class="muted small">json_parse_long</div>
+        <div>Parse a JSON string column into one row per leaf value: JSON_Name (dotted path) and JSON_ValueString, or typed value columns (Alteryx JSON Parse).</div>
+        <div class="tags"><span class="tag">transformation</span><span class="tag">dataframe</span><span class="tag">json</span><span class="tag">alteryx</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add json_parse_long</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/join-multiple.html" data-text="join multiple join_multiple join n dataframe assets on key fields in one step (alteryx join multiple): full outer or inner, per-input key columns, clashing fields renamed input_#n_&lt;name&gt;. transformation dataframe join alteryx dagster-component add join_multiple" data-category="transformation" data-sort-name="Join Multiple" data-sort-category="transformation">
+      
+      <div class="body">
+        <div class="top"><h3>Join Multiple</h3><span class="badge">transformation</span></div>
+        <div class="muted small">join_multiple</div>
+        <div>Join N DataFrame assets on key fields in one step (Alteryx Join Multiple): full outer or inner, per-input key columns, clashing fields renamed Input_#n_&lt;name&gt;.</div>
+        <div class="tags"><span class="tag">transformation</span><span class="tag">dataframe</span><span class="tag">join</span><span class="tag">alteryx</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add join_multiple</div></div></div>
       </div>
     </a>
   
@@ -18221,7 +18423,7 @@ example:
 </div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 14, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 15, 2026</div></div></footer>
 
 
 <script>

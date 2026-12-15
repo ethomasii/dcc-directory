@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ingestion Monitor Site · Dagster Community Components</title>
-<meta name="description" content="A live, connector-style monitoring site for the ingestion assets in a Dagster+ deployment. The overview shows healthy and failing assets, last sync, rows and run success rate. A listing shows every asset with its schedule or sensor and next tick. Each asset gets a detail page with runs, durations, failures with their root-cause error, metadata and lineage. Run now launches an asset through the GraphQL API. A New pipeline wizard or agent, scoped to the registry&#39;s assets/ingestion components, writes defs.yaml and opens a pull request. Vercel functions read the API with a token from a host env var, so no secret is in the YAML or the page. Returns the shape static_site_publish takes (target: vercel).">
+<meta name="description" content="A Fivetran-style monitoring site for the ingestion assets of a Dagster+ deployment: an overview (healthy vs failing, last sync, rows, run success rate, runs per day), every ingestion asset with its schedule or sensor, last sync, status, sync history and next tick, and a page per asset with its recent runs and durations, failures with their error, metadata and upstream/downstream lineage. Run now launches an asset through the Dagster+ GraphQL API, and the New pipeline tab builds a defs.yaml for any ingestion component in this registry (a schema-driven form, or a small agent scoped to those components that fills it in) and opens a pull request. The page reads live data through its own Vercel functions; the Dagster+, GitHub and Anthropic keys stay in the host env vars and never reach the browser. Publish with static_site_publish target: vercel and either vercel_protection: all (your Vercel team only) or vercel_signin with allowed_email_domains (anyone at your company, on any Vercel plan; then vercel_protection: off).">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -120,14 +120,14 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
     <h1 style="margin-top:14px">Ingestion Monitor Site</h1>
     <p class="lede">ingestion_monitor_site</p>
     <p><span class="badge">sinks</span></p>
-    <div class="tags"><span class="tag">monitoring</span><span class="tag">observability</span><span class="tag">ingestion</span><span class="tag">dagster+</span><span class="tag">website</span><span class="tag">vercel</span><span class="tag">run now</span><span class="tag">pull request</span><span class="tag">agent</span></div>
+    <div class="tags"><span class="tag">monitoring</span><span class="tag">ingestion</span><span class="tag">observability</span><span class="tag">dagster plus</span><span class="tag">fivetran</span><span class="tag">dashboard</span><span class="tag">vercel</span><span class="tag">run now</span><span class="tag">pull request</span></div>
     <div class="fields" style="margin-top:20px"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add ingestion_monitor_site</div></div></div>
     <p style="margin-top:24px"><a class="btn" href="https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sinks/ingestion_monitor_site/README.md" rel="noopener">Visit &rarr;</a></p>
   </div>
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 14, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 15, 2026</div></div></footer>
 
 
 <script>

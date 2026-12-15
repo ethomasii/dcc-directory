@@ -1,6 +1,6 @@
 {
   "site_type": "directory",
-  "generated_at": "2026-12-14T06:00:54.076280+00:00",
+  "generated_at": "2026-12-15T06:00:51.390792+00:00",
   "items": [
     {
       "title": "AWS API MCP Server",
@@ -995,6 +995,24 @@
       "tags": []
     },
     {
+      "title": "HITL Site Gate",
+      "slug": "hitl-site-gate",
+      "subtitle": "hitl_site_gate",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/ai/hitl_site_gate/README.md",
+      "badge": "ai",
+      "score": null,
+      "tags": [
+        "ai",
+        "human-in-the-loop",
+        "approval",
+        "gate",
+        "quorum",
+        "agentic",
+        "review-site",
+        "audit-trail"
+      ]
+    },
+    {
       "title": "Hosted MCP Server",
       "slug": "hosted-mcp-server",
       "subtitle": "hosted_mcp_server",
@@ -1672,7 +1690,7 @@
       ]
     },
     {
-      "title": "Llamaparse Document Extractor",
+      "title": "LlamaParse Document Extractor",
       "slug": "llamaparse-document-extractor",
       "subtitle": "llamaparse_document_extractor",
       "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/ai/llamaparse_document_extractor/README.md",
@@ -2347,7 +2365,10 @@
         "migration",
         "uv",
         "vercel blob",
-        "long running"
+        "long running",
+        "claude",
+        "agent",
+        "llm"
       ]
     },
     {
@@ -4241,7 +4262,7 @@
       ]
     },
     {
-      "title": "LlmConfidenceGate",
+      "title": "LLM Confidence Gate",
       "slug": "llm-confidence-gate",
       "subtitle": "llm_confidence_gate",
       "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/asset_checks/llm_confidence_gate/README.md",
@@ -5425,7 +5446,7 @@
       ]
     },
     {
-      "title": "Dataproc Job",
+      "title": "Dataproc Job Asset",
       "slug": "dataproc-job-asset",
       "subtitle": "dataproc_job_asset",
       "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/dataproc_job_asset/README.md",
@@ -5437,6 +5458,20 @@
         "dataproc",
         "spark",
         "hive"
+      ]
+    },
+    {
+      "title": "Dbt Command Asset",
+      "slug": "dbt-command-asset",
+      "subtitle": "dbt_command_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/dbt_command_asset/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "infrastructure",
+        "dbt",
+        "transformation",
+        "cli"
       ]
     },
     {
@@ -5461,22 +5496,6 @@
         "async",
         "deferred",
         "sensor"
-      ]
-    },
-    {
-      "title": "Delete Files (fsspec)",
-      "slug": "fsspec-delete-asset",
-      "subtitle": "fsspec_delete_asset",
-      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/fsspec_delete_asset/README.md",
-      "badge": "infrastructure",
-      "score": null,
-      "tags": [
-        "infrastructure",
-        "fsspec",
-        "delete",
-        "adls",
-        "sftp",
-        "cleanup"
       ]
     },
     {
@@ -5524,6 +5543,20 @@
       ]
     },
     {
+      "title": "FTP Transfer Asset",
+      "slug": "ftp-transfer-asset",
+      "subtitle": "ftp_transfer_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/ftp_transfer_asset/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "infrastructure",
+        "ftp",
+        "ftps",
+        "file-transfer"
+      ]
+    },
+    {
       "title": "Flink Job Run",
       "slug": "flink-job-run-asset",
       "subtitle": "flink_job_run_asset",
@@ -5535,6 +5568,22 @@
         "streaming",
         "infrastructure",
         "self-hosted"
+      ]
+    },
+    {
+      "title": "Fsspec Delete Asset",
+      "slug": "fsspec-delete-asset",
+      "subtitle": "fsspec_delete_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/fsspec_delete_asset/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "infrastructure",
+        "fsspec",
+        "delete",
+        "adls",
+        "sftp",
+        "cleanup"
       ]
     },
     {
@@ -5577,6 +5626,20 @@
       ]
     },
     {
+      "title": "HTTP File Download Asset",
+      "slug": "http-file-download-asset",
+      "subtitle": "http_file_download_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/http_file_download_asset/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "infrastructure",
+        "http",
+        "download",
+        "fsspec"
+      ]
+    },
+    {
       "title": "HashiCorp Vault",
       "slug": "hashicorp-vault",
       "subtitle": "hashicorp_vault",
@@ -5603,7 +5666,7 @@
       ]
     },
     {
-      "title": "Hive Query",
+      "title": "Hive Query Asset",
       "slug": "hive-query-asset",
       "subtitle": "hive_query_asset",
       "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/hive_query_asset/README.md",
@@ -5614,6 +5677,23 @@
         "hive",
         "hadoop",
         "sql"
+      ]
+    },
+    {
+      "title": "Hive Table Sync",
+      "slug": "hive-table-sync",
+      "subtitle": "hive_table_sync",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/hive_table_sync/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "hive",
+        "hadoop",
+        "hdfs",
+        "metastore",
+        "schema-drift",
+        "partitions",
+        "streamsets-migration"
       ]
     },
     {
@@ -5644,6 +5724,23 @@
         "k8s",
         "compute",
         "official"
+      ]
+    },
+    {
+      "title": "Kusto Command",
+      "slug": "kusto-command-asset",
+      "subtitle": "kusto_command_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/kusto_command_asset/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "azure",
+        "kusto",
+        "adx",
+        "fabric",
+        "eventhouse",
+        "kql",
+        "control-command"
       ]
     },
     {
@@ -5814,7 +5911,7 @@
       ]
     },
     {
-      "title": "PythonAsset",
+      "title": "Python Asset",
       "slug": "python-asset",
       "subtitle": "python_asset",
       "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/python_asset/README.md",
@@ -5966,7 +6063,7 @@
       ]
     },
     {
-      "title": "Spark Submit",
+      "title": "Spark Submit Asset",
       "slug": "spark-submit-asset",
       "subtitle": "spark_submit_asset",
       "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/spark_submit_asset/README.md",
@@ -6071,6 +6168,22 @@
       ]
     },
     {
+      "title": "Uv Script Asset",
+      "slug": "uv-script-asset",
+      "subtitle": "uv_script_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/uv_script_asset/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "python",
+        "pipes",
+        "uv",
+        "virtualenv",
+        "script",
+        "infrastructure"
+      ]
+    },
+    {
       "title": "Wait Until Asset",
       "slug": "wait-until-asset",
       "subtitle": "wait_until_asset",
@@ -6096,20 +6209,6 @@
         "long-running",
         "precision-timing",
         "multi-job"
-      ]
-    },
-    {
-      "title": "dbt Command",
-      "slug": "dbt-command-asset",
-      "subtitle": "dbt_command_asset",
-      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/dbt_command_asset/README.md",
-      "badge": "infrastructure",
-      "score": null,
-      "tags": [
-        "infrastructure",
-        "dbt",
-        "transformation",
-        "cli"
       ]
     },
     {
@@ -6476,6 +6575,21 @@
         "buildkite",
         "dlt",
         "rest_api"
+      ]
+    },
+    {
+      "title": "CDC Events to DataFrame",
+      "slug": "cdc-events-to-dataframe",
+      "subtitle": "cdc_events_to_dataframe",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/ingestion/cdc_events_to_dataframe/README.md",
+      "badge": "ingestion",
+      "score": null,
+      "tags": [
+        "cdc",
+        "change-data-capture",
+        "binlog",
+        "replication",
+        "streamsets-migration"
       ]
     },
     {
@@ -6984,6 +7098,24 @@
       ]
     },
     {
+      "title": "Fabric Lakehouse <-> Warehouse Copy",
+      "slug": "fabric-lakehouse-warehouse-copy",
+      "subtitle": "fabric_lakehouse_warehouse_copy",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/ingestion/fabric_lakehouse_warehouse_copy/README.md",
+      "badge": "ingestion",
+      "score": null,
+      "tags": [
+        "fabric",
+        "lakehouse",
+        "onelake",
+        "delta",
+        "warehouse",
+        "sql",
+        "copy",
+        "azure"
+      ]
+    },
+    {
       "title": "Facebook Ads Ingestion",
       "slug": "facebook-ads-ingestion",
       "subtitle": "facebook_ads_ingestion",
@@ -6994,6 +7126,22 @@
         "ingestion",
         "facebook",
         "ads"
+      ]
+    },
+    {
+      "title": "File to Database",
+      "slug": "file-to-database-asset",
+      "subtitle": "file_to_database_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/ingestion/file_to_database_asset/README.md",
+      "badge": "ingestion",
+      "score": null,
+      "tags": [
+        "ingestion",
+        "file",
+        "csv",
+        "flat-file",
+        "database",
+        "asset"
       ]
     },
     {
@@ -9415,6 +9563,37 @@
         "privacy",
         "collaboration",
         "jobs"
+      ]
+    },
+    {
+      "title": "Dbt Artifacts Store",
+      "slug": "dbt-artifacts-store",
+      "subtitle": "dbt_artifacts_store",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/dbt/dbt_artifacts_store/README.md",
+      "badge": "integration",
+      "score": null,
+      "tags": [
+        "dbt",
+        "state",
+        "defer",
+        "slim-ci",
+        "manifest",
+        "object-storage"
+      ]
+    },
+    {
+      "title": "Dbt Docs Site",
+      "slug": "dbt-docs-site",
+      "subtitle": "dbt_docs_site",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/dbt/dbt_docs_site/README.md",
+      "badge": "integration",
+      "score": null,
+      "tags": [
+        "dbt",
+        "docs",
+        "static-site",
+        "documentation",
+        "object-storage"
       ]
     },
     {
@@ -16215,6 +16394,25 @@
       ]
     },
     {
+      "title": "Failure Alert Sensor",
+      "slug": "failure-alert-sensor",
+      "subtitle": "failure_alert_sensor",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/sensors/failure_alert_sensor/README.md",
+      "badge": "sensor",
+      "score": null,
+      "tags": [
+        "sensor",
+        "alert",
+        "notification",
+        "failure",
+        "asset-check",
+        "slack",
+        "teams",
+        "email",
+        "monitoring"
+      ]
+    },
+    {
       "title": "Filesystem Monitor",
       "slug": "filesystem-monitor",
       "subtitle": "filesystem_monitor",
@@ -17661,8 +17859,8 @@
       "tags": [
         "sink",
         "hazelcast",
-        "cache",
-        "key-value"
+        "database",
+        "cache"
       ]
     },
     {
@@ -17781,6 +17979,25 @@
       ]
     },
     {
+      "title": "Metric Threshold Alert",
+      "slug": "metric-threshold-alert",
+      "subtitle": "metric_threshold_alert",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sinks/metric_threshold_alert/README.md",
+      "badge": "sink",
+      "score": null,
+      "tags": [
+        "alert",
+        "threshold",
+        "asset-check",
+        "metric",
+        "slack",
+        "teams",
+        "email",
+        "dashboard",
+        "monitoring"
+      ]
+    },
+    {
       "title": "MongoDB Writer",
       "slug": "mongodb-writer",
       "subtitle": "mongodb_writer",
@@ -17873,6 +18090,26 @@
       ]
     },
     {
+      "title": "Scheduled Report Delivery",
+      "slug": "scheduled-report-delivery",
+      "subtitle": "scheduled_report_delivery",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sinks/scheduled_report_delivery/README.md",
+      "badge": "sink",
+      "score": null,
+      "tags": [
+        "report",
+        "delivery",
+        "schedule",
+        "email",
+        "slack",
+        "teams",
+        "snapshot",
+        "pdf",
+        "playwright",
+        "dashboard"
+      ]
+    },
+    {
       "title": "Slack Message Send",
       "slug": "slack-message-send",
       "subtitle": "slack_message_send",
@@ -17925,8 +18162,7 @@
         "landing page",
         "changelog",
         "map",
-        "html",
-        "workbook"
+        "html"
       ]
     },
     {
@@ -17942,7 +18178,12 @@
         "s3",
         "github pages",
         "netlify",
-        "publish"
+        "publish",
+        "notion",
+        "cloudflare",
+        "aws lambda",
+        "azure static web apps",
+        "cloud run"
       ]
     },
     {
@@ -17984,8 +18225,8 @@
         "data quality",
         "asset checks",
         "observability",
-        "dagster+",
-        "website",
+        "dagster plus",
+        "dashboard",
         "vercel",
         "run now"
       ]
@@ -17999,14 +18240,14 @@
       "score": null,
       "tags": [
         "monitoring",
-        "observability",
         "ingestion",
-        "dagster+",
-        "website",
+        "observability",
+        "dagster plus",
+        "fivetran",
+        "dashboard",
         "vercel",
         "run now",
-        "pull request",
-        "agent"
+        "pull request"
       ]
     },
     {
@@ -18698,7 +18939,8 @@
       "tags": [
         "source",
         "hazelcast",
-        "reader"
+        "database",
+        "cache"
       ]
     },
     {
@@ -19659,6 +19901,22 @@
       ]
     },
     {
+      "title": "DataFrame Transform Chain",
+      "slug": "dataframe-transform-chain",
+      "subtitle": "dataframe_transform_chain",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/transforms/dataframe_transform_chain/README.md",
+      "badge": "transformation",
+      "score": null,
+      "tags": [
+        "transformation",
+        "pipeline",
+        "chain",
+        "ssis",
+        "data-flow",
+        "multi-asset"
+      ]
+    },
+    {
       "title": "DataFrame Transformer",
       "slug": "dataframe-transformer",
       "subtitle": "dataframe_transformer",
@@ -20073,6 +20331,34 @@
       "tags": [
         "iso20022-payment-parser",
         "transforms"
+      ]
+    },
+    {
+      "title": "JSON Parse (Long Format)",
+      "slug": "json-parse-long",
+      "subtitle": "json_parse_long",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/transforms/json_parse_long/README.md",
+      "badge": "transformation",
+      "score": null,
+      "tags": [
+        "transformation",
+        "dataframe",
+        "json",
+        "alteryx"
+      ]
+    },
+    {
+      "title": "Join Multiple",
+      "slug": "join-multiple",
+      "subtitle": "join_multiple",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/transforms/join_multiple/README.md",
+      "badge": "transformation",
+      "score": null,
+      "tags": [
+        "transformation",
+        "dataframe",
+        "join",
+        "alteryx"
       ]
     },
     {

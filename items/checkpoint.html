@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Checkpoint · Dagster Community Components</title>
-<meta name="description" content="The answer-artifact / checkpoint gate for a data-answering agent: before a data-backed answer can be treated as accepted, the agent submits an answer artifact (question/answer/metric/definition/numbers cited/context commit) through a submit_artifact MCP tool, which is re-verified by 5 deterministic checks plus any pluggable LLM-judge verifiers. An artifact asset + accepted asset share one DynamicPartitionsDefinition, a sensor turns each new ledger entry into a partition and run, and a blocking asset check on the agent&#39;s own asset refuses to call a run &#39;accepted&#39; unless an artifact for that run actually passed -- re-verified against the live current context every time, not trusted from submission time.">
+<meta name="description" content="The answer-artifact / checkpoint gate for a data-answering agent: a submit_artifact MCP tool takes an artifact (question/answer/metric/definition/numbers cited/context commit), re-verified by 5 deterministic checks plus pluggable LLM-judge verifiers. An artifact asset + accepted asset share one DynamicPartitionsDefinition, a sensor turns each new ledger entry into a run, and a blocking asset check on the agent&#39;s own asset refuses to call a run &#39;accepted&#39; unless an artifact for that run actually passed.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -127,7 +127,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 14, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 15, 2026</div></div></footer>
 
 
 <script>

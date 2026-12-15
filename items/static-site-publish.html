@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Static Site Publish · Dagster Community Components</title>
-<meta name="description" content="Publish a folder of static files -- usually html_dashboard&#39;s output -- so people can open it: an S3 static website (optionally invalidating CloudFront), a GCS bucket, Azure Storage&#39;s $web container, GitHub Pages, Netlify, Vercel, or a local/mounted folder. Uploads only the files changed this run (Netlify deploys the whole folder); credentials from env vars or the cloud SDK&#39;s default chain.">
+<meta name="description" content="Publish a folder of static files -- usually html_dashboard&#39;s output, or a site with functions such as the monitor sites or a static_site chat page -- so people can open it: an S3 static website (optionally invalidating CloudFront), a GCS bucket, Azure Storage&#39;s $web container, GitHub Pages, Netlify, Vercel, Cloudflare Pages, AWS Lambda (one function URL serves the site), Azure Static Web Apps, Google Cloud Run (one container serves the site), a Notion page (the HTML converted to Notion pages, updated in place), or a local/mounted folder. Functions written for Vercel (api/*.js) also run on Netlify, Cloudflare Pages, AWS Lambda, Azure Static Web Apps and Cloud Run through one shared adapter, optionally behind a login (a password on any plan, Cloudflare Access, Entra sign-in, IAP, or protection you manage). Uploads only the files changed this run (the function hosts deploy the whole folder); credentials from env vars or the cloud SDK&#39;s default chain.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -120,14 +120,14 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
     <h1 style="margin-top:14px">Static Site Publish</h1>
     <p class="lede">static_site_publish</p>
     <p><span class="badge">sink</span></p>
-    <div class="tags"><span class="tag">static site</span><span class="tag">hosting</span><span class="tag">s3</span><span class="tag">github pages</span><span class="tag">netlify</span><span class="tag">publish</span></div>
+    <div class="tags"><span class="tag">static site</span><span class="tag">hosting</span><span class="tag">s3</span><span class="tag">github pages</span><span class="tag">netlify</span><span class="tag">publish</span><span class="tag">notion</span><span class="tag">cloudflare</span><span class="tag">aws lambda</span><span class="tag">azure static web apps</span><span class="tag">cloud run</span></div>
     <div class="fields" style="margin-top:20px"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add static_site_publish</div></div></div>
     <p style="margin-top:24px"><a class="btn" href="https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sinks/static_site_publish/README.md" rel="noopener">Visit &rarr;</a></p>
   </div>
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 14, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 15, 2026</div></div></footer>
 
 
 <script>

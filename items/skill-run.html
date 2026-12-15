@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Skill Run · Dagster Community Components</title>
-<meta name="description" content="Run a skill&#39;s own script -- or any script or CLI (a converter, an analyzer, a downloader) -- (a folder with SKILL.md and scripts, fetched from GitHub at its latest commit) on what a person hands over -- an upload, a URL such as a GitHub repo, form fields and encrypted credentials -- as one Dagster run per request: a fresh uv virtualenv, a scrubbed environment, progress relayed to the run log, the report recorded as metadata and the result put in a private Vercel Blob store. Pairs with static_site&#39;s site_type: tool page.">
+<meta name="description" content="Run a skill on what a person hands over -- an upload, a URL such as a GitHub repo, form fields and encrypted credentials -- as one Dagster run per request. Three modes: script (the skill&#39;s own script or any CLI, no model), agent (Claude follows the skill&#39;s SKILL.md itself with a shell and a file editor confined to the run&#39;s folder, so any Agent Skill works, scripted or not) and script_then_agent (the script runs first, then Claude finishes what it flagged). A fresh uv virtualenv and a scrubbed environment per run (the Anthropic key stays in the Dagster process), progress relayed to the run log, the report recorded as metadata and the result file put in a private Vercel Blob store. Pairs with static_site&#39;s site_type: tool page, which launches the run and hands the result back.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -120,14 +120,14 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
     <h1 style="margin-top:14px">Skill Run</h1>
     <p class="lede">skill_run</p>
     <p><span class="badge">ai</span></p>
-    <div class="tags"><span class="tag">skill</span><span class="tag">agent skills</span><span class="tag">tool</span><span class="tag">upload</span><span class="tag">migration</span><span class="tag">uv</span><span class="tag">vercel blob</span><span class="tag">long running</span></div>
+    <div class="tags"><span class="tag">skill</span><span class="tag">agent skills</span><span class="tag">tool</span><span class="tag">upload</span><span class="tag">migration</span><span class="tag">uv</span><span class="tag">vercel blob</span><span class="tag">long running</span><span class="tag">claude</span><span class="tag">agent</span><span class="tag">llm</span></div>
     <div class="fields" style="margin-top:20px"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add skill_run</div></div></div>
     <p style="margin-top:24px"><a class="btn" href="https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/ai/skill_run/README.md" rel="noopener">Visit &rarr;</a></p>
   </div>
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 14, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 15, 2026</div></div></footer>
 
 
 <script>
