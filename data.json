@@ -1,6 +1,6 @@
 {
   "site_type": "directory",
-  "generated_at": "2026-12-15T06:00:51.390792+00:00",
+  "generated_at": "2026-12-16T06:00:57.316314+00:00",
   "items": [
     {
       "title": "AWS API MCP Server",
@@ -3242,6 +3242,21 @@
       ]
     },
     {
+      "title": "FindNearest",
+      "slug": "find-nearest",
+      "subtitle": "find_nearest",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/analytics/find_nearest/README.md",
+      "badge": "analytics",
+      "score": null,
+      "tags": [
+        "analytics",
+        "spatial",
+        "nearest",
+        "distance",
+        "geodesic"
+      ]
+    },
+    {
       "title": "Funnel Analysis",
       "slug": "funnel-analysis",
       "subtitle": "funnel_analysis",
@@ -5267,6 +5282,38 @@
       ]
     },
     {
+      "title": "Azure Batch Task",
+      "slug": "azure-batch-task-asset",
+      "subtitle": "azure_batch_task_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/azure_batch_task_asset/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "azure",
+        "batch",
+        "custom-activity",
+        "adf",
+        "synapse",
+        "compute"
+      ]
+    },
+    {
+      "title": "Azure ML Pipeline Run",
+      "slug": "azure-ml-pipeline-job-asset",
+      "subtitle": "azure_ml_pipeline_job_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/azure_ml_pipeline_job_asset/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "azure",
+        "azureml",
+        "machine-learning",
+        "pipeline",
+        "adf",
+        "synapse"
+      ]
+    },
+    {
       "title": "Bicep Asset",
       "slug": "bicep-asset",
       "subtitle": "bicep_asset",
@@ -6209,6 +6256,22 @@
         "long-running",
         "precision-timing",
         "multi-job"
+      ]
+    },
+    {
+      "title": "Webhook With Callback",
+      "slug": "webhook-callback-asset",
+      "subtitle": "webhook_callback_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/infrastructure/webhook_callback_asset/README.md",
+      "badge": "infrastructure",
+      "score": null,
+      "tags": [
+        "webhook",
+        "callback",
+        "http",
+        "adf",
+        "synapse",
+        "fabric"
       ]
     },
     {
@@ -8582,6 +8645,23 @@
       "tags": [
         "ingestion",
         "salesforce"
+      ]
+    },
+    {
+      "title": "Salesforce To File",
+      "slug": "salesforce-to-file-asset",
+      "subtitle": "salesforce_to_file_asset",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/ingestion/salesforce_to_file_asset/README.md",
+      "badge": "ingestion",
+      "score": null,
+      "tags": [
+        "salesforce",
+        "soql",
+        "csv",
+        "adls",
+        "blob",
+        "s3",
+        "adf"
       ]
     },
     {
@@ -13944,6 +14024,21 @@
       ]
     },
     {
+      "title": "Resource Gate Resource",
+      "slug": "resource-gate-resource",
+      "subtitle": "resource_gate_resource",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/resources/resource_gate_resource/README.md",
+      "badge": "resource",
+      "score": null,
+      "tags": [
+        "resource",
+        "concurrency",
+        "semaphore",
+        "lock",
+        "control-m"
+      ]
+    },
+    {
       "title": "S3 Bucket Resource",
       "slug": "s3-bucket-resource",
       "subtitle": "s3_bucket_resource",
@@ -18604,6 +18699,39 @@
       ]
     },
     {
+      "title": "Dataframe From File List",
+      "slug": "dataframe-from-file-list",
+      "subtitle": "dataframe_from_file_list",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sources/dataframe_from_file_list/README.md",
+      "badge": "source",
+      "score": null,
+      "tags": [
+        "source",
+        "file",
+        "csv",
+        "excel",
+        "parquet",
+        "json",
+        "dynamic-input",
+        "blob"
+      ]
+    },
+    {
+      "title": "DataframeFromSpatialFile",
+      "slug": "dataframe-from-spatial-file",
+      "subtitle": "dataframe_from_spatial_file",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sources/dataframe_from_spatial_file/README.md",
+      "badge": "source",
+      "score": null,
+      "tags": [
+        "source",
+        "spatial",
+        "shapefile",
+        "geojson",
+        "file"
+      ]
+    },
+    {
       "title": "Dataplex Dq Scan Results Asset",
       "slug": "dataplex-dq-scan-results-asset",
       "subtitle": "dataplex_dq_scan_results_asset",
@@ -20059,6 +20187,20 @@
       ]
     },
     {
+      "title": "Ensure Fields",
+      "slug": "ensure-fields",
+      "subtitle": "ensure_fields",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/transforms/ensure_fields/README.md",
+      "badge": "transformation",
+      "score": null,
+      "tags": [
+        "transformation",
+        "dataframe",
+        "columns",
+        "schema"
+      ]
+    },
+    {
       "title": "Feature Scaler",
       "slug": "feature-scaler",
       "subtitle": "feature_scaler",
@@ -20093,6 +20235,20 @@
       "badge": "transformation",
       "score": null,
       "tags": []
+    },
+    {
+      "title": "Field Info",
+      "slug": "field-info",
+      "subtitle": "field_info",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/transforms/field_info/README.md",
+      "badge": "transformation",
+      "score": null,
+      "tags": [
+        "transformation",
+        "dataframe",
+        "schema",
+        "metadata"
+      ]
     },
     {
       "title": "Field Mapper",

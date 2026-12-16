@@ -116,7 +116,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 <div class="wrap">
   <div class="page-head"><div class="eyebrow">Component registry directory</div><h1>Every Dagster community component</h1><div class="lede">Search the registry, filter by category and copy the <code>dagster-component add</code> command.</div></div>
   <div class="toolbar">
-    <input class="search" id="q" type="search" placeholder="Search 1621 components…" aria-label="Search">
+    <input class="search" id="q" type="search" placeholder="Search 1631 components…" aria-label="Search">
     <select class="sort" id="sort" aria-label="Sort"><option value="name">Name</option><option value="category">Category</option></select>
   </div>
   <div class="toolbar" data-filter="category"><span class="muted small">Category:</span><button class="chip on" type="button" data-value="">All</button><button class="chip" type="button" data-value="ai">ai</button><button class="chip" type="button" data-value="analytics">analytics</button><button class="chip" type="button" data-value="check">check</button><button class="chip" type="button" data-value="decorator">decorator</button><button class="chip" type="button" data-value="external">external</button><button class="chip" type="button" data-value="infrastructure">infrastructure</button><button class="chip" type="button" data-value="ingestion">ingestion</button><button class="chip" type="button" data-value="integration">integration</button><button class="chip" type="button" data-value="io_manager">io_manager</button><button class="chip" type="button" data-value="jobs">jobs</button><button class="chip" type="button" data-value="observation">observation</button><button class="chip" type="button" data-value="resource">resource</button><button class="chip" type="button" data-value="reverse_etl">reverse_etl</button><button class="chip" type="button" data-value="security">security</button><button class="chip" type="button" data-value="sensor">sensor</button><button class="chip" type="button" data-value="sink">sink</button><button class="chip" type="button" data-value="sinks">sinks</button><button class="chip" type="button" data-value="source">source</button><button class="chip" type="button" data-value="transform">transform</button><button class="chip" type="button" data-value="transformation">transformation</button><button class="chip" type="button" data-value="transforms">transforms</button></div>
@@ -2773,6 +2773,17 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
       </div>
     </a>
   
+    <a class="card" href="items/find-nearest.html" data-text="findnearest find_nearest for each target row, find the n nearest universe objects (points, lines or polygons) within an optional maximum distance, with rank, geodesic distance (miles / km / m / feet) and direction columns. analytics spatial nearest distance geodesic dagster-component add find_nearest" data-category="analytics" data-sort-name="FindNearest" data-sort-category="analytics">
+      
+      <div class="body">
+        <div class="top"><h3>FindNearest</h3><span class="badge">analytics</span></div>
+        <div class="muted small">find_nearest</div>
+        <div>For each target row, find the N nearest universe objects (points, lines or polygons) within an optional maximum distance, with rank, geodesic distance (miles / km / m / feet) and direction columns.</div>
+        <div class="tags"><span class="tag">analytics</span><span class="tag">spatial</span><span class="tag">nearest</span><span class="tag">distance</span><span class="tag">geodesic</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add find_nearest</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/funnel-analysis.html" data-text="funnel analysis funnel_analysis component that analyzes user progression through conversion funnels. analytics funnel analysis dagster-component add funnel_analysis" data-category="analytics" data-sort-name="Funnel Analysis" data-sort-category="analytics">
       
       <div class="body">
@@ -3279,12 +3290,12 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
       </div>
     </a>
   
-    <a class="card" href="items/spatial-join.html" data-text="spatial join spatial_join spatially join a points dataframe against a regions dataframe. analytics spatial join dagster-component add spatial_join" data-category="analytics" data-sort-name="Spatial Join" data-sort-category="analytics">
+    <a class="card" href="items/spatial-join.html" data-text="spatial join spatial_join spatially join a target dataframe (points, lines or polygons) against a regions dataframe with a chosen predicate; optional second asset with the unmatched rows. analytics spatial join dagster-component add spatial_join" data-category="analytics" data-sort-name="Spatial Join" data-sort-category="analytics">
       
       <div class="body">
         <div class="top"><h3>Spatial Join</h3><span class="badge">analytics</span></div>
         <div class="muted small">spatial_join</div>
-        <div>Spatially join a points DataFrame against a regions DataFrame.</div>
+        <div>Spatially join a target DataFrame (points, lines or polygons) against a regions DataFrame with a chosen predicate; optional second asset with the unmatched rows.</div>
         <div class="tags"><span class="tag">analytics</span><span class="tag">spatial</span><span class="tag">join</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add spatial_join</div></div></div>
       </div>
@@ -4484,6 +4495,28 @@ example:
       </div>
     </a>
   
+    <a class="card" href="items/azure-batch-task-asset.html" data-text="azure batch task azure_batch_task_asset run one command as an azure batch task on an existing pool (in a job created for the run, or an existing job), with resource files, environment and adf extendedproperties, wait for it to complete and fail on a non-zero exit code; stdout / stderr tails go to the run log. the adf / synapse custom activity. azure batch custom-activity adf synapse compute dagster-component add azure_batch_task_asset" data-category="infrastructure" data-sort-name="Azure Batch Task" data-sort-category="infrastructure">
+      
+      <div class="body">
+        <div class="top"><h3>Azure Batch Task</h3><span class="badge">infrastructure</span></div>
+        <div class="muted small">azure_batch_task_asset</div>
+        <div>Run one command as an Azure Batch task on an existing pool (in a job created for the run, or an existing job), with resource files, environment and ADF extendedProperties, wait for it to complete and fail on a non-zero exit code; stdout / stderr tails go to the run log. The ADF / Synapse Custom activity.</div>
+        <div class="tags"><span class="tag">azure</span><span class="tag">batch</span><span class="tag">custom-activity</span><span class="tag">adf</span><span class="tag">synapse</span><span class="tag">compute</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add azure_batch_task_asset</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/azure-ml-pipeline-job-asset.html" data-text="azure ml pipeline run azure_ml_pipeline_job_asset submit a run of an azure machine learning published pipeline or pipeline endpoint (post to its rest endpoint with an entra id token: experimentname, parameterassignments, datapathassignments) and wait for it to complete via azure-ai-ml: the adf / synapse machine learning execute pipeline (azuremlexecutepipeline) activity. azure azureml machine-learning pipeline adf synapse dagster-component add azure_ml_pipeline_job_asset" data-category="infrastructure" data-sort-name="Azure ML Pipeline Run" data-sort-category="infrastructure">
+      
+      <div class="body">
+        <div class="top"><h3>Azure ML Pipeline Run</h3><span class="badge">infrastructure</span></div>
+        <div class="muted small">azure_ml_pipeline_job_asset</div>
+        <div>Submit a run of an Azure Machine Learning published pipeline or pipeline endpoint (POST to its REST endpoint with an Entra ID token: ExperimentName, ParameterAssignments, DataPathAssignments) and wait for it to complete via azure-ai-ml: the ADF / Synapse Machine Learning Execute Pipeline (AzureMLExecutePipeline) activity.</div>
+        <div class="tags"><span class="tag">azure</span><span class="tag">azureml</span><span class="tag">machine-learning</span><span class="tag">pipeline</span><span class="tag">adf</span><span class="tag">synapse</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add azure_ml_pipeline_job_asset</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/bicep-asset.html" data-text="bicep asset bicep_asset deploy a bicep template as a dagster asset (compiles via `az bicep build` then deploys via arm).  dagster-component add bicep_asset" data-category="infrastructure" data-sort-name="Bicep Asset" data-sort-category="infrastructure">
       
       <div class="body">
@@ -5257,6 +5290,17 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
         <div>Isolated, always-warm job that manages one or more cron schedules in-process, bypassing Dagster&#x27;s SchedulerDaemon entirely (its minute-granular tick evaluation is architectural, not a load artifact -- confirmed against the Dagster OSS scheduler source, which Dagster+&#x27;s control plane subclasses unchanged). Warms up once per bounded run (load a model, open connections), then fires each job&#x27;s tick_fn as a direct in-process function call at each precise scheduled instant -- never through Dagster&#x27;s run-launching APIs, which is what makes each tick instant and keeps the process genuinely isolated (dedicated resources, not the shared code-location server). Supports a single job (flat asset_name/schedule/tick_fn fields) or several independently-scheduled jobs sharing ONE warm process and ONE warmup pass (the <code>jobs</code> list) -- each job still gets its own AssetKey/materialization history. By default, each job&#x27;s real cadence is also documented as a default-STOPPED, non-firing Dagster ScheduleDefinition (targeting a harmless no-op marker asset, never the real automation) so it&#x27;s visible in the Schedules tab. Pair with StreamingRunHealthSensorComponent, unmodified, for auto-restart.</div>
         <div class="tags"><span class="tag">infrastructure</span><span class="tag">orchestration</span><span class="tag">scheduling</span><span class="tag">cron</span><span class="tag">warm-compute</span><span class="tag">isolated</span><span class="tag">long-running</span><span class="tag">precision-timing</span><span class="tag">multi-job</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add warm_scheduled_job</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/webhook-callback-asset.html" data-text="webhook with callback webhook_callback_asset send a request carrying a one-off callback url (adf / synapse webhook activity: callbackuri added to the json body), then wait up to a timeout for the called service to call it back; with report_status_on_callback a callback statuscode &gt;= 400 or error fails the asset. the callback is received by the asset itself (listen mode) or through a webhook_inbox_receiver inbox. webhook callback http adf synapse fabric dagster-component add webhook_callback_asset" data-category="infrastructure" data-sort-name="Webhook With Callback" data-sort-category="infrastructure">
+      
+      <div class="body">
+        <div class="top"><h3>Webhook With Callback</h3><span class="badge">infrastructure</span></div>
+        <div class="muted small">webhook_callback_asset</div>
+        <div>Send a request carrying a one-off callback URL (ADF / Synapse WebHook activity: callBackUri added to the JSON body), then wait up to a timeout for the called service to call it back; with report_status_on_callback a callback StatusCode &gt;= 400 or Error fails the asset. The callback is received by the asset itself (listen mode) or through a webhook_inbox_receiver inbox.</div>
+        <div class="tags"><span class="tag">webhook</span><span class="tag">callback</span><span class="tag">http</span><span class="tag">adf</span><span class="tag">synapse</span><span class="tag">fabric</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add webhook_callback_asset</div></div></div>
       </div>
     </a>
   
@@ -7149,6 +7193,17 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
         <div>Ingest Salesforce CRM objects via simple-salesforce + dlt (describe()-driven field selection, Bulk API with a standard-SOQL fallback), supporting arbitrary custom objects, a custom WHERE fragment, and a custom incremental field.</div>
         <div class="tags"><span class="tag">ingestion</span><span class="tag">salesforce</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add salesforce_ingestion</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/salesforce-to-file-asset.html" data-text="salesforce to file salesforce_to_file_asset run one soql query on a salesforce_resource (rest /query or /queryall, or a bulk api 2.0 query job) and write the rows to one file at an fsspec path (abfss, az, s3, gs, local) as csv, json, json lines or parquet, with the sink&#39;s delimiter, quote, escape, header, encoding, line terminator and null text: the adf copy activity&#39;s salesforce / salesforcev2 source to a delimitedtext sink. relationship fields become dotted columns (account.name). salesforce soql csv adls blob s3 adf dagster-component add salesforce_to_file_asset" data-category="ingestion" data-sort-name="Salesforce To File" data-sort-category="ingestion">
+      
+      <div class="body">
+        <div class="top"><h3>Salesforce To File</h3><span class="badge">ingestion</span></div>
+        <div class="muted small">salesforce_to_file_asset</div>
+        <div>Run one SOQL query on a salesforce_resource (REST /query or /queryAll, or a Bulk API 2.0 query job) and write the rows to one file at an fsspec path (abfss, az, s3, gs, local) as CSV, JSON, JSON Lines or Parquet, with the sink&#x27;s delimiter, quote, escape, header, encoding, line terminator and null text: the ADF Copy activity&#x27;s Salesforce / SalesforceV2 source to a DelimitedText sink. Relationship fields become dotted columns (Account.Name).</div>
+        <div class="tags"><span class="tag">salesforce</span><span class="tag">soql</span><span class="tag">csv</span><span class="tag">adls</span><span class="tag">blob</span><span class="tag">s3</span><span class="tag">adf</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add salesforce_to_file_asset</div></div></div>
       </div>
     </a>
   
@@ -11833,6 +11888,17 @@ example (influxdb cloud 3.x):
       </div>
     </a>
   
+    <a class="card" href="items/resource-gate-resource.html" data-text="resource gate resource resource_gate_resource named counters (n units each) and shared/exclusive locks that steps hold while they run, kept in a sql table (sqlite on one host, postgres/mysql across hosts): control-m quantitative and control resources. resource concurrency semaphore lock control-m dagster-component add resource_gate_resource" data-category="resource" data-sort-name="Resource Gate Resource" data-sort-category="resource">
+      
+      <div class="body">
+        <div class="top"><h3>Resource Gate Resource</h3><span class="badge">resource</span></div>
+        <div class="muted small">resource_gate_resource</div>
+        <div>Named counters (N units each) and shared/exclusive locks that steps hold while they run, kept in a SQL table (SQLite on one host, Postgres/MySQL across hosts): Control-M quantitative and control resources.</div>
+        <div class="tags"><span class="tag">resource</span><span class="tag">concurrency</span><span class="tag">semaphore</span><span class="tag">lock</span><span class="tag">control-m</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add resource_gate_resource</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/s3-bucket-resource.html" data-text="s3 bucket resource s3_bucket_resource register an s3bucketresource (bucket create/delete/ensure-exists) for use by other components -- the airflow s3createbucketoperator/s3deletebucketoperator equivalent as reusable, injectable logic. resource aws s3 storage dagster-component add s3_bucket_resource" data-category="resource" data-sort-name="S3 Bucket Resource" data-sort-category="resource">
       
       <div class="body">
@@ -11921,12 +11987,12 @@ example (influxdb cloud 3.x):
       </div>
     </a>
   
-    <a class="card" href="items/salesforce-resource.html" data-text="salesforce resource salesforce_resource self-contained salesforce rest api workhorse. two auth modes: oauth 2.0 password grant or oauth 2.0 jwt bearer (sf-recommended for new orgs). retry on 401 (token refresh) / 429 / 5xx. convenience methods for read (soql cursor, describe_sobject, get_record, find_record) + write (create_record, update_record, upsert_record via native external-id, composite_upsert, bulk_upsert via bulk 2.0 async api, delete_record). resource salesforce crm sobject external-id reverse-etl dagster-component add salesforce_resource" data-category="resource" data-sort-name="Salesforce Resource" data-sort-category="resource">
+    <a class="card" href="items/salesforce-resource.html" data-text="salesforce resource salesforce_resource self-contained salesforce rest api workhorse. auth modes: oauth 2.0 password grant, oauth 2.0 jwt bearer (sf-recommended for new orgs), soap login, or oauth 2.0 client credentials. retry on 401 (token refresh) / 429 / 5xx. convenience methods for read (soql cursor, describe_sobject, get_record, find_record) + write (create_record, update_record, upsert_record via native external-id, composite_upsert, bulk_upsert via bulk 2.0 async api, delete_record). resource salesforce crm sobject external-id reverse-etl dagster-component add salesforce_resource" data-category="resource" data-sort-name="Salesforce Resource" data-sort-category="resource">
       
       <div class="body">
         <div class="top"><h3>Salesforce Resource</h3><span class="badge">resource</span></div>
         <div class="muted small">salesforce_resource</div>
-        <div>Self-contained Salesforce REST API workhorse. Two auth modes: OAuth 2.0 password grant or OAuth 2.0 JWT Bearer (SF-recommended for new orgs). Retry on 401 (token refresh) / 429 / 5xx. Convenience methods for read (soql cursor, describe_sobject, get_record, find_record) + write (create_record, update_record, upsert_record via native External-ID, composite_upsert, bulk_upsert via Bulk 2.0 async API, delete_record).</div>
+        <div>Self-contained Salesforce REST API workhorse. Auth modes: OAuth 2.0 password grant, OAuth 2.0 JWT Bearer (SF-recommended for new orgs), SOAP login, or OAuth 2.0 client credentials. Retry on 401 (token refresh) / 429 / 5xx. Convenience methods for read (soql cursor, describe_sobject, get_record, find_record) + write (create_record, update_record, upsert_record via native External-ID, composite_upsert, bulk_upsert via Bulk 2.0 async API, delete_record).</div>
         <div class="tags"><span class="tag">resource</span><span class="tag">salesforce</span><span class="tag">crm</span><span class="tag">sobject</span><span class="tag">external-id</span><span class="tag">reverse-etl</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add salesforce_resource</div></div></div>
       </div>
@@ -13934,12 +14000,12 @@ example:
       </div>
     </a>
   
-    <a class="card" href="items/failure-alert-sensor.html" data-text="failure alert sensor failure_alert_sensor a sensor that notifies slack, microsoft teams or email when watched assets fail to materialize or watched asset checks fail (warn only if asked), once per failure streak, and optionally when they recover. reads finished runs instance-wide, so it watches assets in any code location; state is kept in the sensor cursor. what the ingestion and asset check monitor sites&#39; notify me button opens as a pull request. secrets are env var names; dry_run writes payloads without sending. sensor alert notification failure asset-check slack teams email monitoring dagster-component add failure_alert_sensor" data-category="sensor" data-sort-name="Failure Alert Sensor" data-sort-category="sensor">
+    <a class="card" href="items/failure-alert-sensor.html" data-text="failure alert sensor failure_alert_sensor notify slack, teams or email when watched assets fail to materialize or watched asset checks fail (and when they recover). what the monitor sites&#39; notify me button writes. sensor alert notification failure asset-check slack teams email monitoring dagster-component add failure_alert_sensor" data-category="sensor" data-sort-name="Failure Alert Sensor" data-sort-category="sensor">
       
       <div class="body">
         <div class="top"><h3>Failure Alert Sensor</h3><span class="badge">sensor</span></div>
         <div class="muted small">failure_alert_sensor</div>
-        <div>A sensor that notifies Slack, Microsoft Teams or email when watched assets fail to materialize or watched asset checks fail (WARN only if asked), once per failure streak, and optionally when they recover. Reads finished runs instance-wide, so it watches assets in any code location; state is kept in the sensor cursor. What the ingestion and asset check monitor sites&#x27; Notify me button opens as a pull request. Secrets are env var names; dry_run writes payloads without sending.</div>
+        <div>Notify Slack, Teams or email when watched assets fail to materialize or watched asset checks fail (and when they recover). What the monitor sites&#x27; Notify me button writes.</div>
         <div class="tags"><span class="tag">sensor</span><span class="tag">alert</span><span class="tag">notification</span><span class="tag">failure</span><span class="tag">asset-check</span><span class="tag">slack</span><span class="tag">teams</span><span class="tag">email</span><span class="tag">monitoring</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add failure_alert_sensor</div></div></div>
       </div>
@@ -16007,6 +16073,28 @@ the upstream — it produces the canonical lineage payload every
       </div>
     </a>
   
+    <a class="card" href="items/dataframe-from-file-list.html" data-text="dataframe from file list dataframe_from_file_list read every file listed in an upstream dataframe&#39;s path column (csv, tsv, excel, parquet, json, json lines; by extension or set explicitly) and union them column-aligned, optionally adding each row&#39;s source file; or return one row per file with its raw bytes (read_mode: blob). source file csv excel parquet json dynamic-input blob dagster-component add dataframe_from_file_list" data-category="source" data-sort-name="Dataframe From File List" data-sort-category="source">
+      
+      <div class="body">
+        <div class="top"><h3>Dataframe From File List</h3><span class="badge">source</span></div>
+        <div class="muted small">dataframe_from_file_list</div>
+        <div>Read every file listed in an upstream DataFrame&#x27;s path column (CSV, TSV, Excel, Parquet, JSON, JSON Lines; by extension or set explicitly) and union them column-aligned, optionally adding each row&#x27;s source file; or return one row per file with its raw bytes (read_mode: blob).</div>
+        <div class="tags"><span class="tag">source</span><span class="tag">file</span><span class="tag">csv</span><span class="tag">excel</span><span class="tag">parquet</span><span class="tag">json</span><span class="tag">dynamic-input</span><span class="tag">blob</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add dataframe_from_file_list</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/dataframe-from-spatial-file.html" data-text="dataframefromspatialfile dataframe_from_spatial_file read a shapefile (pyshp; .shp or .zip) or geojson file as a pandas dataframe: attributes as columns plus a wkt or geojson geometry column, reprojected to wgs84 (or target_crs) when the .prj says otherwise. no geopandas/gdal needed. source spatial shapefile geojson file dagster-component add dataframe_from_spatial_file" data-category="source" data-sort-name="DataframeFromSpatialFile" data-sort-category="source">
+      
+      <div class="body">
+        <div class="top"><h3>DataframeFromSpatialFile</h3><span class="badge">source</span></div>
+        <div class="muted small">dataframe_from_spatial_file</div>
+        <div>Read a shapefile (pyshp; .shp or .zip) or GeoJSON file as a pandas DataFrame: attributes as columns plus a WKT or GeoJSON geometry column, reprojected to WGS84 (or target_crs) when the .prj says otherwise. No geopandas/GDAL needed.</div>
+        <div class="tags"><span class="tag">source</span><span class="tag">spatial</span><span class="tag">shapefile</span><span class="tag">geojson</span><span class="tag">file</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add dataframe_from_spatial_file</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/dataplex-dq-scan-results-asset.html" data-text="dataplex dq scan results asset dataplex_dq_scan_results_asset dataplexdqscanresultsassetcomponent — pull the latest dataplex data-quality scan results. dataplex-dq-scan-results-asset source dagster-component add dataplex_dq_scan_results_asset" data-category="source" data-sort-name="Dataplex Dq Scan Results Asset" data-sort-category="source">
       
       <div class="body">
@@ -17283,6 +17371,17 @@ example:
       </div>
     </a>
   
+    <a class="card" href="items/ensure-fields.html" data-text="ensure fields ensure_fields add the listed columns that the input lacks, filled with a value and optionally typed; existing columns stay untouched (crew ensure fields). transformation dataframe columns schema dagster-component add ensure_fields" data-category="transformation" data-sort-name="Ensure Fields" data-sort-category="transformation">
+      
+      <div class="body">
+        <div class="top"><h3>Ensure Fields</h3><span class="badge">transformation</span></div>
+        <div class="muted small">ensure_fields</div>
+        <div>Add the listed columns that the input lacks, filled with a value and optionally typed; existing columns stay untouched (CReW Ensure Fields).</div>
+        <div class="tags"><span class="tag">transformation</span><span class="tag">dataframe</span><span class="tag">columns</span><span class="tag">schema</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add ensure_fields</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/feature-scaler.html" data-text="feature scaler feature_scaler rescale numeric columns using standard, min-max, robust, or max-abs scaling. transformation feature_scaling feature_engineering ml preprocessing dagster-component add feature_scaler" data-category="transformation" data-sort-name="Feature Scaler" data-sort-category="transformation">
       
       <div class="body">
@@ -17313,6 +17412,17 @@ example:
         <div>Field-level encrypt/decrypt using the real AWS Encryption SDK — raw-key or KMS-backed, type-preserving, per-field encryption-context binding.</div>
         
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add field_encryption</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/field-info.html" data-text="field info field_info one row per input column with name, type (alteryx type name), size, scale, source and description (alteryx field info). transformation dataframe schema metadata dagster-component add field_info" data-category="transformation" data-sort-name="Field Info" data-sort-category="transformation">
+      
+      <div class="body">
+        <div class="top"><h3>Field Info</h3><span class="badge">transformation</span></div>
+        <div class="muted small">field_info</div>
+        <div>One row per input column with Name, Type (Alteryx type name), Size, Scale, Source and Description (Alteryx Field Info).</div>
+        <div class="tags"><span class="tag">transformation</span><span class="tag">dataframe</span><span class="tag">schema</span><span class="tag">metadata</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add field_info</div></div></div>
       </div>
     </a>
   
@@ -18423,7 +18533,7 @@ example:
 </div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 15, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 16, 2026</div></div></footer>
 
 
 <script>
