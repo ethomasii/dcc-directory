@@ -1,6 +1,6 @@
 {
   "site_type": "directory",
-  "generated_at": "2026-12-16T06:00:57.316314+00:00",
+  "generated_at": "2026-12-17T06:00:59.198484+00:00",
   "items": [
     {
       "title": "AWS API MCP Server",
@@ -456,6 +456,24 @@
       "badge": "ai",
       "score": null,
       "tags": []
+    },
+    {
+      "title": "Context Improvement Report",
+      "slug": "context-improvement-report",
+      "subtitle": "context_improvement_report",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/ai/context_improvement_report/README.md",
+      "badge": "ai",
+      "score": null,
+      "tags": [
+        "context",
+        "receipts",
+        "rag",
+        "feedback",
+        "report",
+        "ab-test",
+        "cost",
+        "llm-evaluation"
+      ]
     },
     {
       "title": "Context Receipt Sync",
@@ -4136,6 +4154,22 @@
       ]
     },
     {
+      "title": "dbt Semantic Layer Query",
+      "slug": "dbt-semantic-layer-query",
+      "subtitle": "dbt_semantic_layer_query",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/analytics/dbt_semantic_layer_query/README.md",
+      "badge": "analytics",
+      "score": null,
+      "tags": [
+        "dbt",
+        "semantic-layer",
+        "metricflow",
+        "metrics",
+        "analytics",
+        "graphql"
+      ]
+    },
+    {
       "title": "lakeFS Asset",
       "slug": "lakefs-asset",
       "subtitle": "lakefs_asset",
@@ -4248,7 +4282,22 @@
         "enhanced",
         "data",
         "quality",
-        "checks"
+        "checks",
+        "data quality",
+        "asset checks",
+        "data validation",
+        "row count check",
+        "null check",
+        "uniqueness",
+        "referential integrity",
+        "volume anomaly",
+        "anomaly detection",
+        "accepted values",
+        "schema validation",
+        "snowflake",
+        "sql checks",
+        "great expectations alternative",
+        "soda alternative"
       ]
     },
     {
@@ -6967,6 +7016,23 @@
       "badge": "ingestion",
       "score": null,
       "tags": []
+    },
+    {
+      "title": "Dagster+ Asset Check Events Ingestion",
+      "slug": "dagster-plus-asset-check-events-ingestion",
+      "subtitle": "dagster_plus_asset_check_events_ingestion",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/ingestion/dagster_plus_asset_check_events_ingestion/README.md",
+      "badge": "ingestion",
+      "score": null,
+      "tags": [
+        "dagster plus",
+        "asset checks",
+        "data quality",
+        "check history",
+        "graphql",
+        "observability",
+        "ingestion"
+      ]
     },
     {
       "title": "Database Replication",
@@ -16275,6 +16341,25 @@
       "tags": []
     },
     {
+      "title": "Asset Check Alert Sensor",
+      "slug": "asset-check-alert-sensor",
+      "subtitle": "asset_check_alert_sensor",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/sensors/asset_check_alert_sensor/README.md",
+      "badge": "sensor",
+      "score": null,
+      "tags": [
+        "sensor",
+        "asset_checks",
+        "alerting",
+        "slack",
+        "teams",
+        "pagerduty",
+        "webhook",
+        "data_quality",
+        "notifications"
+      ]
+    },
+    {
       "title": "Asset To Job Trigger Sensor",
       "slug": "asset-to-job-trigger-sensor",
       "subtitle": "asset_to_job_trigger_sensor",
@@ -17138,6 +17223,23 @@
       "badge": "sensor",
       "score": null,
       "tags": []
+    },
+    {
+      "title": "Stale Partition Rerun",
+      "slug": "stale-partition-rerun",
+      "subtitle": "stale_partition_rerun",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/sensors/stale_partition_rerun/README.md",
+      "badge": "sensor",
+      "score": null,
+      "tags": [
+        "sensor",
+        "partitions",
+        "backfill",
+        "llm",
+        "prompt",
+        "versioning",
+        "rerun"
+      ]
     },
     {
       "title": "Streaming Run Health Sensor",
@@ -18282,6 +18384,21 @@
       ]
     },
     {
+      "title": "Stripe Refund",
+      "slug": "stripe-refund",
+      "subtitle": "stripe_refund",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sinks/stripe_refund/README.md",
+      "badge": "sink",
+      "score": null,
+      "tags": [
+        "stripe",
+        "refund",
+        "payments",
+        "finance",
+        "sink"
+      ]
+    },
+    {
       "title": "Teams Reply",
       "slug": "teams-reply",
       "subtitle": "teams_reply",
@@ -18306,6 +18423,22 @@
         "publish",
         "marketing",
         "sink"
+      ]
+    },
+    {
+      "title": "Zendesk Ticket Update",
+      "slug": "zendesk-ticket-update",
+      "subtitle": "zendesk_ticket_update",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sinks/zendesk_ticket_update/README.md",
+      "badge": "sink",
+      "score": null,
+      "tags": [
+        "zendesk",
+        "support",
+        "tickets",
+        "reply",
+        "sink",
+        "agent"
       ]
     },
     {

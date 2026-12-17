@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Enhanced Data Quality Checks · Dagster Community Components</title>
-<meta name="description" content="Comparison operators for validation checks.">
+<meta name="description" content="Asset checks for data quality on any Dagster asset, declared in YAML: one component adds as many checks as you list, each reported as its own Dagster asset check with pass/fail, the observed value and its thresholds as metadata. Check types: row_count_check (row count / volume min-max), null_check (null counts or percentages per column), uniqueness_check (duplicates, single or composite keys), distinct_check, range_check, value_set_validation (accepted values), pattern_matching (regex or presets like email), data_type_check, static_threshold (any metric: mean, sum, null_pct, ...), correlation_check, entropy_analysis, benford_law, anomaly_detection and predicted_range (volume and metric anomalies against history), percent_delta (change vs previous runs), distribution_change, cross_table_validation (source vs target: row counts, aggregates, or join-column values present on both sides for referential integrity), custom_sql_check, dataframe_query_check, custom_dataframe_check and duration_anomaly_check (materialization runtime). Every check takes blocking (fail the run and stop downstream assets), severity (WARN or ERROR), group_by and allowed_failures. Data comes from the asset&#39;s materialized DataFrame (pandas or polars) or straight from a warehouse table through a database resource (data_source_type: database with table_name and database_resource_key naming any SQL resource with a connection, cursor, execute or query method, e.g. Snowflake, Postgres, DuckDB), with per-environment table names, sampling and WHERE / time-window filters. Apply the same checks to many assets with assets or selections (keys, globs, group:&lt;name&gt;).">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -120,14 +120,14 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
     <h1 style="margin-top:14px">Enhanced Data Quality Checks</h1>
     <p class="lede">enhanced_data_quality_checks</p>
     <p><span class="badge">check</span></p>
-    <div class="tags"><span class="tag">check</span><span class="tag">enhanced</span><span class="tag">data</span><span class="tag">quality</span><span class="tag">checks</span></div>
+    <div class="tags"><span class="tag">check</span><span class="tag">enhanced</span><span class="tag">data</span><span class="tag">quality</span><span class="tag">checks</span><span class="tag">data quality</span><span class="tag">asset checks</span><span class="tag">data validation</span><span class="tag">row count check</span><span class="tag">null check</span><span class="tag">uniqueness</span><span class="tag">referential integrity</span><span class="tag">volume anomaly</span><span class="tag">anomaly detection</span><span class="tag">accepted values</span><span class="tag">schema validation</span><span class="tag">snowflake</span><span class="tag">sql checks</span><span class="tag">great expectations alternative</span><span class="tag">soda alternative</span></div>
     <div class="fields" style="margin-top:20px"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add enhanced_data_quality_checks</div></div></div>
     <p style="margin-top:24px"><a class="btn" href="https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/asset_checks/enhanced_data_quality_checks/README.md" rel="noopener">Visit &rarr;</a></p>
   </div>
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 16, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 17, 2026</div></div></footer>
 
 
 <script>

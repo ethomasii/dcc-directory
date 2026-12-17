@@ -116,7 +116,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 <div class="wrap">
   <div class="page-head"><div class="eyebrow">Component registry directory</div><h1>Every Dagster community component</h1><div class="lede">Search the registry, filter by category and copy the <code>dagster-component add</code> command.</div></div>
   <div class="toolbar">
-    <input class="search" id="q" type="search" placeholder="Search 1631 components…" aria-label="Search">
+    <input class="search" id="q" type="search" placeholder="Search 1638 components…" aria-label="Search">
     <select class="sort" id="sort" aria-label="Sort"><option value="name">Name</option><option value="category">Category</option></select>
   </div>
   <div class="toolbar" data-filter="category"><span class="muted small">Category:</span><button class="chip on" type="button" data-value="">All</button><button class="chip" type="button" data-value="ai">ai</button><button class="chip" type="button" data-value="analytics">analytics</button><button class="chip" type="button" data-value="check">check</button><button class="chip" type="button" data-value="decorator">decorator</button><button class="chip" type="button" data-value="external">external</button><button class="chip" type="button" data-value="infrastructure">infrastructure</button><button class="chip" type="button" data-value="ingestion">ingestion</button><button class="chip" type="button" data-value="integration">integration</button><button class="chip" type="button" data-value="io_manager">io_manager</button><button class="chip" type="button" data-value="jobs">jobs</button><button class="chip" type="button" data-value="observation">observation</button><button class="chip" type="button" data-value="resource">resource</button><button class="chip" type="button" data-value="reverse_etl">reverse_etl</button><button class="chip" type="button" data-value="security">security</button><button class="chip" type="button" data-value="sensor">sensor</button><button class="chip" type="button" data-value="sink">sink</button><button class="chip" type="button" data-value="sinks">sinks</button><button class="chip" type="button" data-value="source">source</button><button class="chip" type="button" data-value="transform">transform</button><button class="chip" type="button" data-value="transformation">transformation</button><button class="chip" type="button" data-value="transforms">transforms</button></div>
@@ -485,6 +485,17 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
       </div>
     </a>
   
+    <a class="card" href="items/context-improvement-report.html" data-text="context improvement report context_improvement_report proves what the context-receipt loop improved: reads receipts and outcomes from a context_receipt_store resource (sqlite, postgres/mysql/snowflake/databricks/duckdb or bigquery) and compares the last n days with the n days before. per knowledge source, document and chunk: answers using it, positive/negative outcome rates, change vs the previous window, a trend label, withheld counts and quarantine status (the asset value). plus cost per answer and per positive answer by model and prompt version, the answer-quality trend by day or week, and an a/b verdict per arm using ab_test_analysis&#39;s significance test (rag_pipeline shadow split, a receipt column, or ab_treatments&#39; hash). headline numbers, markdown tables and a markdown_summary go to metadata; an optional one-row summary asset feeds static_site and slack_message_send; optional write-back of every table to a database. context receipts rag feedback report ab-test cost llm-evaluation dagster-component add context_improvement_report" data-category="ai" data-sort-name="Context Improvement Report" data-sort-category="ai">
+      
+      <div class="body">
+        <div class="top"><h3>Context Improvement Report</h3><span class="badge">ai</span></div>
+        <div class="muted small">context_improvement_report</div>
+        <div>Proves what the context-receipt loop improved: reads receipts and outcomes from a context_receipt_store resource (SQLite, Postgres/MySQL/Snowflake/Databricks/DuckDB or BigQuery) and compares the last N days with the N days before. Per knowledge source, document and chunk: answers using it, positive/negative outcome rates, change vs the previous window, a trend label, withheld counts and quarantine status (the asset value). Plus cost per answer and per positive answer by model and prompt version, the answer-quality trend by day or week, and an A/B verdict per arm using ab_test_analysis&#x27;s significance test (rag_pipeline shadow split, a receipt column, or ab_treatments&#x27; hash). Headline numbers, markdown tables and a markdown_summary go to metadata; an optional one-row summary asset feeds static_site and slack_message_send; optional write-back of every table to a database.</div>
+        <div class="tags"><span class="tag">context</span><span class="tag">receipts</span><span class="tag">rag</span><span class="tag">feedback</span><span class="tag">report</span><span class="tag">ab-test</span><span class="tag">cost</span><span class="tag">llm-evaluation</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add context_improvement_report</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/context-receipt-sync.html" data-text="context receipt sync context_receipt_sync ships context receipts (retrievals, items, exclusions, and outcome/evidence/output events) from the local sqlite contextreceiptstore into a warehouse -- bigquery (backend: bigquery) or any sqlalchemy-reachable sql database (backend: sql; snowflake, postgres, mysql, databricks, duckdb). incremental with cursors stored in the destination, idempotent on replay, so receipts can be joined with warehouse data and item feedback computed in sql.  dagster-component add context_receipt_sync" data-category="ai" data-sort-name="Context Receipt Sync" data-sort-category="ai">
       
       <div class="body">
@@ -496,12 +507,12 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
       </div>
     </a>
   
-    <a class="card" href="items/context-sql-tool-server.html" data-text="context sql tool server context_sql_tool_server governed, read-only sql access to a warehouse for an ai agent, gated by a context repo of table/metric yaml definitions fetched from github (or a local dev-mode directory). sqlglot-based guardrails: single-statement select/cte/union only, a table allowlist from the context&#39;s own definitions, hidden-column rejection, masked-column redaction, and required_filter ast rewriting. registers a resource and (duckdb-backend only) a stdio mcp server. agentic dagster-component add context_sql_tool_server" data-category="ai" data-sort-name="Context SQL Tool Server" data-sort-category="ai">
+    <a class="card" href="items/context-sql-tool-server.html" data-text="context sql tool server context_sql_tool_server governed, read-only sql access to a warehouse for an ai agent, gated by a context repo of table/metric yaml definitions fetched from github (or a local dev-mode directory). sqlglot-based guardrails: single-statement select/cte/union only, a table allowlist from the context&#39;s own definitions, hidden-column rejection, masked-column redaction, and required_filter ast rewriting. registers a resource and (duckdb_path or warehouse backend) a stdio mcp server. agentic dagster-component add context_sql_tool_server" data-category="ai" data-sort-name="Context SQL Tool Server" data-sort-category="ai">
       
       <div class="body">
         <div class="top"><h3>Context SQL Tool Server</h3><span class="badge">ai</span></div>
         <div class="muted small">context_sql_tool_server</div>
-        <div>Governed, read-only SQL access to a warehouse for an AI agent, gated by a context repo of table/metric YAML definitions fetched from GitHub (or a local dev-mode directory). sqlglot-based guardrails: single-statement SELECT/CTE/UNION only, a table allowlist from the context&#x27;s own definitions, hidden-column rejection, masked-column redaction, and required_filter AST rewriting. Registers a resource and (DuckDB-backend only) a stdio MCP server.</div>
+        <div>Governed, read-only SQL access to a warehouse for an AI agent, gated by a context repo of table/metric YAML definitions fetched from GitHub (or a local dev-mode directory). sqlglot-based guardrails: single-statement SELECT/CTE/UNION only, a table allowlist from the context&#x27;s own definitions, hidden-column rejection, masked-column redaction, and required_filter AST rewriting. Registers a resource and (duckdb_path or warehouse backend) a stdio MCP server.</div>
         <div class="tags"><span class="tag">agentic</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add context_sql_tool_server</div></div></div>
       </div>
@@ -3499,6 +3510,17 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
       </div>
     </a>
   
+    <a class="card" href="items/dbt-semantic-layer-query.html" data-text="dbt semantic layer query dbt_semantic_layer_query query dbt&#39;s semantic layer (governed metricflow metrics) through its graphql api and materialize the result as a pandas dataframe: name metrics, group-bys (with time grains), where filters in dbt&#39;s dimension()/timedimension() syntax, ordering and a limit, and dbt compiles and runs the sql. polls until the query finishes, fetches every page, and records row count, metrics, group-bys, query id, the compiled sql and a preview. partition tokens ({partition_date}, {partition_key}...) can scope each run&#39;s where filter. works for pipelines and for agents (agentic_pipeline invoke_component) that should get numbers from metric definitions instead of ad-hoc sql. dbt semantic-layer metricflow metrics analytics graphql dagster-component add dbt_semantic_layer_query" data-category="analytics" data-sort-name="dbt Semantic Layer Query" data-sort-category="analytics">
+      
+      <div class="body">
+        <div class="top"><h3>dbt Semantic Layer Query</h3><span class="badge">analytics</span></div>
+        <div class="muted small">dbt_semantic_layer_query</div>
+        <div>Query dbt&#x27;s Semantic Layer (governed MetricFlow metrics) through its GraphQL API and materialize the result as a pandas DataFrame: name metrics, group-bys (with time grains), where filters in dbt&#x27;s Dimension()/TimeDimension() syntax, ordering and a limit, and dbt compiles and runs the SQL. Polls until the query finishes, fetches every page, and records row count, metrics, group-bys, query id, the compiled SQL and a preview. Partition tokens ({partition_date}, {partition_key}...) can scope each run&#x27;s where filter. Works for pipelines and for agents (agentic_pipeline invoke_component) that should get numbers from metric definitions instead of ad-hoc SQL.</div>
+        <div class="tags"><span class="tag">dbt</span><span class="tag">semantic-layer</span><span class="tag">metricflow</span><span class="tag">metrics</span><span class="tag">analytics</span><span class="tag">graphql</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add dbt_semantic_layer_query</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/lakefs-asset.html" data-text="lakefs asset lakefs_asset interact with a lakefs repository for data versioning as a dagster asset. analytics lakefs asset dagster-component add lakefs_asset" data-category="analytics" data-sort-name="lakeFS Asset" data-sort-category="analytics">
       
       <div class="body">
@@ -3587,13 +3609,13 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
       </div>
     </a>
   
-    <a class="card" href="items/enhanced-data-quality-checks.html" data-text="enhanced data quality checks enhanced_data_quality_checks comparison operators for validation checks. check enhanced data quality checks dagster-component add enhanced_data_quality_checks" data-category="check" data-sort-name="Enhanced Data Quality Checks" data-sort-category="check">
+    <a class="card" href="items/enhanced-data-quality-checks.html" data-text="enhanced data quality checks enhanced_data_quality_checks asset checks for data quality on any dagster asset, declared in yaml: one component adds as many checks as you list, each reported as its own dagster asset check with pass/fail, the observed value and its thresholds as metadata. check types: row_count_check (row count / volume min-max), null_check (null counts or percentages per column), uniqueness_check (duplicates, single or composite keys), distinct_check, range_check, value_set_validation (accepted values), pattern_matching (regex or presets like email), data_type_check, static_threshold (any metric: mean, sum, null_pct, ...), correlation_check, entropy_analysis, benford_law, anomaly_detection and predicted_range (volume and metric anomalies against history), percent_delta (change vs previous runs), distribution_change, cross_table_validation (source vs target: row counts, aggregates, or join-column values present on both sides for referential integrity), custom_sql_check, dataframe_query_check, custom_dataframe_check and duration_anomaly_check (materialization runtime). every check takes blocking (fail the run and stop downstream assets), severity (warn or error), group_by and allowed_failures. data comes from the asset&#39;s materialized dataframe (pandas or polars) or straight from a warehouse table through a database resource (data_source_type: database with table_name and database_resource_key naming any sql resource with a connection, cursor, execute or query method, e.g. snowflake, postgres, duckdb), with per-environment table names, sampling and where / time-window filters. apply the same checks to many assets with assets or selections (keys, globs, group:&lt;name&gt;). check enhanced data quality checks data quality asset checks data validation row count check null check uniqueness referential integrity volume anomaly anomaly detection accepted values schema validation snowflake sql checks great expectations alternative soda alternative dagster-component add enhanced_data_quality_checks" data-category="check" data-sort-name="Enhanced Data Quality Checks" data-sort-category="check">
       
       <div class="body">
         <div class="top"><h3>Enhanced Data Quality Checks</h3><span class="badge">check</span></div>
         <div class="muted small">enhanced_data_quality_checks</div>
-        <div>Comparison operators for validation checks.</div>
-        <div class="tags"><span class="tag">check</span><span class="tag">enhanced</span><span class="tag">data</span><span class="tag">quality</span><span class="tag">checks</span></div>
+        <div>Asset checks for data quality on any Dagster asset, declared in YAML: one component adds as many checks as you list, each reported as its own Dagster asset check with pass/fail, the observed value and its thresholds as metadata. Check types: row_count_check (row count / volume min-max), null_check (null counts or percentages per column), uniqueness_check (duplicates, single or composite keys), distinct_check, range_check, value_set_validation (accepted values), pattern_matching (regex or presets like email), data_type_check, static_threshold (any metric: mean, sum, null_pct, ...), correlation_check, entropy_analysis, benford_law, anomaly_detection and predicted_range (volume and metric anomalies against history), percent_delta (change vs previous runs), distribution_change, cross_table_validation (source vs target: row counts, aggregates, or join-column values present on both sides for referential integrity), custom_sql_check, dataframe_query_check, custom_dataframe_check and duration_anomaly_check (materialization runtime). Every check takes blocking (fail the run and stop downstream assets), severity (WARN or ERROR), group_by and allowed_failures. Data comes from the asset&#x27;s materialized DataFrame (pandas or polars) or straight from a warehouse table through a database resource (data_source_type: database with table_name and database_resource_key naming any SQL resource with a connection, cursor, execute or query method, e.g. Snowflake, Postgres, DuckDB), with per-environment table names, sampling and WHERE / time-window filters. Apply the same checks to many assets with assets or selections (keys, globs, group:&lt;name&gt;).</div>
+        <div class="tags"><span class="tag">check</span><span class="tag">enhanced</span><span class="tag">data</span><span class="tag">quality</span><span class="tag">checks</span><span class="tag">data quality</span><span class="tag">asset checks</span><span class="tag">data validation</span><span class="tag">row count check</span><span class="tag">null check</span><span class="tag">uniqueness</span><span class="tag">referential integrity</span><span class="tag">volume anomaly</span><span class="tag">anomaly detection</span><span class="tag">accepted values</span><span class="tag">schema validation</span><span class="tag">snowflake</span><span class="tag">sql checks</span><span class="tag">great expectations alternative</span><span class="tag">soda alternative</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add enhanced_data_quality_checks</div></div></div>
       </div>
     </a>
@@ -5851,6 +5873,17 @@ and watch for terminal success — closing the submit + watch loop.  dagster-com
         <div>Pull Dagster+ run records (every job run, status, duration, tags) via the Dagster+ GraphQL API.</div>
         
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add dagster_plus_run_events_ingestion</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/dagster-plus-asset-check-events-ingestion.html" data-text="dagster+ asset check events ingestion dagster_plus_asset_check_events_ingestion pull asset check executions from the dagster+ graphql api (assetcheckexecutions, the query asset_check_monitor_site uses) into a dataframe asset: one row per execution with asset_key, check_name, status, success, severity, timestamp (utc), run_id, partition, description, execution_id, target_materialization_run_id and the evaluation&#39;s metadata as json. filter by asset keys, groups and check names; keeps the last lookback_days. land it in a warehouse table to keep data quality history (e.g. from enhanced_data_quality_checks), chart pass rates or alert on trends. the dagster+ token is read from an env var. dagster plus asset checks data quality check history graphql observability ingestion dagster-component add dagster_plus_asset_check_events_ingestion" data-category="ingestion" data-sort-name="Dagster+ Asset Check Events Ingestion" data-sort-category="ingestion">
+      
+      <div class="body">
+        <div class="top"><h3>Dagster+ Asset Check Events Ingestion</h3><span class="badge">ingestion</span></div>
+        <div class="muted small">dagster_plus_asset_check_events_ingestion</div>
+        <div>Pull asset check executions from the Dagster+ GraphQL API (assetCheckExecutions, the query asset_check_monitor_site uses) into a DataFrame asset: one row per execution with asset_key, check_name, status, success, severity, timestamp (UTC), run_id, partition, description, execution_id, target_materialization_run_id and the evaluation&#x27;s metadata as JSON. Filter by asset keys, groups and check names; keeps the last lookback_days. Land it in a warehouse table to keep data quality history (e.g. from enhanced_data_quality_checks), chart pass rates or alert on trends. The Dagster+ token is read from an env var.</div>
+        <div class="tags"><span class="tag">dagster plus</span><span class="tag">asset checks</span><span class="tag">data quality</span><span class="tag">check history</span><span class="tag">graphql</span><span class="tag">observability</span><span class="tag">ingestion</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add dagster_plus_asset_check_events_ingestion</div></div></div>
       </div>
     </a>
   
@@ -13764,6 +13797,17 @@ example:
       </div>
     </a>
   
+    <a class="card" href="items/asset-check-alert-sensor.html" data-text="asset check alert sensor asset_check_alert_sensor alert on individual asset checks by name, not every check of an asset. rules pick checks by &lt;asset key&gt;:&lt;check name&gt; (globs like orders:revenue_* or *:not_null_*, with excludes), choose what counts as failing (failed error, failed warn, execution failure; default error + execution failure) and route to slack (webhook or bot token), microsoft teams, pagerduty events v2 (trigger, resolve on recovery, dedup_key per asset+check(+partition)) or a generic webhook. reads check events incrementally from the instance with a storage-id cursor; alerts on state change, with optional re-alerts while failing, recovery notices and per-partition or rolled-up partitions. message has the asset, check, severity, partition, description, metadata and a link to the check in the dagster ui. dry_run logs payloads and sends nothing. sensor asset_checks alerting slack teams pagerduty webhook data_quality notifications dagster-component add asset_check_alert_sensor" data-category="sensor" data-sort-name="Asset Check Alert Sensor" data-sort-category="sensor">
+      
+      <div class="body">
+        <div class="top"><h3>Asset Check Alert Sensor</h3><span class="badge">sensor</span></div>
+        <div class="muted small">asset_check_alert_sensor</div>
+        <div>Alert on INDIVIDUAL asset checks by name, not every check of an asset. Rules pick checks by &lt;asset key&gt;:&lt;check name&gt; (globs like orders:revenue_* or <em>:not_null_</em>, with excludes), choose what counts as failing (failed ERROR, failed WARN, execution failure; default ERROR + execution failure) and route to Slack (webhook or bot token), Microsoft Teams, PagerDuty Events v2 (trigger, resolve on recovery, dedup_key per asset+check(+partition)) or a generic webhook. Reads check events incrementally from the instance with a storage-id cursor; alerts on state change, with optional re-alerts while failing, recovery notices and per-partition or rolled-up partitions. Message has the asset, check, severity, partition, description, metadata and a link to the check in the Dagster UI. dry_run logs payloads and sends nothing.</div>
+        <div class="tags"><span class="tag">sensor</span><span class="tag">asset_checks</span><span class="tag">alerting</span><span class="tag">slack</span><span class="tag">teams</span><span class="tag">pagerduty</span><span class="tag">webhook</span><span class="tag">data_quality</span><span class="tag">notifications</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add asset_check_alert_sensor</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/asset-to-job-trigger-sensor.html" data-text="asset to job trigger sensor asset_to_job_trigger_sensor monitor an asset selection; fire a runrequest at a named job when any matched asset gets a new materialization. bridges an upstream asset event to a job-shaped target, for cases where post_processing&#39;s deps:/automation_condition: can&#39;t apply (a bare @dg.job isn&#39;t an asset). sensor trigger job selection dagster-component add asset_to_job_trigger_sensor" data-category="sensor" data-sort-name="Asset To Job Trigger Sensor" data-sort-category="sensor">
       
       <div class="body">
@@ -14132,12 +14176,12 @@ example:
       </div>
     </a>
   
-    <a class="card" href="items/jira-issue-sensor.html" data-text="jiraissuesensor jira_issue_sensor trigger a run when jira has new or updated issues matching a jql query. sensor jira atlassian issue-tracking dagster-component add jira_issue_sensor" data-category="sensor" data-sort-name="JiraIssueSensor" data-sort-category="sensor">
+    <a class="card" href="items/jira-issue-sensor.html" data-text="jiraissuesensor jira_issue_sensor trigger a run when jira has new or updated issues matching a jql query. each run is tagged jira/issue_key, jira/url, jira/summary, jira/status and jira/priority, so an agent prompt can say which ticket to work with {tag.jira/issue_key}. sensor jira atlassian issue-tracking dagster-component add jira_issue_sensor" data-category="sensor" data-sort-name="JiraIssueSensor" data-sort-category="sensor">
       
       <div class="body">
         <div class="top"><h3>JiraIssueSensor</h3><span class="badge">sensor</span></div>
         <div class="muted small">jira_issue_sensor</div>
-        <div>Trigger a run when Jira has new or updated issues matching a JQL query.</div>
+        <div>Trigger a run when Jira has new or updated issues matching a JQL query. Each run is tagged jira/issue_key, jira/url, jira/summary, jira/status and jira/priority, so an agent prompt can say which ticket to work with {tag.jira/issue_key}.</div>
         <div class="tags"><span class="tag">sensor</span><span class="tag">jira</span><span class="tag">atlassian</span><span class="tag">issue-tracking</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add jira_issue_sensor</div></div></div>
       </div>
@@ -14580,6 +14624,17 @@ example:
         <div>Micro-batch change-data-capture sensor that reads SQL Server&#x27;s native Change Data Capture tables via cdc.fn_cdc_get_all_changes_*, resuming from a stored LSN, classifying each row change as insert/update/delete with real before/after values, and batching a tick&#x27;s changes into one run until it catches up to the server&#x27;s current LSN.</div>
         
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add sqlserver_cdc_monitor</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/stale-partition-rerun.html" data-text="stale partition rerun stale_partition_rerun change a prompt, model or config and rebuild only the affected results. reads the latest materialization of every partition of the target asset(s), compares recorded metadata (llm/prompt_version by default; llm/model, a config hash, dagster/code_version, ...) with the current value from yaml, an env var, a repo file or an asset&#39;s code/data version, and requests reruns of only the mismatched partitions: one run per stale partition (run_key = partition + value fingerprint, so each change reruns once) or one backfill. partition range / recency filters, max_partitions_per_tick, dry_run. non-partitioned assets get one run when their value differs. sensor partitions backfill llm prompt versioning rerun dagster-component add stale_partition_rerun" data-category="sensor" data-sort-name="Stale Partition Rerun" data-sort-category="sensor">
+      
+      <div class="body">
+        <div class="top"><h3>Stale Partition Rerun</h3><span class="badge">sensor</span></div>
+        <div class="muted small">stale_partition_rerun</div>
+        <div>Change a prompt, model or config and rebuild only the affected results. Reads the latest materialization of every partition of the target asset(s), compares recorded metadata (llm/prompt_version by default; llm/model, a config hash, dagster/code_version, ...) with the current value from YAML, an env var, a repo file or an asset&#x27;s code/data version, and requests reruns of only the mismatched partitions: one run per stale partition (run_key = partition + value fingerprint, so each change reruns once) or one backfill. Partition range / recency filters, max_partitions_per_tick, dry_run. Non-partitioned assets get one run when their value differs.</div>
+        <div class="tags"><span class="tag">sensor</span><span class="tag">partitions</span><span class="tag">backfill</span><span class="tag">llm</span><span class="tag">prompt</span><span class="tag">versioning</span><span class="tag">rerun</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add stale_partition_rerun</div></div></div>
       </div>
     </a>
   
@@ -15710,6 +15765,17 @@ the upstream — it produces the canonical lineage payload every
       </div>
     </a>
   
+    <a class="card" href="items/stripe-refund.html" data-text="stripe refund stripe_refund issue stripe refunds for the rows of an upstream dataframe: one refund per row against a charge or paymentintent, full or partial (minor units), with reason and metadata. every refund carries an idempotency key (from a column or derived from charge id + amount) and, by default, the charge&#39;s existing refunds are checked first, so retries and re-runs never refund twice. dry run, per-row error capture and fail_on_error. outputs one row per input row with refund id and status. stripe refund payments finance sink dagster-component add stripe_refund" data-category="sink" data-sort-name="Stripe Refund" data-sort-category="sink">
+      
+      <div class="body">
+        <div class="top"><h3>Stripe Refund</h3><span class="badge">sink</span></div>
+        <div class="muted small">stripe_refund</div>
+        <div>Issue Stripe refunds for the rows of an upstream DataFrame: one refund per row against a charge or PaymentIntent, full or partial (minor units), with reason and metadata. Every refund carries an idempotency key (from a column or derived from charge id + amount) and, by default, the charge&#x27;s existing refunds are checked first, so retries and re-runs never refund twice. Dry run, per-row error capture and fail_on_error. Outputs one row per input row with refund id and status.</div>
+        <div class="tags"><span class="tag">stripe</span><span class="tag">refund</span><span class="tag">payments</span><span class="tag">finance</span><span class="tag">sink</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add stripe_refund</div></div></div>
+      </div>
+    </a>
+  
     <a class="card" href="items/teams-reply.html" data-text="teams reply teams_reply posts a chat agent&#39;s answer into the teams thread it&#39;s answering, with a run-failure watcher so a crashed run is never silent, plus optional receipt-linking and reaction-based rating. agentic dagster-component add teams_reply" data-category="sink" data-sort-name="Teams Reply" data-sort-category="sink">
       
       <div class="body">
@@ -15729,6 +15795,17 @@ the upstream — it produces the canonical lineage payload every
         <div>Publish posts and threads to X (Twitter) from an upstream asset: DataFrame rows, an agentic_pipeline step&#x27;s text split on a separator, or a list. Dry run by default, per-run post cap, weighted length check before anything is sent, and an optional ledger so retries never double-post.</div>
         <div class="tags"><span class="tag">social</span><span class="tag">x</span><span class="tag">twitter</span><span class="tag">publish</span><span class="tag">marketing</span><span class="tag">sink</span></div>
         <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add x_post_publish</div></div></div>
+      </div>
+    </a>
+  
+    <a class="card" href="items/zendesk-ticket-update.html" data-text="zendesk ticket update zendesk_ticket_update write back to zendesk tickets from the rows of an upstream dataframe: one update per row with a comment (internal note by default, public reply when a column or default_public says so), status, priority, tags to add/remove, assignee and custom fields. each update tags the ticket with a dagster-update-&lt;hash&gt; marker derived from an idempotency key (from a column or the ticket id + change set) and re-runs skip tickets that already carry it, so replies are never posted twice. rows with nothing to change are skipped; dry run, http 429 retry-after handling, per-row error capture and fail_on_error. outputs one row per input row with ticket id, action, status and error. zendesk support tickets reply sink agent dagster-component add zendesk_ticket_update" data-category="sink" data-sort-name="Zendesk Ticket Update" data-sort-category="sink">
+      
+      <div class="body">
+        <div class="top"><h3>Zendesk Ticket Update</h3><span class="badge">sink</span></div>
+        <div class="muted small">zendesk_ticket_update</div>
+        <div>Write back to Zendesk tickets from the rows of an upstream DataFrame: one update per row with a comment (internal note by default, public reply when a column or default_public says so), status, priority, tags to add/remove, assignee and custom fields. Each update tags the ticket with a dagster-update-&lt;hash&gt; marker derived from an idempotency key (from a column or the ticket id + change set) and re-runs skip tickets that already carry it, so replies are never posted twice. Rows with nothing to change are skipped; dry run, HTTP 429 Retry-After handling, per-row error capture and fail_on_error. Outputs one row per input row with ticket id, action, status and error.</div>
+        <div class="tags"><span class="tag">zendesk</span><span class="tag">support</span><span class="tag">tickets</span><span class="tag">reply</span><span class="tag">sink</span><span class="tag">agent</span></div>
+        <div class="fields"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add zendesk_ticket_update</div></div></div>
       </div>
     </a>
   
@@ -18533,7 +18610,7 @@ example:
 </div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 16, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 17, 2026</div></div></footer>
 
 
 <script>
