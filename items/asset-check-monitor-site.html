@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asset Check Monitor Site · Dagster Community Components</title>
-<meta name="description" content="A monitoring site for the asset checks of a Dagster+ deployment, built around what enhanced_data_quality_checks records: an overview (passing, failing, warnings, errored checks, blocking failures, pass rate, evaluations per day, checks by type), every check with its asset, type, severity, blocking flag, observed value, thresholds, history and pass rate, and a page per check with the observed value charted against its thresholds, every evaluation in its history and all recorded metadata. Run now executes just that check through the Dagster+ GraphQL API. Live data through its own Vercel functions; the Dagster+ token stays in the host env var and never reaches the browser. Publish with static_site_publish target: vercel and either vercel_protection: all (your Vercel team only) or vercel_signin with allowed_email_domains (anyone at your company, on any Vercel plan; then vercel_protection: off).">
+<meta name="description" content="A monitoring dashboard for every asset check in a Dagster+ deployment: which checks are passing, failing, or warning, their history and thresholds, and a way to re-run any check straight from the dashboard.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -119,7 +119,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
   <div><div class="muted small"><a href="../index.html">&larr; All components</a></div>
     <h1 style="margin-top:14px">Asset Check Monitor Site</h1>
     <p class="lede">asset_check_monitor_site</p>
-    <p><span class="badge">sinks</span></p>
+    <p><span class="badge">sink</span></p>
     <div class="tags"><span class="tag">monitoring</span><span class="tag">data quality</span><span class="tag">asset checks</span><span class="tag">observability</span><span class="tag">dagster plus</span><span class="tag">dashboard</span><span class="tag">vercel</span><span class="tag">run now</span></div>
     <div class="fields" style="margin-top:20px"><div class="f wide"><div class="l">Install Command</div><div class="v">dagster-component add asset_check_monitor_site</div></div></div>
     <p style="margin-top:24px"><a class="btn" href="https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sinks/asset_check_monitor_site/README.md" rel="noopener">Visit &rarr;</a></p>
@@ -127,7 +127,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 21, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 22, 2026</div></div></footer>
 
 
 <script>

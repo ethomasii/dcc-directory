@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Context Improvement Report · Dagster Community Components</title>
-<meta name="description" content="Proves what the context-receipt loop improved: reads receipts and outcomes from a context_receipt_store resource (SQLite, Postgres/MySQL/Snowflake/Databricks/DuckDB or BigQuery) and compares the last N days with the N days before. Per knowledge source, document and chunk: answers using it, positive/negative outcome rates, change vs the previous window, a trend label, withheld counts and quarantine status (the asset value). Plus cost per answer and per positive answer by model and prompt version, the answer-quality trend by day or week, and an A/B verdict per arm using ab_test_analysis&#39;s significance test (rag_pipeline shadow split, a receipt column, or ab_treatments&#39; hash). Headline numbers, markdown tables and a markdown_summary go to metadata; an optional one-row summary asset feeds static_site and slack_message_send; optional write-back of every table to a database.">
+<meta name="description" content="Reports whether the context your AI agent is retrieving is actually improving over time: compares recent answer outcomes against the prior period, per knowledge source and per model/prompt version, and can run an A/B significance test between two configurations.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -127,7 +127,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 21, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 22, 2026</div></div></footer>
 
 
 <script>

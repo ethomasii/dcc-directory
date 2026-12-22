@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asset Check Alert Sensor · Dagster Community Components</title>
-<meta name="description" content="Alert on INDIVIDUAL asset checks by name, not every check of an asset. Rules pick checks by &lt;asset key&gt;:&lt;check name&gt; (globs like orders:revenue_* or *:not_null_*, with excludes), choose what counts as failing (failed ERROR, failed WARN, execution failure; default ERROR + execution failure) and route to Slack (webhook or bot token), Microsoft Teams, PagerDuty Events v2 (trigger, resolve on recovery, dedup_key per asset+check(+partition)) or a generic webhook. Reads check events incrementally from the instance with a storage-id cursor; alerts on state change, with optional re-alerts while failing, recovery notices and per-partition or rolled-up partitions. Message has the asset, check, severity, partition, description, metadata and a link to the check in the Dagster UI. dry_run logs payloads and sends nothing.">
+<meta name="description" content="Alerts on specific named asset checks, not every check on an asset, routing failures to Slack, Microsoft Teams, PagerDuty, or a webhook — with rules for which checks count as failing, and a recovery notice once they pass again.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -127,7 +127,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 21, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 22, 2026</div></div></footer>
 
 
 <script>

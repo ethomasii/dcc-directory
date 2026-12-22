@@ -3,71 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Db2 Resource · Dagster Community Components</title>
-<meta name="description" content="Register an IBM Db2 resource for use by other components.
-
-Pairs with the generic SQL components — ``dataframe_to_table``,
-``sql_command_job``, ``warehouse_maintenance_job``, ``database_replication``,
-``database_schema_inventory`` — by exporting its SQLAlchemy URL.
-
-Example (Docker Db2 Community Edition — Linux/Unix/Windows):
-
-    ```yaml
-    type: dagster_community_components.Db2ResourceComponent
-    attributes:
-      resource_key: db2_resource
-      host: localhost
-      port: 50000
-      database: testdb
-      username: db2inst1
-      password_env_var: DB2_PASSWORD
-      system_type: luw                  # default — can omit
-    ```
-
-Example (Db2 on Cloud):
-
-    ```yaml
-    type: dagster_community_components.Db2ResourceComponent
-    attributes:
-      resource_key: db2_resource
-      host: &#39;&lt;id&gt;.databases.appdomain.cloud&#39;
-      port: 31198
-      database: bludb
-      username: bluadmin
-      password_env_var: DB2_CLOUD_PASSWORD
-      ssl: true
-      system_type: cloud
-    ```
-
-Example (Db2 for i / AS/400 / iSeries):
-
-    ```yaml
-    type: dagster_community_components.Db2ResourceComponent
-    attributes:
-      resource_key: db2_iseries_resource
-      host: as400.example.com
-      # port defaults to 446 when system_type=iseries — DRDA listener
-      database: &#39;S101ABCD&#39;              # *LOCAL system name (RDB) — see your IBM i
-      username: QSECOFR
-      password_env_var: AS400_PASSWORD
-      ssl: true                         # almost always required on i 7.x+
-      system_type: iseries
-      library_list:                     # AS/400 search path
-        - MYAPP
-        - MYAPP_DATA
-        - QSYS2
-    ```
-
-    Notes for AS/400:
-      - ``host`` is the IBM i system hostname or IP.
-      - ``database`` is the **Relational Database Directory (RDB) name**
-        (often the *LOCAL system name). Find it with
-        ``WRKRDBDIRE`` on the i — the entry marked ``*LOCAL``.
-      - ``library_list`` maps to ``CURRENT SCHEMA`` (first entry) +
-        ``CURRENT PATH`` (rest). Schema-inventory and migration
-        components honor this when ``database_type=&#39;db2_iseries&#39;``.
-      - The catalog lives at ``QSYS2.SYSTABLES`` / ``QSYS2.SYSCOLUMNS``,
-        NOT ``SYSCAT.*``. Use ``database_schema_inventory`` with
-        ``database_type: db2_iseries`` for AS/400-aware queries.">
+<meta name="description" content="IBM Db2 connection resource for Dagster — provides a SQLAlchemy connection other components can share. Supports the full Db2 family (Linux/Unix/Windows, Db2 on Cloud, and Db2 for i / AS/400) by switching `system_type`; full setup examples are in the README.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -191,7 +127,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 21, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 22, 2026</div></div></footer>
 
 
 <script>

@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Warm Scheduled Job · Dagster Community Components</title>
-<meta name="description" content="Isolated, always-warm job that manages one or more cron schedules in-process, bypassing Dagster&#39;s SchedulerDaemon entirely (its minute-granular tick evaluation is architectural, not a load artifact -- confirmed against the Dagster OSS scheduler source, which Dagster+&#39;s control plane subclasses unchanged). Warms up once per bounded run (load a model, open connections), then fires each job&#39;s tick_fn as a direct in-process function call at each precise scheduled instant -- never through Dagster&#39;s run-launching APIs, which is what makes each tick instant and keeps the process genuinely isolated (dedicated resources, not the shared code-location server). Supports a single job (flat asset_name/schedule/tick_fn fields) or several independently-scheduled jobs sharing ONE warm process and ONE warmup pass (the `jobs` list) -- each job still gets its own AssetKey/materialization history. By default, each job&#39;s real cadence is also documented as a default-STOPPED, non-firing Dagster ScheduleDefinition (targeting a harmless no-op marker asset, never the real automation) so it&#39;s visible in the Schedules tab. Pair with StreamingRunHealthSensorComponent, unmodified, for auto-restart.">
+<meta name="description" content="Runs one or more cron-scheduled jobs in an always-warm, isolated process instead of through Dagster&#39;s normal scheduler — so a job that needs to fire at a precise instant (e.g. because it keeps a model loaded or a connection open) isn&#39;t delayed by the scheduler&#39;s own tick interval.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -127,7 +127,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 21, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 22, 2026</div></div></footer>
 
 
 <script>

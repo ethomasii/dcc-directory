@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rejection Feedback Loop · Dagster Community Components</title>
-<meta name="description" content="Sensor that watches an approval-token directory for `approved: false` tokens with a `feedback: &#34;...&#34;` field, and re-triggers an upstream job with that feedback captured as new input — letting the agent revise based on the human&#39;s specific rejection reason. Bounded by `max_iterations` so a stubborn agent can&#39;t loop forever. Composes with HumanApprovalGate / SlackApprovalGate / TeamsApprovalGate via shared `approval_dir`. Writes feedback to `{approval_dir}/.feedback/{partition_key}.txt` — pipeline reads it via a `synthesize` step (typed input `feedback: {from: &lt;file-reader-step&gt;}`) OR a plain `source: {kind: file, path: ...}`. Moves consumed rejection tokens to `.consumed/` so they aren&#39;t re-processed. Persists iteration state in `.state/{partition_key}.json`. Optional companion state DataFrame asset for observability into which partitions are mid-loop.">
+<meta name="description" content="When a human rejects something an agent produced and leaves a reason why, this re-runs the agent&#39;s job with that reason as new input — so the agent can try again with the specific feedback instead of just failing.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -127,7 +127,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 21, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 22, 2026</div></div></footer>
 
 
 <script>

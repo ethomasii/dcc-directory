@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hvr Hub Workspace · Dagster Community Components</title>
-<meta name="description" content="HVR Hub 6.x workspace — auto-discovers every channel + replicated table on a standalone HVR Hub server and emits one Dagster asset per (channel × target-location × table). Full Fivetran-shape: canonical `workspace:` block (HvrHubResource), `channel_selector:` filter, `translation:` callable hook, `polling_sensor` opt-in, StateBackedComponent (discovery cached to disk; refresh via `dg utils refresh-defs-state`), `action:` field for `noop` (default; HVR CDC is continuous) OR `refresh` (materialize triggers `POST /channels/{c}/refresh` + polls, Fivetran-style). Optional per-asset check `integrate_lag_within_sla` for freshness SLA enforcement. Complements — does NOT overlap — the official dagster-fivetran package, which only reaches Fivetran-platform-managed HVR (Enterprise tier). This component is for customers running standalone HVR Hub on their own hardware.">
+<meta name="description" content="Connects to a standalone HVR Hub 6.x server and turns every replicated channel and table into a Dagster asset, so HVR&#39;s continuous data replication shows up in the Dagster asset catalog alongside everything else. Can also trigger an HVR refresh, or start/suspend its Capture and Integrate jobs, directly from Dagster.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -127,7 +127,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 21, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 22, 2026</div></div></footer>
 
 
 <script>

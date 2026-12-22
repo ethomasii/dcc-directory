@@ -3,32 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Argo Workflow Sensor · Dagster Community Components</title>
-<meta name="description" content="Fire a Dagster job when an Argo Workflow reaches a terminal success phase.
-
-Two modes — set exactly one of ``workflow_name`` or
-``workflow_template_label``:
-
-  - ``workflow_name`` — watch one specific Workflow by name. Useful
-    when Dagster knows the workflow&#39;s name (e.g. it triggered it).
-
-  - ``workflow_template_label`` — list workflows by a label selector
-    like ``workflows.argoproj.io/workflow-template=nightly-agg``
-    and watch the most-recently-completed one. Useful when Argo&#39;s
-    scheduler creates workflows on its own cadence and Dagster
-    wants to react to the latest finish.
-
-Example:
-    ```yaml
-    type: dagster_community_components.ArgoWorkflowSensorComponent
-    attributes:
-      sensor_name: argo_nightly_done
-      workflow_template_label: workflows.argoproj.io/workflow-template=nightly-aggregation
-      namespace: argo
-      host_env_var: ARGO_SERVER_URL
-      token_env_var: ARGO_TOKEN
-      job_name: downstream_processing_job
-      asset_key: argo/etl/nightly_aggregation
-    ```">
+<meta name="description" content="Watches an Argo Workflow and fires a Dagster job once it finishes successfully — either one specific workflow by name, or the most recently completed workflow matching a label.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -152,7 +127,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 21, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 22, 2026</div></div></footer>
 
 
 <script>

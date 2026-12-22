@@ -3,34 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TimescaleDB Resource · Dagster Community Components</title>
-<meta name="description" content="Register a TimescaleDB resource.
-
-Example:
-
-    ```yaml
-    type: dagster_community_components.TimescaleDBResourceComponent
-    attributes:
-      resource_key: timescaledb_resource
-      host: localhost
-      port: 5432
-      database: metrics
-      username: postgres
-      password_env_var: TIMESCALEDB_PASSWORD
-    ```
-
-Use the resource&#39;s helpers from a regular @asset:
-
-    ```python
-    @asset(required_resource_keys={&#34;timescaledb_resource&#34;})
-    def setup_metrics_hypertable(context):
-        ctx.resources.timescaledb_resource.create_hypertable(&#34;events&#34;, &#34;ts&#34;)
-        ctx.resources.timescaledb_resource.add_compression_policy(&#34;events&#34;, &#34;7 days&#34;)
-        ctx.resources.timescaledb_resource.add_retention_policy(&#34;events&#34;, &#34;90 days&#34;)
-        ctx.resources.timescaledb_resource.add_continuous_aggregate(
-            &#34;events_hourly&#34;,
-            &#34;SELECT time_bucket(&#39;1 hour&#39;, ts) AS bucket, avg(value) FROM events GROUP BY bucket&#34;,
-        )
-    ```">
+<meta name="description" content="A TimescaleDB connection resource (a Postgres extension for time-series data), with helpers for creating hypertables and setting compression, retention, and continuous-aggregate policies.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -154,7 +127,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 21, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 22, 2026</div></div></footer>
 
 
 <script>

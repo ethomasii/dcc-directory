@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data Contract · Dagster Community Components</title>
-<meta name="description" content="Enforce a data contract at materialization — schema (per-column types/nullability/uniqueness/range/enum/regex), freshness SLA (max lag from prior materialization via event log), row-count SLA (drop% vs prior via event log). Emits one AssetCheckResult per contract rule + AssetObservation tagged with contract_version + owners + consumers. Contract version drives `code_version` on the asset so downstream can automatically invalidate on version bumps. Three shapes: this YAML component defines a new asset (asset_name + compute); the `@data_contract` decorator wraps an existing @dg.asset; or, for an asset whose data lives entirely in an external system, target_asset_key + profile_source attaches check-only asset_checks that validate a fetched column profile (onelake_file / sql_query / s3_object) instead of requiring an in-process DataFrame. on_violation=block raises dg.Failure (asset does not materialize); on_violation=warn materializes anyway, downstream blocks via AutomationCondition.">
+<meta name="description" content="Enforces a data contract on an asset at materialization time: checks its schema, freshness, and row count against agreed rules, and either blocks the run or just warns when a rule is violated.">
 
 <script>try{var s=localStorage.getItem("site-theme");if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)}catch(e){}</script>
 
@@ -127,7 +127,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 </div></div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 21, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>Generated daily from <a href="https://github.com/eric-thomas-dagster/dagster-component-templates/blob/main/manifest.json">manifest.json</a>.</div><div>Updated Dec 22, 2026</div></div></footer>
 
 
 <script>

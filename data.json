@@ -1,6 +1,6 @@
 {
   "site_type": "directory",
-  "generated_at": "2026-12-21T06:00:44.650378+00:00",
+  "generated_at": "2026-12-22T06:00:52.570048+00:00",
   "items": [
     {
       "title": "AWS API MCP Server",
@@ -17418,6 +17418,24 @@
       ]
     },
     {
+      "title": "Asset Check Monitor Site",
+      "slug": "asset-check-monitor-site",
+      "subtitle": "asset_check_monitor_site",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sinks/asset_check_monitor_site/README.md",
+      "badge": "sink",
+      "score": null,
+      "tags": [
+        "monitoring",
+        "data quality",
+        "asset checks",
+        "observability",
+        "dagster plus",
+        "dashboard",
+        "vercel",
+        "run now"
+      ]
+    },
+    {
       "title": "Azure Search Indexer",
       "slug": "azure-search-indexer",
       "subtitle": "azure_search_indexer",
@@ -18061,6 +18079,25 @@
       ]
     },
     {
+      "title": "Ingestion Monitor Site",
+      "slug": "ingestion-monitor-site",
+      "subtitle": "ingestion_monitor_site",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sinks/ingestion_monitor_site/README.md",
+      "badge": "sink",
+      "score": null,
+      "tags": [
+        "monitoring",
+        "ingestion",
+        "observability",
+        "dagster plus",
+        "fivetran",
+        "dashboard",
+        "vercel",
+        "run now",
+        "pull request"
+      ]
+    },
+    {
       "title": "Lineage to Alation",
       "slug": "lineage-to-alation",
       "subtitle": "lineage_to_alation",
@@ -18439,43 +18476,6 @@
         "reply",
         "sink",
         "agent"
-      ]
-    },
-    {
-      "title": "Asset Check Monitor Site",
-      "slug": "asset-check-monitor-site",
-      "subtitle": "asset_check_monitor_site",
-      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sinks/asset_check_monitor_site/README.md",
-      "badge": "sinks",
-      "score": null,
-      "tags": [
-        "monitoring",
-        "data quality",
-        "asset checks",
-        "observability",
-        "dagster plus",
-        "dashboard",
-        "vercel",
-        "run now"
-      ]
-    },
-    {
-      "title": "Ingestion Monitor Site",
-      "slug": "ingestion-monitor-site",
-      "subtitle": "ingestion_monitor_site",
-      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/sinks/ingestion_monitor_site/README.md",
-      "badge": "sinks",
-      "score": null,
-      "tags": [
-        "monitoring",
-        "ingestion",
-        "observability",
-        "dagster plus",
-        "fivetran",
-        "dashboard",
-        "vercel",
-        "run now",
-        "pull request"
       ]
     },
     {
@@ -19889,15 +19889,6 @@
       ]
     },
     {
-      "title": "Base64 Transform",
-      "slug": "base64-transform",
-      "subtitle": "base64_transform",
-      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/transforms/base64_transform/README.md",
-      "badge": "transform",
-      "score": null,
-      "tags": []
-    },
-    {
       "title": "ACORD XML Parser",
       "slug": "acord-xml-parser",
       "subtitle": "acord_xml_parser",
@@ -20028,6 +20019,15 @@
         "auto",
         "field"
       ]
+    },
+    {
+      "title": "Base64 Transform",
+      "slug": "base64-transform",
+      "subtitle": "base64_transform",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/transforms/base64_transform/README.md",
+      "badge": "transformation",
+      "score": null,
+      "tags": []
     },
     {
       "title": "BigQuery CTAS",
@@ -21381,6 +21381,24 @@
       ]
     },
     {
+      "title": "Video Compose",
+      "slug": "video-compose",
+      "subtitle": "video_compose",
+      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/transforms/video_compose/README.md",
+      "badge": "transformation",
+      "score": null,
+      "tags": [
+        "video",
+        "ffmpeg",
+        "video editing",
+        "voice-over",
+        "captions",
+        "social",
+        "marketing",
+        "publishing"
+      ]
+    },
+    {
       "title": "Video Frame Extract Asset",
       "slug": "video-frame-extract-asset",
       "subtitle": "video_frame_extract_asset",
@@ -21539,24 +21557,6 @@
         "transformation",
         "xml",
         "parser"
-      ]
-    },
-    {
-      "title": "Video Compose",
-      "slug": "video-compose",
-      "subtitle": "video_compose",
-      "url": "https://raw.githubusercontent.com/eric-thomas-dagster/dagster-component-templates/main/assets/transforms/video_compose/README.md",
-      "badge": "transforms",
-      "score": null,
-      "tags": [
-        "video",
-        "ffmpeg",
-        "video editing",
-        "voice-over",
-        "captions",
-        "social",
-        "marketing",
-        "publishing"
       ]
     }
   ]
